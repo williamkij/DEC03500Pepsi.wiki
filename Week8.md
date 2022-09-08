@@ -4,10 +4,16 @@ Week 8 Stand-up (formative): Present current group progress, discuss any issues,
 
 
 **Discuss any issues**
-Form of test for child users
+
+* Form of test for child users
 Preliminary scheme:
 1. Test with zoom video
 2. Parents guide their children to take tests and then give feedback to us
+
+* Prototype game form
+Preliminary scheme
+1. Pay attention to the game forms of existing apps
+2. Learn about children's favorite game forms through interview and research pape
 
 **re- evaluate your plan**
 
