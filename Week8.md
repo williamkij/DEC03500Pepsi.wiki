@@ -11,9 +11,11 @@ Six interviewees were interviewed, including three children aged 4-6 years and t
 
 2.0 Questions:
 
-(1)Is each function useful？
-(2)What is the reason why the function is meaningless？
-(3)Can you understand the layout of the page？
+1. Is each function useful？
+
+2. What is the reason why the function is meaningless？
+
+3. Can you understand the layout of the page？
 
 ## Survey
 
