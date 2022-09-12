@@ -15,10 +15,10 @@ Preliminary scheme
 1. Pay attention to the game forms of existing apps
 2. Learn about children's favorite game forms through interview and research pape
 
-**re- evaluate your plan**
+**Re- evaluate your plan**
 According to the interview, our prototype is divided into parent side and student side
 
-**assign work for the next phase of the prototype**
+**Assign work for the next phase of the prototype**
 Provide children and parents with the function of playing roles and reading stories. 
 
 Provide interactive competitive games for children, parents, or peers.
