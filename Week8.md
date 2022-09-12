@@ -5,13 +5,15 @@ Present current group progress, discuss any issues, re-evaluate your plan and as
 
 ## Interview
 
-1.0 Results：
+1.0 Results:
+
 Six interviewees were interviewed, including three children aged 4-6 years and three parents. Through the interview, We got some useful feedback, mainly on reading content, parent-child interaction, and safety. For example, in terms of content selection, we should focus on interactive stories; In terms of parent-child interaction, parents are more concerned about the setting of games, remote interaction, and other functions; In terms of safety, it is necessary to protect children's eyes and avoid being addicted to games. In addition, the interviewees also put forward some good suggestions, such as setting a character to give hints and explanations to children when they encounter problems.
 
 2.0 Questions:
-1. Is each function useful？
-2. What is the reason why the function is meaningless？
-3. Can you understand the layout of the page？
+
+(1)Is each function useful？
+(2)What is the reason why the function is meaningless？
+(3)Can you understand the layout of the page？
 
 ## Survey
 
@@ -37,9 +39,12 @@ According to the interview, our prototype is divided into parent side and studen
 
 # Assign work for the next phase of the prototype
 
-Provide children and parents with the function of playing roles and reading stories. 
+Provide children and parents with the function of playing roles and reading stories.
+
 Provide interactive competitive games for children, parents, or peers.
+
 Provide children with the function of drawing storyboards.
+
 Interview.
 
 
