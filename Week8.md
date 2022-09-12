@@ -41,13 +41,13 @@ According to the interview, our prototype is divided into parent side and studen
 
 # Assign work for the next phase of the prototype
 
-Provide children and parents with the function of playing roles and reading stories.
+1. Provide children and parents with the function of playing roles and reading stories.
 
-Provide interactive competitive games for children, parents, or peers.
+2. Provide interactive competitive games for children, parents, or peers.
 
-Provide children with the function of drawing storyboards.
+3. Provide children with the function of drawing storyboards.
 
-Interview.
+4. Interview.
 
 
 
