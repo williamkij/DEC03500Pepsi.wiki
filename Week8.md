@@ -26,13 +26,19 @@ Six interviewees were interviewed, including three children aged 4-6 years and t
 # Discuss any issues
 
 1. Form of test for child users
+
 Preliminary scheme:
+
 (1)Test with zoom video
+
 (2)Parents guide their children to take tests and then give feedback to us
 
 2. Prototype game form
+
 Preliminary scheme
+
 (1)Pay attention to the game forms of existing apps
+
 (2)Learn about children's favorite game forms through interviews and research paper
 
 # Re-evaluate your plan
