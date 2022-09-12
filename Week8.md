@@ -3,6 +3,9 @@ Week 8 Stand-up (formative): Present current group progress, discuss any issues,
 **Current group progress**
 
 Interview
+1. Is each function useful？
+2. What is the reason why the function is meaningless？
+3. Can you understand the layout of the page？
 
 Survey
 
