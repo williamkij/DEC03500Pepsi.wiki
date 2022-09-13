@@ -5,6 +5,7 @@ Present current group progress, discuss any issues, re-evaluate your plan and as
 
 ## Interview
 1.0 Feedback:
+
 Six interviewees were interviewed, including three children aged 4-6 years and three parents. Through the interview, We got some useful feedback, mainly on reading content, parent-child interaction, and safety. For example, in terms of content selection, we should focus on interactive stories; In terms of parent-child interaction, parents are more concerned about the setting of games, remote interaction, and other functions; In terms of safety, it is necessary to protect children's eyes and avoid being addicted to games. In addition, the interviewees also put forward some good suggestions, such as setting a character to give hints and explanations to children when they encounter problems.
 
 2.0 Questions:
@@ -40,11 +41,13 @@ Design an application used on mobile devices (e.g., tablets) to help children ag
 
 # Discuss any issues
 1. Form of test for child users
+
 Preliminary scheme:
 (1)Test with zoom video
 (2)Parents guide their children to take tests and then give feedback to us
 
 2. Prototype game form
+
 Preliminary scheme
 (1)Pay attention to the game forms of existing apps
 (2)Learn about children's favorite game forms through interviews and research paper
