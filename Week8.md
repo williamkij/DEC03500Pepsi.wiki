@@ -27,6 +27,9 @@ We found that existing apps lacks parent-child interaction, and
 ## Affinity diagram
 !https://drive.google.com/drive/folders/1PeCaxsf6MUHxZok3iZp6zod72oshqH6G?lfhs=2!
 
+## Scenario (Storyboard)
+!https://drive.google.com/drive/folders/1PeCaxsf6MUHxZok3iZp6zod72oshqH6G?lfhs=2!
+
 ## Concept Statement
 
 Design an application used on mobile devices (e.g., tablets) to help children aged 3-6 increase their interest and ability in reading through social interactions.
