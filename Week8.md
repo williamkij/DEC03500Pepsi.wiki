@@ -17,7 +17,7 @@ Questions for next phrase:
 
 ## Exist app analysis
 
-We found that existing apps lacks parent-child interaction, and
+We found that the existing apps made little contribution to improving parent-child interaction. We plan to design parent-child competitive games, remote interaction, and children's peer story sharing to solve this problem.
 
 ## Affinity Diagram
 !https://drive.google.com/drive/folders/1PeCaxsf6MUHxZok3iZp6zod72oshqH6G?lfhs=2!
