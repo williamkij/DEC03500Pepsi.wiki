@@ -22,6 +22,15 @@ Six interviewees were interviewed, including three children aged 4-6 years and t
 ## Exist app analysis
 
 ## Requirements 1.0
+1. Provide children and parents with the function of playing roles and reading stories.
+2. Provide remote interactive reading for children and parents.
+3. Provide children with bedtime story function.
+4. Provide interactive competitive games for children, parents, or peers.
+5. Provide children and peers with the function of sharing stories.
+6. Provide children with the function of drawing storyboard.
+7. Provide a guide for children to explain sentences or words they do not understand.
+8. Provide children with audio books, including nursery rhymes.
+9. Provide parents and children with the function of reading time limit.
 
 # Discuss any issues
 
