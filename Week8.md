@@ -21,6 +21,14 @@ Six interviewees were interviewed, including three children aged 4-6 years and t
 
 ## Exist app analysis
 
+We found that existing apps lacks parent-child interaction, and
+
+
+
+
+
+
+
 ## Requirements 1.0
 1. Provide children and parents with the function of playing roles and reading stories.
 2. Provide remote interactive reading for children and parents.
