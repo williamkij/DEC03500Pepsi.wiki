@@ -19,7 +19,7 @@ Questions for next phrase:
 
 We found that the existing apps made little contribution to improving parent-child interaction. We plan to design parent-child competitive games, remote interaction, and children's peer story sharing to solve this problem.
 
-Many of the existing application were given constructive suggestions for modifications that could be made to facilitate the parent-child relationship. The initial prototype is based on parent-child games and parent reading stories. The main purpose of the storyboard is to help parents and children communicate at all times and to promote motivation and better understanding of reading content between children.
+Many of the existing application were given constructive suggestions for modifications that could be made to facilitate the parent-child relationship. The low-fi prototype is based on parent-child games and parent reading stories. The main purpose of the storyboard is to help parents and children communicate at all times and to promote motivation and better understanding of reading content between children.
 
 ## Affinity Diagram
 !https://drive.google.com/drive/folders/1PeCaxsf6MUHxZok3iZp6zod72oshqH6G?lfhs=2!
