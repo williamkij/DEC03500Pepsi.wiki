@@ -65,6 +65,9 @@ According to the interview, our prototype is divided into parent side and studen
 3. Provide children with the function of drawing storyboards.
 4. Interview.
 
+# Storyboard function prototype
+https://drive.google.com/file/d/1YxecBvwIKsTTa1Tkcyl9e8U-O675PLDW/view?usp=sharing
+
 
 
 
