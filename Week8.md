@@ -70,6 +70,33 @@ According to the interview, our prototype is divided into parent side and studen
 # Storyboard function prototype
 https://drive.google.com/file/d/1YxecBvwIKsTTa1Tkcyl9e8U-O675PLDW/view?usp=sharing
 
+1/2 function about parents and children Remote Video Accompanying Tutoring
+
+Design language: Arranging the same size video windows side by side brings the child and parent closer together, as the video windows reflect the fact that both people are at the same angle of view.
+
+Working flow:
+When entering the storyboard stage, the parent interface is discussed separately from the child interface.
+
+The child interface is more focused on reading and has only one entry to the reading screen.
+/The parent interface functions more as an administrator and is equipped with a button to enter the child's version of the interface as well as a button to initiate video and voice calls, in addition to a button to enter the reading interface directly.
+
+Function interface 
+
+Functions common to both user interfaces: video conferencing functions as well as storyboarding, drawing, and the ability to get help.
+
+The child interface is more about promoting reading, so the storyboard takes up the largest area of the interface and encourages the child's attention to be better drawn to the content of the storybook. There is also an audio book function to help children who do not know how to read understand the book. Children can initiate a call to their parents via the call button on the interface and can also collaborate with their parents by clicking on the write button. And the search help button is based on certain tips for children to develop good habits of self-thinking. The parent side can also receive alerts when the child clicks on this button.
+
+In the parental part of the interface, the same functions as in the child's interface are removed. The parent interface is more about control and education. The storybook interface has been greatly reduced compared to the child interface, with a large writing tablet replacing part of the original storybook, which allows the parent to facilitate the child's understanding of the book through hand-drawing or writing when the child does not understand the details. When the parent clicks on the collaborative button, the real-time interface of the writing pad is also synchronized to the child's interface. The extra Like button is a great way for parents to encourage their child to read by clicking on the Like button when they have solved a problem, or when their reading skills have improved significantly.
+
+2/2 Function about Child-to-child drawing sharing
+
+Design language: Often storybooks and picture books are basically books drawn by adults for children, which can lead to the artist or author not being able to think like a child. The main function of this interface is to facilitate the sharing of drawing books from child to child and to promote their understanding of reading.
+
+Function Interface: Child-to-child drawing sharing
+
+Often storybooks and picture books are basically books drawn by adults for children, which can lead to the artist or author not being able to think like a child. The main function of this interface is to facilitate the sharing of drawing books from child to child and to promote their understanding of reading.
+
+The interface is not categorized into several editions, and the audiobook is centered in the middle of the interface so that two users can read it at the same time. On the left and right side are two users with a real-time interface, where both users must draw their first impressions of the story or picture book in their drawing boards within a set time frame. When the time limit is reached, the user must click on the submit button at the bottom of the drawing board to submit their work to the sharing board located between the two user interfaces. The edit button and clear button are also available for users to modify and edit their work in the middle of their drawing. The main purpose of the sharing board is to allow both users to draw on their perceptions and each other's understanding to give them greater depth of understanding.
 
 
 
