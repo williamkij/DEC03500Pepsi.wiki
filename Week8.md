@@ -70,17 +70,17 @@ According to the interview, our prototype is divided into parent side and studen
 # Storyboard function prototype
 https://drive.google.com/file/d/1YxecBvwIKsTTa1Tkcyl9e8U-O675PLDW/view?usp=sharing
 
-##1/2 function about parents and children Remote Video Accompanying Tutoring
+## 1/2 function about parents and children Remote Video Accompanying Tutoring
 
 Design language: Arranging the same size video windows side by side brings the child and parent closer together, as the video windows reflect the fact that both people are at the same angle of view.
 
-###Working flow:
+### Working flow:
 When entering the storyboard stage, the parent interface is discussed separately from the child interface.
 
 The child interface is more focused on reading and has only one entry to the reading screen.
 /The parent interface functions more as an administrator and is equipped with a button to enter the child's version of the interface as well as a button to initiate video and voice calls, in addition to a button to enter the reading interface directly.
 
-###Function interface 
+### Function interface 
 
 Functions common to both user interfaces: video conferencing functions as well as storyboarding, drawing, and the ability to get help.
 
@@ -88,11 +88,11 @@ The child interface is more about promoting reading, so the storyboard takes up 
 
 In the parental part of the interface, the same functions as in the child's interface are removed. The parent interface is more about control and education. The storybook interface has been greatly reduced compared to the child interface, with a large writing tablet replacing part of the original storybook, which allows the parent to facilitate the child's understanding of the book through hand-drawing or writing when the child does not understand the details. When the parent clicks on the collaborative button, the real-time interface of the writing pad is also synchronized to the child's interface. The extra Like button is a great way for parents to encourage their child to read by clicking on the Like button when they have solved a problem, or when their reading skills have improved significantly.
 
-##2/2 Function about Child-to-child drawing sharing
+## 2/2 Function about Child-to-child drawing sharing
 
-###Design language: Often storybooks and picture books are basically books drawn by adults for children, which can lead to the artist or author not being able to think like a child. The main function of this interface is to facilitate the sharing of drawing books from child to child and to promote their understanding of reading.
+### Design language: Often storybooks and picture books are basically books drawn by adults for children, which can lead to the artist or author not being able to think like a child. The main function of this interface is to facilitate the sharing of drawing books from child to child and to promote their understanding of reading.
 
-###Function Interface: Child-to-child drawing sharing
+### Function Interface: Child-to-child drawing sharing
 
 Often storybooks and picture books are basically books drawn by adults for children, which can lead to the artist or author not being able to think like a child. The main function of this interface is to facilitate the sharing of drawing books from child to child and to promote their understanding of reading.
 
