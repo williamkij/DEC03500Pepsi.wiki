@@ -93,7 +93,8 @@ In the parental part of the interface, the same functions as in the child's inte
 ### Design language:
 Often storybooks and picture books are basically books drawn by adults for children, which can lead to the artist or author not being able to think like a child. The main function of this interface is to facilitate the sharing of drawing books from child to child and to promote their understanding of reading.
 
-### Function Interface: Child-to-child drawing sharing
+### Function Interface: 
+Child-to-child drawing sharing
 
 Often storybooks and picture books are basically books drawn by adults for children, which can lead to the artist or author not being able to think like a child. The main function of this interface is to facilitate the sharing of drawing books from child to child and to promote their understanding of reading.
 
