@@ -2,22 +2,29 @@
 
 ## Interview
 
+[Records Link](https://docs.google.com/document/d/1bi6klseQaU6HFxiSTpiqut-8lau6CJrExs1VhZBdif4/edit?usp=sharing)
+
 Seven interviewees were interviewed, including three children aged 4-6 years and three parents. Through the interview, We got some useful feedback, mainly on reading content, parent-child interaction, and safety. For example, in terms of content selection, we should focus on interactive stories; In terms of parent-child interaction, parents are more concerned about the setting of games, remote interaction, and other functions; In terms of safety, it is necessary to protect children's eyes and avoid being addicted to games. In addition, the interviewees also put forward some good suggestions, such as setting a character to give hints and explanations to children when they encounter problems.
 
-## Exist apps analysis
+## Exist Apps Analysis
+
+[Analysis Link](https://docs.google.com/document/d/1u95IlNsVCEbQ0HaDYztwysTG8ROmvncdROF_L70V26g/edit?usp=sharing)
 
 We found that the existing apps made little contribution to improving parent-child interaction. We plan to design parent-child competitive games, remote interaction, and children's peer story sharing to solve this problem.
 
 Many of the existing applications were given constructive suggestions for modifications that could be made to facilitate the parent-child relationship. The low-fi prototype is based on parent-child games and parent reading stories. The main purpose of the storyboard function is to help parents and children communicate at all times and to promote motivation and a better understanding of reading content between children.
 
 ## Affinity Diagram
-!https://drive.google.com/drive/folders/1PeCaxsf6MUHxZok3iZp6zod72oshqH6G?lfhs=2!
+
+[Diagram Link](https://drive.google.com/file/d/1zqTbUJbLTAWX3EK3sjRzXSwa2vqRTlm2/view?usp=sharing)
 
 ## Scenario
-!https://drive.google.com/drive/folders/1PeCaxsf6MUHxZok3iZp6zod72oshqH6G?lfhs=2!
+
+[Scenario Link](https://drive.google.com/file/d/16_54dhgtPK_gDO62KSeGssOAFP060bXG/view?usp=sharing)
 
 ## Storyboard
-https://drive.google.com/file/d/1YxecBvwIKsTTa1Tkcyl9e8U-O675PLDW/view?usp=sharing
+
+[Storyboard Link](https://drive.google.com/file/d/1YxecBvwIKsTTa1Tkcyl9e8U-O675PLDW/view?usp=sharing)
 
 ### Function about parents and children remote video accompanying tutoring
 
