@@ -8,7 +8,7 @@
 
 1. Tasks for parents
 
-(1)Enter Reading and Start Recording
+(1)Enter Reading and start recording
 
 (2)Answer a question for your child
 
@@ -16,7 +16,7 @@
 
 2. Tasks for children
 
-(1)Enter Reading and Start Recording
+(1)Enter Reading and start recording
 
 (2)Ask your parent for help
 
