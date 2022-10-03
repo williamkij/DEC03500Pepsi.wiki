@@ -13,8 +13,6 @@ Questions for next phrase:
 2. What is the reason why the function is meaningless？
 3. Can you understand the layout of the page？
 
-## Survey
-
 ## Exist app analysis
 
 We found that the existing apps made little contribution to improving parent-child interaction. We plan to design parent-child competitive games, remote interaction, and children's peer story sharing to solve this problem.
