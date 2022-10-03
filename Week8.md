@@ -6,7 +6,7 @@
 
 Seven interviewees were interviewed, including three children aged 4-6 years and three parents. Through the interview, We got some useful feedback, mainly on reading content, parent-child interaction, and safety. For example, in terms of content selection, we should focus on interactive stories; In terms of parent-child interaction, parents are more concerned about the setting of games, remote interaction, and other functions; In terms of safety, it is necessary to protect children's eyes and avoid being addicted to games. In addition, the interviewees also put forward some good suggestions, such as setting a character to give hints and explanations to children when they encounter problems.
 
-## Exist Apps Analysis
+## Existing Apps Analysis
 
 [Analysis Link](https://docs.google.com/document/d/1u95IlNsVCEbQ0HaDYztwysTG8ROmvncdROF_L70V26g/edit?usp=sharing)
 
