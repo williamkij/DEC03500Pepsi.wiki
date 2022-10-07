@@ -5,4 +5,4 @@
 # Week 09
 [Week 09 Issues and Solutions Link](https://docs.google.com/document/d/1vl1JQlsQLPxIXxea9tcHxBWFhZOgVN6ld6TYUTPEwa8/edit?usp=sharing)
 # Week 10
-[Week 10 Issues and Solutions](https://docs.google.com/document/d/1IOmNZvwLWMd738NhyS6xtwIwKgHcPq-DuNmRM-m3KhU/edit?usp=sharing)
+[Week 10 Issues and Solutions Link](https://docs.google.com/document/d/1IOmNZvwLWMd738NhyS6xtwIwKgHcPq-DuNmRM-m3KhU/edit?usp=sharing)
