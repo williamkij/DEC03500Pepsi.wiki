@@ -65,6 +65,12 @@ Because an audio book is another form of reading, which increases children’s i
 
 [Week 09 Requirements and Refinements Link](https://docs.google.com/document/d/1Dh6oYj9auk-llZt_agcydf9ufeFjsl7Dg6Inb7eLolk/edit?usp=sharing)
 
+## Refinements
+
+According to tutor's feedback, our products mainly have the following problems. First, our products have too many functions, which leads to the lack of innovation in each function. Second, our product usage scenarios are not clear, and we do not know when users will use our products. Based on this feedback, we decided to retain only the core functions: reading and games. In this way, we can focus on and do these two functions more creatively in the limited time.
+
+This week's user test focuses on two core functions: game and reading. Through interviews with parents and children's users, we learned that our reading links were not innovative enough, and compared with similar products, they did not arouse children's interest. So we decided to redesign the story and interaction.
+
 
 # Week 10
 [Week 10 Requirements and Refinements Link](https://docs.google.com/document/d/1pjKy_pXyjDeahMiRFgmOOQCLE0yY3egZhztngOq8x9Y/edit?usp=sharing)
