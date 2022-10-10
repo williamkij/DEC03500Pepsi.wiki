@@ -2,13 +2,21 @@
 [Overflow and Instruction Link](https://docs.google.com/document/d/1dBRy6WE0sXWaiH38BaqvitAl4nUte2S5tYX-xuvmcDs/edit?usp=sharing)
 # Draft
 [Draft Link](https://drive.google.com/drive/folders/18d0oybcOAWnYBaKt4IRCZ2fIfYAFYODe?usp=sharing)
-## Math Racing Game
-
 ## Word Practice game
 In order to provide a platform for parents and children to spend more time together and teach children more knowledge at the same time, even with the long distance, we design a game that is a way to make kids more interested. The name of game is the word practice game. The basic operation process of this game is that parents would pick one letter on their side to the conveyor belt first and send it out the next. Children would receive the letter which is sent out by their parents and the screen will automatically show the children how to write with some numbers guide. Children only need to follow the numbers starting from 1 to complete the learning of letters. The interaction between the child and the parent makes the child feel accompanied. Some sketches are shown below to turn ideas into visual patterns.
 <p align="center">
 <img src="https://user-images.githubusercontent.com/113483483/194893167-a289ec71-8490-4e58-b950-cd98bf37d30b.jpg" width="700" height="500">
 </p>
+
+## Math Racing Game
+In the original idea, we decided to design a simple competition game, allowing parents to participate in their children's learning in the form of games, so as to achieve the purpose of companionship. In addition, the draft shown in the image below is the parent's perspective. The "mobile" setting in the project is for a parent who is traveling and using a tablet in the hotel. Therefore, the top right corner shows a live video of their child who is playing a game with their parents. Our project aim to make parents and children feel like they are in the same space, even if they are in different places, so that the parents are able to achieve the purpose of companionship.
+The game mechanics are designed to be simple, with both parents and children answering simple math problems at the same time, finally helping their characters win the game.
+<p align="center">
+<img src="https://user-images.githubusercontent.com/90772163/194924956-e53382a8-6ba2-40a0-8fb9-5120571105ad.jpg" width="700" height="500">
+</p>
+
+
+
 
 
 # Version 1.0
