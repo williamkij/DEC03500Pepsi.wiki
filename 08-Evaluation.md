@@ -87,7 +87,31 @@ According to the results of the interview, some functions need to be improved. I
 # Week 11
 
 ## Time on Task
+
 [Week 11 Time on Task Link](https://docs.google.com/document/d/12vNNzXOGmrb1ahKTIp4QwsHmjnheVNGtq7wCECw89KI/edit?usp=sharing)
+
+### Question
+
+**Tasks for children and parents**
+
+Enter the page and select all the correct animals to participate in the activity
+Let all animals cross the bridge
+Enter the puzzle game and write C
+
+### Time Records
+
+<img width="611" alt="Screen Shot 2022-10-11 at 02 25 00" src="https://user-images.githubusercontent.com/111294312/194912934-c58fbf7b-1b9b-468f-9281-7099a234b18b.png">
+
+<img width="610" alt="Screen Shot 2022-10-11 at 02 25 13" src="https://user-images.githubusercontent.com/111294312/194912965-5fa9eee4-9c5c-42b6-990f-090aa769f6d7.png">
+
+<img width="610" alt="Screen Shot 2022-10-11 at 02 25 21" src="https://user-images.githubusercontent.com/111294312/194912980-61641461-658e-48c4-a45c-065536e09898.png">
+
+### Conclusion
+
+
+
+
+
 ## Think Aloud
 [Week 11 Think Aloud Link](https://docs.google.com/document/d/1EQUMc7FCGMPDiAG_f6GHcgXxHYOoDnmrVZFNIDSNhPs/edit?usp=sharing)
 ## Interview
