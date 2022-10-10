@@ -50,10 +50,10 @@ Interaction with peers (classmates) is also a good way for children to develop a
 
 ![1](https://user-images.githubusercontent.com/111294312/194852104-adc20374-59bf-4088-b46b-cc2fb02fef53.png)
 
-<img width="468" alt="2" src="https://user-images.githubusercontent.com/111294312/194852120-ceff8512-ad95-4c8a-aa05-871c8b12c756.png">
+![2](https://user-images.githubusercontent.com/111294312/194852374-8f0cef38-f930-4585-9b92-82fbd6f81bc7.png)
 
-<img width="468" alt="3" src="https://user-images.githubusercontent.com/111294312/194852134-8f57c4a8-0f90-45a5-beeb-3fd1eeb8b43b.png">
+![3](https://user-images.githubusercontent.com/111294312/194852391-a0f4e34d-aeb7-45c8-b314-c6b1ee8c8068.png)
 
-<img width="468" alt="4" src="https://user-images.githubusercontent.com/111294312/194852150-e4f54f54-92af-470b-83f9-1602ea6b7827.png">
+![4](https://user-images.githubusercontent.com/111294312/194852407-4193436b-e287-416e-b884-a8654d60a102.png)
 
 [Survey Link](https://docs.google.com/document/d/1LSh6Wyjo8eezkp2L9QS4sfqf2Ry5X_2Q-4qTutF2TyU/edit?usp=sharing)
