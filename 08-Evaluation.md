@@ -1,10 +1,29 @@
 # Week 09
 
-As this week's test is aimed at children (5-6 years old) as testers, it is difficult to do think aloud, so the method of time on task and interview is adopted.
-
 ## Time on Task
 
 [Week 09 Time on Task Link](https://docs.google.com/document/d/1FJFukvT-IuFlLR54KmmS172eWNgGvglmwWgPiL-K1yA/edit?usp=sharing)
+
+**Tasks for children**
+Enter reading interface and start recording
+Ask your parent for help
+Start one game with your parent
+
+**Tasks for parents**
+Enter reading interface and start recording
+Answer a question for your child
+Start one game with your child
+
+<img width="613" alt="Screen Shot 2022-10-11 at 01 43 32" src="https://user-images.githubusercontent.com/111294312/194905127-4dafdecd-993d-4c5e-b5f1-0640488ddbd5.png">
+
+<img width="611" alt="Screen Shot 2022-10-11 at 01 43 43" src="https://user-images.githubusercontent.com/111294312/194905164-b6eb032c-8f7b-41a9-bd95-dd71e6413613.png">
+
+<img width="612" alt="Screen Shot 2022-10-11 at 01 43 55" src="https://user-images.githubusercontent.com/111294312/194905179-98674a84-c730-42a0-bf02-76822577c6e2.png">
+
+**Time Records**
+
+
+
 
 ## Think Aloud
 
