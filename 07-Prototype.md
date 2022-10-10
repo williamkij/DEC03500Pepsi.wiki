@@ -7,9 +7,12 @@ In order to provide a platform for parents and children to spend more time toget
 <p align="center">
 <img src="https://user-images.githubusercontent.com/113483483/194893167-a289ec71-8490-4e58-b950-cd98bf37d30b.jpg" width="700" height="500">
 </p>
+
 # Version 1.0
+
 [Version 1.0 Link](https://drive.google.com/drive/folders/1Esljpq2VZiPj7FZc1_-YJHSgyUvSdiEM?usp=sharing)
-## Word Practice game
+
+## Word Practice Game
 The step in the following is to transform the sketches into an interactive screen. It means that it's time to turn the low prototype into the high prototype. Adding the color and special design that is suitable for the child. For example, Cute letter design, rich colors, simple operation, and so on. My choice is to turn the letters into small animals, which can catch the child's eye. Get them to notice what letters they need to learn next. The clear structure brings more convenience to both parent and child. They still could play with this game because of the simple operational steps, even though they are the first time for it.
 The main screen of this word practice game is displayed below.
 <p align="center">
