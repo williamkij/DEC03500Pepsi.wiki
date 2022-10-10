@@ -24,7 +24,7 @@ Interaction with peers (classmates) is also a good way for children to develop a
 
 **Goal:** Understand the perceptions, concerns, problems encountered, and requirements of children and parents on using mobile devices for reading.
 
-**Participants: **Children aged 3-6 and their parents.
+**Participants:** Children aged 3-6 and their parents.
 
 **Type:** Personal communication.
 
@@ -48,6 +48,12 @@ Interaction with peers (classmates) is also a good way for children to develop a
 
 # Survey
 
+![1](https://user-images.githubusercontent.com/111294312/194852104-adc20374-59bf-4088-b46b-cc2fb02fef53.png)
 
+<img width="468" alt="2" src="https://user-images.githubusercontent.com/111294312/194852120-ceff8512-ad95-4c8a-aa05-871c8b12c756.png">
+
+<img width="468" alt="3" src="https://user-images.githubusercontent.com/111294312/194852134-8f57c4a8-0f90-45a5-beeb-3fd1eeb8b43b.png">
+
+<img width="468" alt="4" src="https://user-images.githubusercontent.com/111294312/194852150-e4f54f54-92af-470b-83f9-1602ea6b7827.png">
 
 [Survey Link](https://docs.google.com/document/d/1LSh6Wyjo8eezkp2L9QS4sfqf2Ry5X_2Q-4qTutF2TyU/edit?usp=sharing)
