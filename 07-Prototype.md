@@ -66,6 +66,10 @@ All-screen pages are implemented on adobe xd, the screenshot of this game is sho
 <img src="https://user-images.githubusercontent.com/113483483/194904264-4427ee74-d35f-4819-b134-66e9eceeee45.PNG" width="700" height="500">
 </p>
 
+## Math Racing Game
+In the implementation of high-fidelity prototypes, we chose to use animal figures to represent the roles of parents and children in the game. The main reason for this is to attract the child's attention and thus achieve the goal of learning in the game. Parents and children can choose their animal characters on the interface before the game starts. Besides, considering that young children may have limitation on words. In the game interface, we try to use short words or pictures instead of instructions. 
+The following is a brief description of the game interface.
+
 
 
 # Version 2.0
