@@ -71,7 +71,7 @@ In the implementation of high-fidelity prototypes, we chose to use animal figure
 The following is a brief description of the game interface.
 </p>
 
-Step 1: As just mentioned, this is the interface where parents and children choose their roles. Depending on the role chosen by the parent and the child, the roles that enter the game are different. Here, the mother chooses the lion and the child chooses the panda.
+First, as just mentioned, this is the interface where parents and children choose their roles. Depending on the role chosen by the parent and the child, the roles that enter the game are different. Here, the mother chooses the lion and the child chooses the panda.
 </p>
 <i>Reminder: All of these interfaces are from mom's perspective.</i>
 <br/><br/>
