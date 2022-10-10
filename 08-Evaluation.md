@@ -110,8 +110,6 @@ Enter the puzzle game and write C
 
 
 
-
-
 ## Think Aloud
 [Week 11 Think Aloud Link](https://docs.google.com/document/d/1EQUMc7FCGMPDiAG_f6GHcgXxHYOoDnmrVZFNIDSNhPs/edit?usp=sharing)
 ## Interview
