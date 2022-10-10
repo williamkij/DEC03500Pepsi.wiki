@@ -69,6 +69,13 @@ All-screen pages are implemented on adobe xd, the screenshot of this game is sho
 ## Math Racing Game
 In the implementation of high-fidelity prototypes, we chose to use animal figures to represent the roles of parents and children in the game. The main reason for this is to attract the child's attention and thus achieve the goal of learning in the game. Parents and children can choose their animal characters on the interface before the game starts. Besides, considering that young children may have limitation on words. In the game interface, we try to use short words or pictures instead of instructions. 
 The following is a brief description of the game interface.
+</p>
+
+Step 1: As just mentioned, this is the interface where parents and children choose their roles. Depending on the role chosen by the parent and the child, the roles that enter the game are different. Here, the mother chooses the lion and the child chooses the panda.
+<p align="center">
+<img width="600" alt="image" src="https://user-images.githubusercontent.com/90772163/194929335-f5dc72e4-ff24-4f38-abd8-77b326738625.png">
+</p>
+
 
 
 
