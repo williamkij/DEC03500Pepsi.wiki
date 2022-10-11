@@ -114,7 +114,35 @@ According to the feedback from the first task, the children and parents did not 
 
 [Week 11 Think Aloud Link](https://docs.google.com/document/d/1EQUMc7FCGMPDiAG_f6GHcgXxHYOoDnmrVZFNIDSNhPs/edit?usp=sharing)
 
+### Records
 
+**(Participant 1, personal communication, October 11, 2022)**
+
+“The page is very beautiful. I can enter the main page according to the instructions. After reading the story on the main page, I don't know what I should do. I now understand that I need to turn the page. After understanding the page turning button, everything went smoothly”
+
+**(Participant 2, personal communication, October 11, 2022)**
+
+“The page is very good. I can realize how to complete the task according to the prompts. The prompt is very clear, and the operation is very simple. At the beginning of the game page, I didn't expect to click the balloon to enter the game interface.”
+
+**(Participant 3, personal communication, October 11, 2022)**
+
+“The page is very nice. I can follow the prompts for all tasks”
+
+**(Participant 4, personal communication, October 11, 2022)**
+
+“Realize that turning pages takes time. The instructions were still clear, and it was easy to complete the task. It is also easy to enter the game page and operate.”
+
+**(Participant 5, personal communication, October 11, 2022)**
+
+“The task information prompt is very clear, and it takes a certain time to find the button. The second task was well completed. The third task is fun and easy to operate.”
+
+**(Participant 6, personal communication, October 11, 2022)**
+
+“The page is good and the story is good. The link is very creative and easy to complete. The game is well integrated with the story, and it is easy to understand the game operation.”
+
+### Conclusion
+
+Through the record, I realized that the buttons for turning pages and entering the game were not prominent enough. The solution is to make three-dimensional buttons, so that users can immediately notice these buttons.
 
 ## Interview
 [Week 11 Interview Link](https://docs.google.com/document/d/1SCWAZpbtNLF4_PksyN-grE-ZpSJIWHR1sgGrhyJAUuo/edit?usp=sharing)
