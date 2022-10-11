@@ -87,8 +87,22 @@ First, as just mentioned, this is the interface where parents and children choos
 <p align="center">
 <img width="600" alt="image" src="https://user-images.githubusercontent.com/90772163/194929335-f5dc72e4-ff24-4f38-abd8-77b326738625.png">
 </p>
-
-
+Basically, it has two types of games. One is to count the number of animals and the other is the addition within 10. In addition, it intends to teach children some simple words such as egg, penguin, lion, etc.  
+<br>
+The figure below shows a counting problem. If the mother's answer is correct, the mother will move forward on behalf of the character "lion", otherwise the child “panda” will move forward.  they win the race.
+<p align="center">
+<img width="600" alt="image" src="https://user-images.githubusercontent.com/90772163/195055379-169bdc8f-51b2-464d-9707-dcb02a2c33b6.png">
+</p>
+Furthermore, the following picture shows the types of addition problems. Once mom or the kids catch up to Tweety, they win the race.
+<br>
+<p align="center">
+<img width="600" alt="image" src="https://user-images.githubusercontent.com/90772163/195064094-fc262f92-9c42-4eb5-9993-36f3fd971365.png">
+</p>
+Here are all the game interfaces, please check and play on Adobe XD for specific interactions between interfaces.
+<br>
+<p align="center">
+<img src="https://user-images.githubusercontent.com/90772163/195067556-d940c867-3e08-48cd-9613-624f32edfe71.png" width="700">
+</p>
 
 
 # Version 2.0
