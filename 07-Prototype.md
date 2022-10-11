@@ -3,7 +3,7 @@
 # Draft
 [Draft Link](https://drive.google.com/drive/folders/18d0oybcOAWnYBaKt4IRCZ2fIfYAFYODe?usp=sharing)
 ## Remote collaborative reading
-
+![](https://github.com/williamkij/DEC03500Pepsi/blob/main/picture/draft.png)
 ## Word Practice game
 In order to provide a platform for parents and children to spend more time together and teach children more knowledge at the same time, even with the long distance, we design a game that is a way to make kids more interested. The name of game is the word practice game. The basic operation process of this game is that parents would pick one letter on their side to the conveyor belt first and send it out the next. Children would receive the letter which is sent out by their parents and the screen will automatically show the children how to write with some numbers guide. Children only need to follow the numbers starting from 1 to complete the learning of letters. The interaction between the child and the parent makes the child feel accompanied. Some sketches are shown below to turn ideas into visual patterns.
 <p align="center">
