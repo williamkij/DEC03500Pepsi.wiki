@@ -3,6 +3,9 @@
 # Draft
 [Draft Link](https://drive.google.com/drive/folders/18d0oybcOAWnYBaKt4IRCZ2fIfYAFYODe?usp=sharing)
 ## Remote collaborative E-reading
+
+**The demo images are excerpted from Prototype, the full prototype can be viewed through the link**
+
 The original concept was for parents to remotely accompany their children for reading. Below is a low-fidelity part of the prototype when it was originally designed. The overall framework of the prototype is divided into two versions, a parent interface version and a child interface version, with interaction between the two versions. The difference is that the parent interface has more content and layout that the child port does not have. For the child interface, the design was kept simple considering that the audience group is children aged 3-6. The parent interface has more educational features to guide children, and the parent reading frame can be used to guide children to read and understand by clicking on the writing board icon to bring up the writing board for drawing. We also have a side-by-side live video call to help parents and children connect better and promote the relationship between parents and children. The Writing Board button in the child interface brings up another feature, which is the ability for two children to read through a book together online, draw the content, and then share it with each other to gain more insight.
 
 ![](https://github.com/williamkij/DEC03500Pepsi/blob/main/picture/draft.png)
