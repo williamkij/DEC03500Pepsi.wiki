@@ -125,6 +125,9 @@ Reading function 2 is also designed to facilitate parents' reading with their ch
 
 ![](https://github.com/williamkij/DEC03500Pepsi/blob/main/picture/Version2.0-2.jpg)
 ### Video Call Companion E-Reading---Reading Function 2 & Gaming function
+
+In reading feature 3, the storyline progresses to the end stage, where the animals enter the amusement park and need to choose a facility to play. These two games are a combination of the Math Racing Game and Word Practice Game from Prototype 2.0, presented in the form of two amusement park facilities, and when the user clicks on any of the facilities, they will enter the game represented by that facility. game session. These two games are played by parents to guide their children to play, and at the same time to introduce their children to the 26 letters of the alphabet and knowledge of mathematics, etc. This is a relaxation session after reading, in which parents and children participate in a game competition together to deepen the relationship between them. The competition stimulates the child's competitive spirit and makes it easier to focus on the knowledge present in the game. The final page is set up as an appendix to the entire story reading and includes all the natural things that appear in the storybook to help the child recall. It also tests the child's comprehension of this piece of reading.
+
 ![](https://github.com/williamkij/DEC03500Pepsi/blob/main/picture/Version2.0-3.jpg)
 
 # Final Product
