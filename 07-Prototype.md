@@ -120,6 +120,9 @@ Function 1 shows the first scenario of the prototype and how the parent and chil
 
 ![](https://github.com/williamkij/DEC03500Pepsi/blob/main/picture/Version2.0-1.jpg)
 ### Video Call Companion E-Reading---Reading Function 2
+
+Reading function 2 is also designed to facilitate parents' reading with their children and to encourage children to absorb the knowledge in the book more quickly by matching the reading book with some educational activities. The main function of this part is to help the remaining two animals to cross the bridge, the user needs to select the best transportation through the current storybook page to help the target animal to cross the bridge, successful matching transportation will send the target animal to the other side. Failure to select a vehicle will result in a try again error warning, making the user try again. This feature phase takes the same pattern as the previous one, and the parent and child versions can be switched between the two circular icons in the bottom left corner. This time the scene is labeled for all the things on the picture side of the reading book, promoting the child to remember the names of these everyday things while completing the tasks given in the written text. Parents compete with their children through the toggle button to see who will send their respective animals to the other side of the river first, increasing the relationship between parent and child.
+
 ![](https://github.com/williamkij/DEC03500Pepsi/blob/main/picture/Version2.0-2.jpg)
 ### Video Call Companion E-Reading---Reading Function 2 & Gaming function
 ![](https://github.com/williamkij/DEC03500Pepsi/blob/main/picture/Version2.0-3.jpg)
