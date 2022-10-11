@@ -96,6 +96,7 @@ First, as just mentioned, this is the interface where parents and children choos
 ### Video Call Companion E-Reading---Reading Function 1
 ![](https://github.com/williamkij/DEC03500Pepsi/blob/main/picture/Version2.0-1.jpg)
 ### Video Call Companion E-Reading---Reading Function 2
+![](https://github.com/williamkij/DEC03500Pepsi/blob/main/picture/Version2.0-2.jpg)
 ### Video Call Companion E-Reading---Reading Function 2 & Gaming function
 
 # Final Product
