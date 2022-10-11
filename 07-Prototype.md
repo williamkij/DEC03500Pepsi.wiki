@@ -2,7 +2,7 @@
 [Overflow and Instruction Link](https://docs.google.com/document/d/1dBRy6WE0sXWaiH38BaqvitAl4nUte2S5tYX-xuvmcDs/edit?usp=sharing)
 # Draft
 [Draft Link](https://drive.google.com/drive/folders/18d0oybcOAWnYBaKt4IRCZ2fIfYAFYODe?usp=sharing)
-## Remote collaborative reading
+## Remote collaborative E-reading
 ![](https://github.com/williamkij/DEC03500Pepsi/blob/main/picture/draft.png)
 ## Word Practice game
 In order to provide a platform for parents and children to spend more time together and teach children more knowledge at the same time, even with the long distance, we design a game that is a way to make kids more interested. The name of game is the word practice game. The basic operation process of this game is that parents would pick one letter on their side to the conveyor belt first and send it out the next. Children would receive the letter which is sent out by their parents and the screen will automatically show the children how to write with some numbers guide. Children only need to follow the numbers starting from 1 to complete the learning of letters. The interaction between the child and the parent makes the child feel accompanied. Some sketches are shown below to turn ideas into visual patterns.
@@ -24,6 +24,8 @@ The game mechanics are designed to be simple, with both parents and children ans
 # Version 1.0
 
 [Version 1.0 Link](https://drive.google.com/drive/folders/1Esljpq2VZiPj7FZc1_-YJHSgyUvSdiEM?usp=sharing)
+
+## Remote collaborative E-reading
 
 ## Word Practice Game
 The step in the following is to transform the sketches into an interactive screen. It means that it's time to turn the low prototype into the high prototype. Adding the color and special design that is suitable for the child. For example, Cute letter design, rich colors, simple operation, and so on. My choice is to turn the letters into small animals, which can catch the child's eye. Get them to notice what letters they need to learn next. The clear structure brings more convenience to both parent and child. They still could play with this game because of the simple operational steps, even though they are the first time for it.
