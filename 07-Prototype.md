@@ -111,6 +111,9 @@ Here are all the game interfaces, please check and play on Adobe XD for specific
 [Version 2.0 Link](https://drive.google.com/drive/folders/1gdFftIL9cSig6wIJQ6lZaGSg8W2o0cok?usp=sharing)
 
 ## Remote collaborative E-reading
+
+Based on the user feedback from the second prototype and the results of the second stand up discussion. We have made a lot of changes to the prototype and discarded some unimportant functional elements in the interface. For example, in the previous prototype, the writing pad was a little too abrupt, and it was likely that the user did not know what to do, which did not show well the concept of parental support and education for children. We kept the function of AR head swap call and adapted the call box of both parties based on their respective interfaces, which is closer to the real-life video call usage mode. We enlarged the content of the reading book and reduced the video call box. This is more in consideration of the fact that the core concept is mainly focused on reading, and the Moscow method is used to rank the importance of each function. In the new prototype, the dual-version entry mode was removed and the switch function built into the interface was adopted to ensure effective interaction between parents and children. Finally, the game function was combined with the main reading function in its entirety, and this time the prototype is more like a natural transition to the whole.
+
 ### Video Call Companion E-Reading---Reading Function 1
 ![](https://github.com/williamkij/DEC03500Pepsi/blob/main/picture/Version2.0-1.jpg)
 ### Video Call Companion E-Reading---Reading Function 2
