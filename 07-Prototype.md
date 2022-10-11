@@ -4,7 +4,7 @@
 [Draft Link](https://drive.google.com/drive/folders/18d0oybcOAWnYBaKt4IRCZ2fIfYAFYODe?usp=sharing)
 ## Remote collaborative E-reading
 
-**The demo images are excerpted from Prototype, the full prototype can be viewed through the link**
+**(The demo images are excerpted from Prototype, the full prototype can be viewed through the link)**
 
 The original concept was for parents to remotely accompany their children for reading. Below is a low-fidelity part of the prototype when it was originally designed. The overall framework of the prototype is divided into two versions, a parent interface version and a child interface version, with interaction between the two versions. The difference is that the parent interface has more content and layout that the child port does not have. For the child interface, the design was kept simple considering that the audience group is children aged 3-6. The parent interface has more educational features to guide children, and the parent reading frame can be used to guide children to read and understand by clicking on the writing board icon to bring up the writing board for drawing. We also have a side-by-side live video call to help parents and children connect better and promote the relationship between parents and children. The Writing Board button in the child interface brings up another feature, which is the ability for two children to read through a book together online, draw the content, and then share it with each other to gain more insight.
 
@@ -31,6 +31,9 @@ The game mechanics are designed to be simple, with both parents and children ans
 [Version 1.0 Link](https://drive.google.com/drive/folders/1Esljpq2VZiPj7FZc1_-YJHSgyUvSdiEM?usp=sharing)
 
 ## Remote collaborative E-reading
+
+**(The demo images are excerpted from Prototype, the full prototype can be viewed through the link)**
+
 Based on the initial low-fidelity prototype design, through the stand-up meeting and user feedback, we analyzed that most of the functions in the prototype were realistic and lacked some innovation. In response, we improved the prototype with high fidelity and used AR to make children chat with their parents during reading in a cartoon atmosphere that they like, thus promoting their interest in learning to read. There are many features in the parent interface to help children read better, and the parent can use the orange "Collaborate" button to control the child's learning progress or to view the child's interface. During this period, the child cannot do anything extra with his or her interface, which strengthens the parent's ability to check the quality of the child's learning. For the child's interface, the orange "Writing Pad" button can be clicked to collaborate with the parent using a writing pad, which can be used to facilitate understanding of the story on this page. When both parents and children have finished drawing a storyline, they can download the drawing. By clicking the download button in the upper left corner of the tablet, the parent-child relationship is fostered by keeping a record of the parent-child collaboration. The same blue "search" button provides small prompts for children to help them understand the plot, tasks, and main idea of the book.
 
 ### AR Face Swap Newsletter Reading
@@ -114,6 +117,8 @@ Here are all the game interfaces, please check and play on Adobe XD for specific
 [Version 2.0 Link](https://drive.google.com/drive/folders/1gdFftIL9cSig6wIJQ6lZaGSg8W2o0cok?usp=sharing)
 
 ## Remote collaborative E-reading
+
+**(The demo images are excerpted from Prototype, the full prototype can be viewed through the link)**
 
 Based on the user feedback from the second prototype and the results of the second stand up discussion. We have made a lot of changes to the prototype and discarded some unimportant functional elements in the interface. For example, in the previous prototype, the writing pad was a little too abrupt, and it was likely that the user did not know what to do, which did not show well the concept of parental support and education for children. We kept the function of AR head swap call and adapted the call box of both parties based on their respective interfaces, which is closer to the real-life video call usage mode. We enlarged the content of the reading book and reduced the video call box. This is more in consideration of the fact that the core concept is mainly focused on reading, and the Moscow method is used to rank the importance of each function. In the new prototype, the dual-version entry mode was removed and the switch function built into the interface was adopted to ensure effective interaction between parents and children. Finally, the game function was combined with the main reading function in its entirety, and this time the prototype is more like a natural transition to the whole.
 
