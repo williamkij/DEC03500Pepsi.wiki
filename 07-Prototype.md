@@ -95,6 +95,7 @@ First, as just mentioned, this is the interface where parents and children choos
 ## Remote collaborative E-reading
 ### Video Call Companion E-Reading---Reading Function 1
 ### Video Call Companion E-Reading---Reading Function 2
+### Video Call Companion E-Reading---Reading Function 2 & Gaming function
 
 # Final Product
 [Final Product Link](https://drive.google.com/drive/folders/1OPRaBIN8im06iFu6oHldKuh4ZtuKXB3a?usp=sharing)
