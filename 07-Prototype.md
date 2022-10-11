@@ -93,5 +93,8 @@ First, as just mentioned, this is the interface where parents and children choos
 [Version 2.0 Link](https://drive.google.com/drive/folders/1gdFftIL9cSig6wIJQ6lZaGSg8W2o0cok?usp=sharing)
 
 ## Remote collaborative E-reading
+### Video Call Companion E-Reading---Reading Function 1
+### Video Call Companion E-Reading---Reading Function 2
+
 # Final Product
 [Final Product Link](https://drive.google.com/drive/folders/1OPRaBIN8im06iFu6oHldKuh4ZtuKXB3a?usp=sharing)
