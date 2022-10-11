@@ -26,6 +26,7 @@ The game mechanics are designed to be simple, with both parents and children ans
 [Version 1.0 Link](https://drive.google.com/drive/folders/1Esljpq2VZiPj7FZc1_-YJHSgyUvSdiEM?usp=sharing)
 
 ## Remote collaborative E-reading
+### AR Face Swap Newsletter Reading
 ![](https://github.com/williamkij/DEC03500Pepsi/blob/main/picture/Version1.0-1.jpg)
 ## Word Practice Game
 The step in the following is to transform the sketches into an interactive screen. It means that it's time to turn the low prototype into the high prototype. Adding the color and special design that is suitable for the child. For example, Cute letter design, rich colors, simple operation, and so on. My choice is to turn the letters into small animals, which can catch the child's eye. Get them to notice what letters they need to learn next. The clear structure brings more convenience to both parent and child. They still could play with this game because of the simple operational steps, even though they are the first time for it.
