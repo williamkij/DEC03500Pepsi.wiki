@@ -156,6 +156,18 @@ Welcome to the DEC03500Pepsi wiki!
 
 3. [Conclusion](https://github.com/williamkij/DEC03500Pepsi/wiki/08-Evaluation#conclusion-3)
 
+[Think Aloud](https://github.com/williamkij/DEC03500Pepsi/wiki/08-Evaluation#think-aloud-1)
+
+1. [Records](https://github.com/williamkij/DEC03500Pepsi/wiki/08-Evaluation#records-2)
+
+2. [Conclusion](https://github.com/williamkij/DEC03500Pepsi/wiki/08-Evaluation#conclusion-4)
+
+[Interview](https://github.com/williamkij/DEC03500Pepsi/wiki/08-Evaluation#interview-1)
+
+1. [Records](https://github.com/williamkij/DEC03500Pepsi/wiki/08-Evaluation#records-3)
+
+2. [Conclusion](https://github.com/williamkij/DEC03500Pepsi/wiki/08-Evaluation#conclusion-5)
+
 # 09 Video
 
 # 10 Poster
