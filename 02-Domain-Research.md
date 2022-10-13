@@ -1,4 +1,6 @@
-# Research papers
+# Week 6
+
+## Research papers
 
 Klebanov et al. (2019) emphasized that reading ability played a very important role in one's life, education, and career, and reading interest must be developed from early childhood. Nevertheless, in a children's reading evaluation report, Mullis et al.  (2017) indicated that the number (57%) of children who are not interested in reading exceeds the number (43%) of children who love reading. Therefore, it is very meaningful to use modern technology to help preschool children increase their reading interests and abilities. Cesário et al. (2016) discussed that mobile devices are gradually integrated into children's lives and using mobile devices to read will promote their reading motivation. However, preschool children may encounter some problems when using mobile devices, resulting in loss of interest in reading. For example, Xu et al. (2019) raised the problem that many preschool children may not know how to turn pages because they have little experience in operating mobile devices, or parents may have some concerns about children's use of mobile devices. In order to solve these problems, we considered designing an application used on mobile devices (e.g., tablets) to help children increase their reading interest and ability through social interactions.
 
@@ -6,17 +8,17 @@ Vezzoli et al. (2020) elaborated on the assistive role of parents in children's 
 
 As mentioned before, our field of study is related to children's e-reading; thus, the primary target audience for our application is children. López-Escribano et al. (2021) claimed that compared with traditional paper stories, e-reading is able to improve phonological awareness and vocabulary in children under the age of seven. Similarly, Estevez-Menendez et al. (2019) also found that children aged 3-6 had better vocabulary receptivity and story memory when reading on a tablet. Therefore, combining the results of the two studies, the primary audience for our project is children aged 3-6. According to previous studies (research, interviews, and surveys), children, as the project's primary target audience, are not attracted to text-filled print and e-books. Also, due to their young age and lack of experience operating electronic devices, children often need to turn to their parents when using them. Furthermore, children want to read in the company of their parents. In the interview, a mother mentioned that her child loves to read because she is reading.
 
-# Existing solutions
+## Existing solutions
 
-## Parent-child interaction
+### Parent-child interaction
 
 It is very important for preschool children to read as a foundation for good habits throughout their lives. As a general rule, preschool children do not like to read, and parental guidance is particularly important in promoting their interest in reading. “Story Visit: Family Video Chat and Connected E-Books" by Hayes Raffle, Glenda Revelle et al. illustrates a good application that helps families and children to read together remotely in a social setting. The Storyvisit application interface integrates video conferencing and e-book functionality, similar to asynchronous video sharing, so that adults and children can see each other and look through a book at the same time (Raffle et al., 2011), which is a great way to facilitate interactive contact between parents and young children. Often parents are not always available to their children due to their demanding workloads. The combination of video conferencing and e-books is a great way to bring parents and children together. Based on the fact that video conferencing is a window of equal size for two people, this facilitates the child and parent to feel each other's perspective, thus achieving the effect of the reality of the parent being there for the child. The two-way interaction between parent and child, based on the fact that parents and children can look through the books together on the same e-book surface, promotes a social bond between children and parents and helps parents to keep an eye on their children's reading trends in real time and to talk to them about the storyline, among other things, providing a good level of interaction. At the same time, because e-books can bring a good social connection to parents and children. On the flip side, reading software also poses many health risks. According to research, the continued use of e-books has the potential to cause permanent damage to the retina of young children (BookTrust, 2016). This suggests that the continued use of electronic books to promote children's interest in reading can, to a certain extent, cause eye damage, especially in young children with developing eyes. The radiation from e-books and even video conferencing can be extremely harmful to young children.
 
-## Same age peer interaction
+### Same age peer interaction
 
 Interaction with peers (classmates) is also a good way for children to develop an interest in reading and to improve their skills. Popular to say, the current educational philosophy in mainstream schools encourages collaboration and discussion among students as a way of thinking critically about a piece of knowledge. The “Kid in Story Book Maker'', a collaborative reading app developed by “Locomotive Labs”, is a great way to encourage collaboration between young children through reading. The ultimate aim of the application is for children to create a storyboard from their understanding of a story, and to share it with other children in order to achieve a greater understanding of the story. In the process of creating their own storyboards, children simply draw their own stories based on their own impressions of the story and are free to create anything else. This gives full play to the children's imagination and stimulates their interest in reading stories and books. At the end, the children share their drawings with the other children, thus accelerating their understanding of the story, as the preschool children's drawings can only be understood more quickly by children of the same education level, which is more useful than many illustrated story books. In contrast, the Kid in Story Book Maker has fewer story templates, with only 12 to choose from. This inevitably means that children may not be able to choose the story templates they like, which may lead to them losing interest in drawing the story, thus rendering the application pointless. Secondly, technical issues are also a disadvantage to be considered, as the app requires a lot of internet manipulation, which may make it difficult for young users to understand and get up and running, as it requires uploading their drawings to the app interface for storage and publishing. Even now, in the age of the Internet, young children's understanding of the Internet cannot be assessed effectively, and it is often difficult for them to respond effectively to technical manipulation.
 
-# Interview
+## Interview
 
 **Goal:** Understand the perceptions, concerns, problems encountered, and requirements of children and parents on using mobile devices for reading.
 
@@ -40,12 +42,12 @@ Interaction with peers (classmates) is also a good way for children to develop a
 
 • Participant 6 (a father of a boy aged 6) said that after reading, he was not sure how many words or sentences his son had mastered, so he suggested that there could be some ways to help him understand his child's mastery. In addition, he mentioned that his son was very interested in audio books which allow him to read without hurting eyes. (Personal communication, August 29, 2022)
 
-# Survey
+## Survey
 
 ![1](https://user-images.githubusercontent.com/111294312/194852104-adc20374-59bf-4088-b46b-cc2fb02fef53.png)
 ![2](https://user-images.githubusercontent.com/111294312/194852374-8f0cef38-f930-4585-9b92-82fbd6f81bc7.png)
 ![3](https://user-images.githubusercontent.com/111294312/194852391-a0f4e34d-aeb7-45c8-b314-c6b1ee8c8068.png)
 ![4](https://user-images.githubusercontent.com/111294312/194852407-4193436b-e287-416e-b884-a8654d60a102.png)
 
-# Get problem space
+## Get problem space
 
