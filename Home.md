@@ -22,7 +22,7 @@ Welcome to the DEC03500Pepsi wiki!
 
 [Research Paper](https://github.com/williamkij/DEC03500Pepsi/wiki/02-Domain-Research#research-papers)
 
-[Existing Apps Analysis](https://github.com/williamkij/DEC03500Pepsi/wiki/02-Domain-Research#exisiting-apps-analysis)
+[Existing solutions](https://github.com/williamkij/DEC03500Pepsi/wiki/02-Domain-Research#existing-solutions)
 
 [Interview](https://github.com/williamkij/DEC03500Pepsi/wiki/02-Domain-Research#interview)
 
