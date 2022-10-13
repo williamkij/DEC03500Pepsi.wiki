@@ -6,7 +6,7 @@ Vezzoli et al. (2020) elaborated on the assistive role of parents in children's 
 
 As mentioned before, our field of study is related to children's e-reading; thus, the primary target audience for our application is children. López-Escribano et al. (2021) claimed that compared with traditional paper stories, e-reading is able to improve phonological awareness and vocabulary in children under the age of seven. Similarly, Estevez-Menendez et al. (2019) also found that children aged 3-6 had better vocabulary receptivity and story memory when reading on a tablet. Therefore, combining the results of the two studies, the primary audience for our project is children aged 3-6. According to previous studies (research, interviews, and surveys), children, as the project's primary target audience, are not attracted to text-filled print and e-books. Also, due to their young age and lack of experience operating electronic devices, children often need to turn to their parents when using them. Furthermore, children want to read in the company of their parents. In the interview, a mother mentioned that her child loves to read because she is reading.
 
-# Existence Apps Analysis
+# Existing solutions
 
 ## Parent-child interaction
 
