@@ -64,25 +64,25 @@ Week12
 
 # Issues & Solutions
 
-## Week 06 07 - First round of user testing
+## Week 06 07 - Reduced functionality
 
 [Issues](https://github.com/williamkij/DEC03500Pepsi/wiki/06-Issues-&-Solutions#issues)
 
 [Solutions](https://github.com/williamkij/DEC03500Pepsi/wiki/06-Issues-&-Solutions#solutions)
 
-## Week 08
+## Week 08 - Focus on core function
 
 [Issues](https://github.com/williamkij/DEC03500Pepsi/wiki/06-Issues-&-Solutions#issues-1)
 
 [Solutions](https://github.com/williamkij/DEC03500Pepsi/wiki/06-Issues-&-Solutions#solutions-1)
 
-## Week 09
+## Week 09 - Focus on interaction
 
 [Issues](https://github.com/williamkij/DEC03500Pepsi/wiki/06-Issues-&-Solutions#issues-2)
 
 [Solutions](https://github.com/williamkij/DEC03500Pepsi/wiki/06-Issues-&-Solutions#solutions-2)
 
-## Week 10
+## Week 10 - Deep thinking of product
 
 [Issues](https://github.com/williamkij/DEC03500Pepsi/wiki/06-Issues-&-Solutions#issues-3)
 
