@@ -90,8 +90,13 @@ Week12
 
 # Prototype
 
+## Overflow & Instruction
 
-[Overflow and instruction](https://github.com/williamkij/DEC03500Pepsi/wiki/07-Prototype#overflow-and-instruction)
+## Draft
 
-[Draft](https://github.com/williamkij/DEC03500Pepsi/wiki/07-Prototype#draft)
+[Remote collaborative E-reading](https://github.com/williamkij/DEC03500Pepsi/wiki/07-Prototype#remote-collaborative-e-reading)
+
+[Word Practice game](https://github.com/williamkij/DEC03500Pepsi/wiki/07-Prototype#word-practice-game)
+
+[Math Racing Game](https://github.com/williamkij/DEC03500Pepsi/wiki/07-Prototype#math-racing-game)
 
