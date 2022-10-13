@@ -100,3 +100,14 @@ Week12
 
 [Math Racing Game](https://github.com/williamkij/DEC03500Pepsi/wiki/07-Prototype#math-racing-game)
 
+## Version 1.0
+
+[Remote collaborative E-reading](https://github.com/williamkij/DEC03500Pepsi/wiki/07-Prototype#remote-collaborative-e-reading-1)
+
+[Word Practice Game](https://github.com/williamkij/DEC03500Pepsi/wiki/07-Prototype#word-practice-game-1)
+
+[Math Racing Game](https://github.com/williamkij/DEC03500Pepsi/wiki/07-Prototype#math-racing-game-1)
+
+## Version 2.0
+
+
