@@ -124,6 +124,12 @@ Welcome to the DEC03500Pepsi wiki!
 
 # 08 Evaluation
 
+[Week 09](https://github.com/williamkij/DEC03500Pepsi/wiki/08-Evaluation#week-09)
+
+1. [Time on Task](https://github.com/williamkij/DEC03500Pepsi/wiki/08-Evaluation#time-on-task)
+
+[Question](https://github.com/williamkij/DEC03500Pepsi/wiki/08-Evaluation#question)
+
 
 
 # 09 Video
