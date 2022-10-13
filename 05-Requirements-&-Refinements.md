@@ -89,3 +89,9 @@ Because some parents often need to travel on business, they hope to communicate 
  
 **Provide interactive competitive games for children, parents, or peers.**
 Because games can increase children's interests, parents can also evaluate children's reading achievements through games. At the same time, interactive games can also enhance the parent-child relationships.
+
+# Week 11
+
+## Refinements
+
+## Requirements
