@@ -114,7 +114,6 @@ Here are all the game interfaces, please check and play on Adobe XD for specific
 
 
 # Version 2.0
-[Version 2.0 Link](https://drive.google.com/drive/folders/1gdFftIL9cSig6wIJQ6lZaGSg8W2o0cok?usp=sharing)
 
 ## Remote collaborative E-reading
 
@@ -139,4 +138,4 @@ In reading feature 3, the storyline progresses to the end stage, where the anima
 ![](https://github.com/williamkij/DEC03500Pepsi/blob/main/picture/Version2.0-3.jpg)
 
 # Final Product
-[Final Product Link](https://drive.google.com/drive/folders/1OPRaBIN8im06iFu6oHldKuh4ZtuKXB3a?usp=sharing)
+
