@@ -2,7 +2,7 @@
 
 ## Refinements
 
-According to a new round of user testing, parents believe that it is unnecessary to limit children's reading time, which will affect their enthusiasm for reading. If children are tired, they will choose to stop and do other things. In addition, parents strongly oppose providing the story mode in front of the window, because it will affect children's sleep. If necessary, parents will read to children.
+According to research paper, exist app, interview and survey, we delete all redundant functions and divide them into three modules: remote reading, games and regular functions. Each module contains 3 functions.
 
 ## Requirements
 
