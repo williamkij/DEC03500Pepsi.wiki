@@ -38,7 +38,7 @@ Week12
 
 # Requirements & Refinements
 
-## Week 06 07
+## Week 06 07 - First round of user testing
 
 [Refinements](https://github.com/williamkij/DEC03500Pepsi/wiki/05-Requirements-&-Refinements#refinements)
 
@@ -64,7 +64,7 @@ Week12
 
 # Issues & Solutions
 
-## Week 06 07
+## Week 06 07 - First round of user testing
 
 [Issues](https://github.com/williamkij/DEC03500Pepsi/wiki/06-Issues-&-Solutions#issues)
 
