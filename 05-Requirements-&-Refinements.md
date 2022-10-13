@@ -57,7 +57,7 @@ Because this function can make children more involved in the story scene, increa
 
 ## Refinements
 
-First assessment this week. It is found that many functions are redundant, and the core functions are not highlighted enough: parents and children read and play through remote videos. So we deleted the functions again, leaving four core functions. In addition, the guidance is not very clear, so we will make the icon clearer and add more text prompts. Finally, we will focus on improving interactivity. Games and stories will be designed together to make the whole app more immersive, which can also make our products significantly different from other products.
+First assessment this week. It is found that many functions are redundant, and the core functions are not highlighted enough: parents and children read and play through remote videos. So we deleted the functions again, leaving four core functions. In addition, the guidance is not very clear, so we will make the icon clearer and add more text prompts. Finally, we will focus on improving interactivity. 
 
 ## Requirements
 
@@ -77,9 +77,7 @@ Because this function can evaluate whether children really understand the conten
 
 ## Refinements
 
-According to tutor's feedback, our whiteboard function is not clear enough to understand its significance. In addition, the most important thing is that it is not clear what we can bring to users, or what users can learn from us. According to the final creativity, we decided to delete the whiteboard because it was not involved in the story. In addition, through discussion, we once again clarified the outcome brought by users: improve children's reading ability through reading, and provide parents with a meaningful parent-child activity.
-
-This week we combined stories and games to form a story, so we mainly tested the interactivity and innovation of our new design. Parents and children affirmed the innovation of the design, because they felt that the design had a strong sense of substitution, allowing children to learn and feel happy at the same time. The disadvantage is that some connections are not clear enough, and the details need to be modified.
+According to tutor's feedback, our whiteboard function is not clear enough to understand its significance. In addition, the most important thing is that it is not clear what we can bring to users, or what users can learn from us. According to the final creativity, we decided to delete the whiteboard because it was not involved in the story. In addition, through discussion, we once again clarified the outcome brought by users: improve children's reading ability through reading, and provide parents with a meaningful parent-child activity. Finally, we decide to combined stories and games to form a story, which can also make our products significantly different from other products.
 
 ## Requirements
 
