@@ -2,8 +2,6 @@
 
 ## Time on Task
 
-[Week 09 Time on Task Link](https://docs.google.com/document/d/1FJFukvT-IuFlLR54KmmS172eWNgGvglmwWgPiL-K1yA/edit?usp=sharing)
-
 ### Question
 
 **Tasks for children**
@@ -32,8 +30,6 @@ On the whole, the design of the reading interface is relatively smooth, but the 
 
 ## Think Aloud
 
-[Week 09 Think Aloud Link](https://docs.google.com/document/d/1j6NFFXaI9zFw7sXV7lJpzYgO5oEnIDR0WvCYDh-fkdk/edit?usp=sharing)
-
 ### Records
 
 **(Participant 1, personal communication, September 24, 2022)**
@@ -53,8 +49,6 @@ On the whole, the design of the reading interface is relatively smooth, but the 
 Through observation on parents, the page design is beautiful on the whole, however, some interactive operations need to be improved. For example, the choice of icon is not clear, the link between the child side and the parent side should be more logical, and the home page should contain the game interface.
 
 ## Interview
-
-[Week 09 Interview Link](https://docs.google.com/document/d/1zZZwZL3bwM1jlA-0QIctuPT3Hn9Am-AnXUjpVYaMq_I/edit?usp=sharing)
 
 ### Records
 
@@ -88,8 +82,6 @@ According to the results of the interview, some functions need to be improved. I
 
 ## Time on Task
 
-[Week 11 Time on Task Link](https://docs.google.com/document/d/12vNNzXOGmrb1ahKTIp4QwsHmjnheVNGtq7wCECw89KI/edit?usp=sharing)
-
 ### Question
 
 **Tasks for children and parents**
@@ -111,8 +103,6 @@ Enter the puzzle game and write C
 According to the feedback from the first task, the children and parents did not realize that they needed to click the arrow to turn the page, so it would delay a certain amount of time. According to the feedback of the second task, both parents and children can quickly complete the task after exploring the previous link. According to the feedback of the third task, the page for entering the game link is too complex and the game is not prominent enough, which makes it impossible to click the corresponding game quickly.
 
 ## Think Aloud
-
-[Week 11 Think Aloud Link](https://docs.google.com/document/d/1EQUMc7FCGMPDiAG_f6GHcgXxHYOoDnmrVZFNIDSNhPs/edit?usp=sharing)
 
 ### Records
 
@@ -145,8 +135,6 @@ According to the feedback from the first task, the children and parents did not 
 Through the record, I realized that the buttons for turning pages and entering the game were not prominent enough. The solution is to make three-dimensional buttons, so that users can immediately notice these buttons.
 
 ## Interview
-
-[Week 11 Interview Link](https://docs.google.com/document/d/1SCWAZpbtNLF4_PksyN-grE-ZpSJIWHR1sgGrhyJAUuo/edit?usp=sharing)
 
 ### Records
 
