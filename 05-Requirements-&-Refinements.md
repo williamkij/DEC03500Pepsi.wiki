@@ -57,7 +57,7 @@ Because this function can make children more involved in the story scene, increa
 
 ## Refinements
 
-This week's test focuses on the interaction, using two methods: time on task and interview. It is found that the user (age from 5 to 6) is not fluent in operation because each task takes a long time. Through the interview, we found that they did not understand the meaning of each button, so they did not know how to operate. Through these feedbacks, we realized that the products provided to children must have enough prompt information, and each page must have enough text or voice prompts to guide children to operate.
+First assessment this week. It is found that many functions are redundant, and the core functions are not highlighted enough: parents and children read and play through remote videos. So we deleted the functions again, leaving four core functions. In addition, the guidance is not very clear, so we will make the icon clearer and add more text prompts. Finally, we will focus on improving interactivity. Games and stories will be designed together to make the whole app more immersive, which can also make our products significantly different from other products.
 
 ## Requirements
 
