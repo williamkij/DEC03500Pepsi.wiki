@@ -128,11 +128,11 @@ Welcome to the DEC03500Pepsi wiki!
 
 1. [Time on Task](https://github.com/williamkij/DEC03500Pepsi/wiki/08-Evaluation#time-on-task)
 
-(1)[Question](https://github.com/williamkij/DEC03500Pepsi/wiki/08-Evaluation#question)
+ (1)[Question](https://github.com/williamkij/DEC03500Pepsi/wiki/08-Evaluation#question)
 
-(2)[Time Records](https://github.com/williamkij/DEC03500Pepsi/wiki/08-Evaluation#time-records)
+ (2)[Time Records](https://github.com/williamkij/DEC03500Pepsi/wiki/08-Evaluation#time-records)
 
-(3)[Conclusion](https://github.com/williamkij/DEC03500Pepsi/wiki/08-Evaluation#conclusion)
+ (3)[Conclusion](https://github.com/williamkij/DEC03500Pepsi/wiki/08-Evaluation#conclusion)
 
 2. [Think Aloud](https://github.com/williamkij/DEC03500Pepsi/wiki/08-Evaluation#think-aloud)
 
