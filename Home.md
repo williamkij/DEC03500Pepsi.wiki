@@ -28,5 +28,12 @@ Week12
 
 [Survey](https://github.com/williamkij/DEC03500Pepsi/wiki/02-Domain-Research#survey)
 
+# Persona
+
+[Persona example](https://github.com/williamkij/DEC03500Pepsi/wiki/03-Persona)
+
+# Scenario
+
+[Scenario example](https://github.com/williamkij/DEC03500Pepsi/wiki/04-Scenario)
 
 
