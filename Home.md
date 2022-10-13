@@ -1,6 +1,6 @@
 Welcome to the DEC03500Pepsi wiki!
 
-# Weekly Work Plan
+# 01 Weekly Work Plan
 
 [Week 5](https://github.com/williamkij/DEC03500Pepsi/wiki/01-Weekly-Work-Plan#week-5)
 
@@ -18,7 +18,7 @@ Welcome to the DEC03500Pepsi wiki!
 
 [Week 12](https://github.com/williamkij/DEC03500Pepsi/wiki/01-Weekly-Work-Plan#week-12)
 
-# Domain Research
+# 02 Domain Research
 
 [Research Paper](https://github.com/williamkij/DEC03500Pepsi/wiki/02-Domain-Research#research-papers)
 
@@ -28,15 +28,15 @@ Welcome to the DEC03500Pepsi wiki!
 
 [Survey](https://github.com/williamkij/DEC03500Pepsi/wiki/02-Domain-Research#survey)
 
-# Persona
+# 03 Persona
 
 [Persona example](https://github.com/williamkij/DEC03500Pepsi/wiki/03-Persona)
 
-# Scenario
+# 04 Scenario
 
 [Scenario example](https://github.com/williamkij/DEC03500Pepsi/wiki/04-Scenario)
 
-# Requirements & Refinements
+# 05 Requirements & Refinements
 
 ## Week 06 07 - First round of user testing
 
@@ -62,7 +62,7 @@ Welcome to the DEC03500Pepsi wiki!
 
 [Requirements](https://github.com/williamkij/DEC03500Pepsi/wiki/05-Requirements-&-Refinements#requirements-3)
 
-# Issues & Solutions
+# 06 Issues & Solutions
 
 ## Week 06 07 - Reduced functionality
 
@@ -88,7 +88,7 @@ Welcome to the DEC03500Pepsi wiki!
 
 [Solutions](https://github.com/williamkij/DEC03500Pepsi/wiki/06-Issues-&-Solutions#solutions-3)
 
-# Prototype
+# 07 Prototype
 
 ## Overflow & Instruction
 
@@ -122,4 +122,10 @@ Welcome to the DEC03500Pepsi wiki!
 
 3. [Video Call Companion E-Reading---Reading Function 2 & Gaming function](https://github.com/williamkij/DEC03500Pepsi/wiki/07-Prototype#video-call-companion-e-reading---reading-function-2--gaming-function)
 
+# 08 Evaluation
 
+
+
+# 09 Video
+
+# 10 Poster
