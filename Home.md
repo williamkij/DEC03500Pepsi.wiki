@@ -44,19 +44,19 @@ Week12
 
 [Requirements](https://github.com/williamkij/DEC03500Pepsi/wiki/05-Requirements-&-Refinements#requirements)
 
-## Week 08
+## Week 08 - Core function of user testing
 
 [Refinements](https://github.com/williamkij/DEC03500Pepsi/wiki/05-Requirements-&-Refinements#refinements-1)
 
 [Requirements](https://github.com/williamkij/DEC03500Pepsi/wiki/05-Requirements-&-Refinements#requirements-1)
 
-## Week 09
+## Week 09 - Interaction of user testing
 
 [Refinements](https://github.com/williamkij/DEC03500Pepsi/wiki/05-Requirements-&-Refinements#refinements-2)
 
 [Requirements](https://github.com/williamkij/DEC03500Pepsi/wiki/05-Requirements-&-Refinements#requirements-2)
 
-## Week 10
+## Week 10 - Deep thinking of 5W principle
 
 [Refinements](https://github.com/williamkij/DEC03500Pepsi/wiki/05-Requirements-&-Refinements#refinements-3)
 
