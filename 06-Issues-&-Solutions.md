@@ -26,7 +26,7 @@ Each task of the tester takes a long time because the tester does not know the m
 
 ## Solutions: 
 
-Set enough prompt information on each page to guide and prompt the user how to operate.
+Add prompt information. Through story guidance, the button color is beautiful, highlighting the guidance information. This allows users to clearly understand how to operate.
 
 # Week 10
 
