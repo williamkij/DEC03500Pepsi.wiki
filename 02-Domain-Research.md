@@ -49,7 +49,7 @@ Interaction with peers (classmates) is also a good way for children to develop a
 ![3](https://user-images.githubusercontent.com/111294312/194852391-a0f4e34d-aeb7-45c8-b314-c6b1ee8c8068.png)
 ![4](https://user-images.githubusercontent.com/111294312/194852407-4193436b-e287-416e-b884-a8654d60a102.png)
 
-## Get problem space
+## Problem space
 
 Our team found that it is not common in the market to combine reading stories and games, and also to enable parents and children to read remotely. Most apps help children learn through single player games or reading, but games can easily make it difficult for children to control their learning time and indulge too much, which ultimately leads to physical damage; It is difficult for children to get interested in reading just by reading. But if the two are combined and accompanied by parents, an immersive app can be created. The combination of stories and games can make children feel like they are in the real world, increase their sense of substitution and generate interest in reading. Parents and children can read together no matter how far away, which not only increases their parent-child relationship, but also effectively prevents children from indulging in electronic products.
 
