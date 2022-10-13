@@ -30,6 +30,14 @@ Welcome to the DEC03500Pepsi wiki!
 
 [Problem space](https://github.com/williamkij/DEC03500Pepsi/wiki/02-Domain-Research#problem-space)
 
+## Week 7
+
+[Research papers](https://github.com/williamkij/DEC03500Pepsi/wiki/02-Domain-Research#research-papers-1)
+
+[Interview](https://github.com/williamkij/DEC03500Pepsi/wiki/02-Domain-Research#interview-1)
+
+[Project direction](https://github.com/williamkij/DEC03500Pepsi/wiki/02-Domain-Research#project-direction)
+
 # 03 Persona
 
 [Persona example](https://github.com/williamkij/DEC03500Pepsi/wiki/03-Persona)
