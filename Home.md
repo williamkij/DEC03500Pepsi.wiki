@@ -24,3 +24,9 @@ Week12
 
 [Existing Apps Analysis](https://github.com/williamkij/DEC03500Pepsi/wiki/02-Domain-Research#exisiting-apps-analysis)
 
+[Interview](https://github.com/williamkij/DEC03500Pepsi/wiki/02-Domain-Research#interview)
+
+[Survey](https://github.com/williamkij/DEC03500Pepsi/wiki/02-Domain-Research#survey)
+
+
+
