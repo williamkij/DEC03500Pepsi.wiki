@@ -28,6 +28,8 @@ Welcome to the DEC03500Pepsi wiki!
 
 [Survey](https://github.com/williamkij/DEC03500Pepsi/wiki/02-Domain-Research#survey)
 
+[Problem space](https://github.com/williamkij/DEC03500Pepsi/wiki/02-Domain-Research#problem-space)
+
 # 03 Persona
 
 [Persona example](https://github.com/williamkij/DEC03500Pepsi/wiki/03-Persona)
