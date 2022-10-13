@@ -36,4 +36,4 @@ The outcome we bring to users is not clear enough.
 
 ## Solutions: 
 
-First, make clear what we want to bring to users again. and then all the function settings are designed around the outcome.
+We passed the 5W principle at the meeting to rethink our products and clarify our goals. The goal of our product is to improve children's reading ability in the company of parents. In this way, we can not only help children with knowledge, but also help children emotionally through reading this parent-child interaction. We will present our outcome through summary.
