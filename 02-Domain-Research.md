@@ -77,5 +77,9 @@ Davies et al. (2002) claim many old people live far away from their grandchildre
 
 • Participant 3 (a girl mother) said that Because of her work, she often needs to travel. However, she very much hopes to accompany her children in some way. If she talks with children via video, the topic is not strong, which leads to her inability to establish good contact with children. (Personal communication, September 6, 2022)
 
+## Project direction
+
+Through the second research paper research and interview, we can confirm the direction of our project. We will build a bridge between parents and children through reading, which can not only improve the relationship between parents and children, but also increase children's interest in reading.
+
 
 
