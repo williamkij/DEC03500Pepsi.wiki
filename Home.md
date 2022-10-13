@@ -36,4 +36,17 @@ Week12
 
 [Scenario example](https://github.com/williamkij/DEC03500Pepsi/wiki/04-Scenario)
 
+# Requirements & Refinements
+
+## Week 06 07
+
+[Refinements](https://github.com/williamkij/DEC03500Pepsi/wiki/05-Requirements-&-Refinements#refinements)
+
+[Requirements](https://github.com/williamkij/DEC03500Pepsi/wiki/05-Requirements-&-Refinements#requirements)
+
+Week 08
+
+[Refinements](https://github.com/williamkij/DEC03500Pepsi/wiki/05-Requirements-&-Refinements#refinements-1)
+
+[Requirements](https://github.com/williamkij/DEC03500Pepsi/wiki/05-Requirements-&-Refinements#requirements-1)
 
