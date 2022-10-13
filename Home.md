@@ -87,3 +87,11 @@ Week12
 [Issues](https://github.com/williamkij/DEC03500Pepsi/wiki/06-Issues-&-Solutions#issues-3)
 
 [Solutions](https://github.com/williamkij/DEC03500Pepsi/wiki/06-Issues-&-Solutions#solutions-3)
+
+# Prototype
+
+
+[Overflow and instruction](https://github.com/williamkij/DEC03500Pepsi/wiki/07-Prototype#overflow-and-instruction)
+
+[Draft](https://github.com/williamkij/DEC03500Pepsi/wiki/07-Prototype#draft)
+
