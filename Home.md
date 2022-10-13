@@ -2,8 +2,6 @@ Welcome to the DEC03500Pepsi wiki!
 
 # 01 Weekly Work Plan
 
-[Week 5](https://github.com/williamkij/DEC03500Pepsi/wiki/01-Weekly-Work-Plan#week-5)
-
 [Week 6](https://github.com/williamkij/DEC03500Pepsi/wiki/01-Weekly-Work-Plan#week-6)
 
 [Week 7](https://github.com/williamkij/DEC03500Pepsi/wiki/01-Weekly-Work-Plan#week-7)
