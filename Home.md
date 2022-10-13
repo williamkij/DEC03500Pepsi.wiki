@@ -18,6 +18,8 @@ Welcome to the DEC03500Pepsi wiki!
 
 # 02 Domain Research
 
+## Week 6 
+
 [Research Paper](https://github.com/williamkij/DEC03500Pepsi/wiki/02-Domain-Research#research-papers)
 
 [Existing Apps Analysis](https://github.com/williamkij/DEC03500Pepsi/wiki/02-Domain-Research#exisiting-apps-analysis)
