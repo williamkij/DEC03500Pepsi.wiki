@@ -61,9 +61,9 @@ Davies et al. (2002) claim many old people live far away from their grandchildre
  
 ## Interview
 
-**Goal:** Understand the perceptions, concerns, problems encountered, and requirements of children and parents on using mobile devices for reading.
+**Goal:** Count the time and difficulties parents spend with their children, and whether children like reading with their parents
 
-**Participants:** Children aged 3-6 and their parents.
+**Participants:** Parents.
 
 **Type:** Personal communication.
 
@@ -71,9 +71,11 @@ Davies et al. (2002) claim many old people live far away from their grandchildre
 
 **Key information records:**
 
-• Participant 1 (a boy aged 5.5) said that he wanted to read stories and play games with his mother during reading activities. In this way, he would find it more interesting. (Personal communication, August 28, 2022)
+• Participant 1 (a boy father) said that he is very busy with his work, often travels on business, and has no time to accompany children at home to read. The child misses him very much at home and hopes his father can accompany him more. (Personal communication, September 6, 2022)
 
-• Participant 2 (a boy aged 6) said that sometimes he couldn’t understand the meaning of the contents, so he didn’t want to continue reading. At this time, he wished his father could explain it to him, but sometimes his father needed working. (Personal communication, August 28, 2022)
+• Participant 2 (2 boy mother) said that she works early every day and leaves late at night. The two children like reading story books with their mother very much, so they often read with their children when they come back in the evening. (Personal communication, September 6, 2022)
 
-• Participant 3 (a girl aged 5.5) said that she hoped to read stories and play reading games with her good friends. And when she found a story she likes, she wanted to share it with them at the first time. (Personal communication, August 28, 2022)
+• Participant 3 (a girl mother) said that Because of her work, she often needs to travel. However, she very much hopes to accompany her children in some way. If she talks with children via video, the topic is not strong, which leads to her inability to establish good contact with children. (Personal communication, September 6, 2022)
+
+
 
