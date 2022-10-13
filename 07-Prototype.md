@@ -1,7 +1,7 @@
 # Overflow and Instruction
-[Overflow and Instruction Link](https://docs.google.com/document/d/1dBRy6WE0sXWaiH38BaqvitAl4nUte2S5tYX-xuvmcDs/edit?usp=sharing)
+
 # Draft
-[Draft Link](https://drive.google.com/drive/folders/18d0oybcOAWnYBaKt4IRCZ2fIfYAFYODe?usp=sharing)
+
 ## Remote collaborative E-reading
 
 **(The demo images are excerpted from Prototype, the full prototype can be viewed through the link)**
