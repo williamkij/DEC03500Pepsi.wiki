@@ -1,8 +1,5 @@
 # Week 06 07
 
-[Week 06 07 Requirements and Refinements Link](https://docs.google.com/document/d/17sVgqvo4-MjDXgFh2lue_k6guox-zaDCSAknPtTvP6k/edit?
-usp=sharing)
-
 ## Refinements
 
 According to a new round of user testing, parents believe that it is unnecessary to limit children's reading time, which will affect their enthusiasm for reading. If children are tired, they will choose to stop and do other things. In addition, parents strongly oppose providing the story mode in front of the window, because it will affect children's sleep. If necessary, parents will read to children.
@@ -54,8 +51,6 @@ Because this function can evaluate whether children really understand the conten
  
 # Week 09
 
-[Week 09 Requirements and Refinements Link](https://docs.google.com/document/d/1Dh6oYj9auk-llZt_agcydf9ufeFjsl7Dg6Inb7eLolk/edit?usp=sharing)
-
 ## Refinements
 
 This week's test focuses on the interaction, using two methods: time on task and interview. It is found that the user (age from 5 to 6) is not fluent in operation because each task takes a long time. Through the interview, we found that they did not understand the meaning of each button, so they did not know how to operate. Through these feedbacks, we realized that the products provided to children must have enough prompt information, and each page must have enough text or voice prompts to guide children to operate.
@@ -75,8 +70,6 @@ Because games can increase children's interests, parents can also evaluate child
 Because this function can evaluate whether children really understand the content of the stories and develop their imagination. In addition, children can also share their storyboards with their friends to increase their interest in reading.
 
 # Week 10
-
-[Week 10 Requirements and Refinements Link](https://docs.google.com/document/d/1pjKy_pXyjDeahMiRFgmOOQCLE0yY3egZhztngOq8x9Y/edit?usp=sharing)
 
 ## Refinements
 
