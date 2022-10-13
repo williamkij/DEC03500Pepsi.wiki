@@ -104,6 +104,10 @@ Week12
 
 [Remote collaborative E-reading](https://github.com/williamkij/DEC03500Pepsi/wiki/07-Prototype#remote-collaborative-e-reading-1)
 
+1. [AR Face Swap Newsletter Reading](https://github.com/williamkij/DEC03500Pepsi/wiki/07-Prototype#ar-face-swap-newsletter-reading)
+
+2. [Collaborative painting & auxiliary functions](https://github.com/williamkij/DEC03500Pepsi/wiki/07-Prototype#collaborative-painting--auxiliary-functions)
+
 [Word Practice Game](https://github.com/williamkij/DEC03500Pepsi/wiki/07-Prototype#word-practice-game-1)
 
 [Math Racing Game](https://github.com/williamkij/DEC03500Pepsi/wiki/07-Prototype#math-racing-game-1)
