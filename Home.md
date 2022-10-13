@@ -114,4 +114,12 @@ Week12
 
 ## Version 2.0
 
+[Remote collaborative E-reading](https://github.com/williamkij/DEC03500Pepsi/wiki/07-Prototype#remote-collaborative-e-reading-2)
+
+1. [Video Call Companion E-Reading---Reading Function 1](https://github.com/williamkij/DEC03500Pepsi/wiki/07-Prototype#video-call-companion-e-reading---reading-function-1)
+
+2. [Video Call Companion E-Reading---Reading Function 2](https://github.com/williamkij/DEC03500Pepsi/wiki/07-Prototype#video-call-companion-e-reading---reading-function-2)
+
+3. [Video Call Companion E-Reading---Reading Function 2 & Gaming function](https://github.com/williamkij/DEC03500Pepsi/wiki/07-Prototype#video-call-companion-e-reading---reading-function-2--gaming-function)
+
 
