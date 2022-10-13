@@ -55,4 +55,25 @@ Our team found that it is not common in the market to combine reading stories an
 
 # Week 8
 
+## Research papers
+
+Davies et al. (2002) claim many old people live far away from their grandchildren, and Conlin（2009）said that more and more jobs will have the task of traveling. As a result, parents are unable to accompany their children. Moreover, Hayes et al. (2011) research show parents and children can effectively increase their reading times by reading together. If they add some animated pictures, children will enjoy participating more. 
+ 
+## Interview
+
+**Goal:** Understand the perceptions, concerns, problems encountered, and requirements of children and parents on using mobile devices for reading.
+
+**Participants:** Children aged 3-6 and their parents.
+
+**Type:** Personal communication.
+
+**Method:** Online chats.
+
+**Key information records:**
+
+• Participant 1 (a boy aged 5.5) said that he wanted to read stories and play games with his mother during reading activities. In this way, he would find it more interesting. (Personal communication, August 28, 2022)
+
+• Participant 2 (a boy aged 6) said that sometimes he couldn’t understand the meaning of the contents, so he didn’t want to continue reading. At this time, he wished his father could explain it to him, but sometimes his father needed working. (Personal communication, August 28, 2022)
+
+• Participant 3 (a girl aged 5.5) said that she hoped to read stories and play reading games with her good friends. And when she found a story she likes, she wanted to share it with them at the first time. (Personal communication, August 28, 2022)
 
