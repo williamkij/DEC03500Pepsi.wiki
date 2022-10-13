@@ -128,9 +128,17 @@ Welcome to the DEC03500Pepsi wiki!
 
 1. [Time on Task](https://github.com/williamkij/DEC03500Pepsi/wiki/08-Evaluation#time-on-task)
 
-[Question](https://github.com/williamkij/DEC03500Pepsi/wiki/08-Evaluation#question)
+(1)[Question](https://github.com/williamkij/DEC03500Pepsi/wiki/08-Evaluation#question)
 
+(2)[Time Records](https://github.com/williamkij/DEC03500Pepsi/wiki/08-Evaluation#time-records)
 
+(3)[Conclusion](https://github.com/williamkij/DEC03500Pepsi/wiki/08-Evaluation#conclusion)
+
+2. [Think Aloud](https://github.com/williamkij/DEC03500Pepsi/wiki/08-Evaluation#think-aloud)
+
+(1) [Records](https://github.com/williamkij/DEC03500Pepsi/wiki/08-Evaluation#records)
+
+(2) [Conclusion](https://github.com/williamkij/DEC03500Pepsi/wiki/08-Evaluation#conclusion-1)
 
 # 09 Video
 
