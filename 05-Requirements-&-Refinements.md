@@ -26,7 +26,7 @@ Because some parents can't accompany their children to read all the time, they h
  
 **Provide children with audio books, including nursery rhymes.**
 Because an audio book is another form of reading, which increases children’s interests and improves their reading abilities at the same time.
- 
+
 # Week 08
 
 ## Refinements
@@ -48,7 +48,13 @@ Because games can increase children's interests, parents can also evaluate child
 
 **Provide children with the function of drawing storyboard.**
 Because this function can evaluate whether children really understand the content of the stories and develop their imagination. In addition, children can also share their storyboards with their friends to increase their interest in reading.
- 
+
+**Provide parents and children with the function of reading time limit.**
+Because parents are worried that reading with electronic products for a long time will hurt their children's eyes, they hope to control the reading time through program settings.
+
+**Provide children with bedtime story function.**
+Because this function can make children more involved in the story scene, increase their interests, and set the automatic shutdown function, so as not to affect children's sleep. At the same time, when parents cannot accompany their children to read before going to bed, they can also record stories with their own voices.
+
 # Week 09
 
 ## Refinements
