@@ -6,9 +6,7 @@ Vezzoli et al. (2020) elaborated on the assistive role of parents in children's 
 
 As mentioned before, our field of study is related to children's e-reading; thus, the primary target audience for our application is children. López-Escribano et al. (2021) claimed that compared with traditional paper stories, e-reading is able to improve phonological awareness and vocabulary in children under the age of seven. Similarly, Estevez-Menendez et al. (2019) also found that children aged 3-6 had better vocabulary receptivity and story memory when reading on a tablet. Therefore, combining the results of the two studies, the primary audience for our project is children aged 3-6. According to previous studies (research, interviews, and surveys), children, as the project's primary target audience, are not attracted to text-filled print and e-books. Also, due to their young age and lack of experience operating electronic devices, children often need to turn to their parents when using them. Furthermore, children want to read in the company of their parents. In the interview, a mother mentioned that her child loves to read because she is reading.
 
-[Research Papers Link](https://docs.google.com/document/d/1YW0RIpwGiWVfqucLGfiN0lzrDxVHbJXDyMN17WcYkVI/edit?usp=sharing)
-
-# Exisiting Apps Analysis
+# Existence Apps Analysis
 
 ## Parent-child interaction
 
@@ -17,8 +15,6 @@ It is very important for preschool children to read as a foundation for good hab
 ## Same age peer interaction
 
 Interaction with peers (classmates) is also a good way for children to develop an interest in reading and to improve their skills. Popular to say, the current educational philosophy in mainstream schools encourages collaboration and discussion among students as a way of thinking critically about a piece of knowledge. The “Kid in Story Book Maker'', a collaborative reading app developed by “Locomotive Labs”, is a great way to encourage collaboration between young children through reading. The ultimate aim of the application is for children to create a storyboard from their understanding of a story, and to share it with other children in order to achieve a greater understanding of the story. In the process of creating their own storyboards, children simply draw their own stories based on their own impressions of the story and are free to create anything else. This gives full play to the children's imagination and stimulates their interest in reading stories and books. At the end, the children share their drawings with the other children, thus accelerating their understanding of the story, as the preschool children's drawings can only be understood more quickly by children of the same education level, which is more useful than many illustrated story books. In contrast, the Kid in Story Book Maker has fewer story templates, with only 12 to choose from. This inevitably means that children may not be able to choose the story templates they like, which may lead to them losing interest in drawing the story, thus rendering the application pointless. Secondly, technical issues are also a disadvantage to be considered, as the app requires a lot of internet manipulation, which may make it difficult for young users to understand and get up and running, as it requires uploading their drawings to the app interface for storage and publishing. Even now, in the age of the Internet, young children's understanding of the Internet cannot be assessed effectively, and it is often difficult for them to respond effectively to technical manipulation.
-
-[Exisiting Apps Analysis Link](https://docs.google.com/document/d/1wx4I80TSDg3S-UvsDoSRv16iYrMBdWF2sCOH3QjYSdA/edit?usp=sharing)
 
 # Interview
 
@@ -44,13 +40,9 @@ Interaction with peers (classmates) is also a good way for children to develop a
 
 • Participant 6 (a father of a boy aged 6) said that after reading, he was not sure how many words or sentences his son had mastered, so he suggested that there could be some ways to help him understand his child's mastery. In addition, he mentioned that his son was very interested in audio books which allow him to read without hurting eyes. (Personal communication, August 29, 2022)
 
-[Interview Link](https://docs.google.com/document/d/1PwOOr8hnvSsJMbTHyZnjed9p1yc9HpD0t_1Yq3TrFGs/edit?usp=sharing)
-
 # Survey
 
 ![1](https://user-images.githubusercontent.com/111294312/194852104-adc20374-59bf-4088-b46b-cc2fb02fef53.png)
 ![2](https://user-images.githubusercontent.com/111294312/194852374-8f0cef38-f930-4585-9b92-82fbd6f81bc7.png)
 ![3](https://user-images.githubusercontent.com/111294312/194852391-a0f4e34d-aeb7-45c8-b314-c6b1ee8c8068.png)
 ![4](https://user-images.githubusercontent.com/111294312/194852407-4193436b-e287-416e-b884-a8654d60a102.png)
-
-[Survey Link](https://docs.google.com/document/d/1LSh6Wyjo8eezkp2L9QS4sfqf2Ry5X_2Q-4qTutF2TyU/edit?usp=sharing)
