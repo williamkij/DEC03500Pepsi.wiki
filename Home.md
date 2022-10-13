@@ -44,9 +44,46 @@ Week12
 
 [Requirements](https://github.com/williamkij/DEC03500Pepsi/wiki/05-Requirements-&-Refinements#requirements)
 
-Week 08
+## Week 08
 
 [Refinements](https://github.com/williamkij/DEC03500Pepsi/wiki/05-Requirements-&-Refinements#refinements-1)
 
 [Requirements](https://github.com/williamkij/DEC03500Pepsi/wiki/05-Requirements-&-Refinements#requirements-1)
 
+## Week 09
+
+[Refinements](https://github.com/williamkij/DEC03500Pepsi/wiki/05-Requirements-&-Refinements#refinements-2)
+
+[Requirements](https://github.com/williamkij/DEC03500Pepsi/wiki/05-Requirements-&-Refinements#requirements-2)
+
+## Week 10
+
+[Refinements](https://github.com/williamkij/DEC03500Pepsi/wiki/05-Requirements-&-Refinements#refinements-3)
+
+[Requirements](https://github.com/williamkij/DEC03500Pepsi/wiki/05-Requirements-&-Refinements#requirements-3)
+
+# Issues & Solutions
+
+## Week 06 07
+
+[Issues](https://github.com/williamkij/DEC03500Pepsi/wiki/06-Issues-&-Solutions#issues)
+
+[Solutions](https://github.com/williamkij/DEC03500Pepsi/wiki/06-Issues-&-Solutions#solutions)
+
+## Week 08
+
+[Issues](https://github.com/williamkij/DEC03500Pepsi/wiki/06-Issues-&-Solutions#issues-1)
+
+[Solutions](https://github.com/williamkij/DEC03500Pepsi/wiki/06-Issues-&-Solutions#solutions-1)
+
+## Week 09
+
+[Issues](https://github.com/williamkij/DEC03500Pepsi/wiki/06-Issues-&-Solutions#issues-2)
+
+[Solutions](https://github.com/williamkij/DEC03500Pepsi/wiki/06-Issues-&-Solutions#solutions-2)
+
+## Week 10
+
+[Issues](https://github.com/williamkij/DEC03500Pepsi/wiki/06-Issues-&-Solutions#issues-3)
+
+[Solutions](https://github.com/williamkij/DEC03500Pepsi/wiki/06-Issues-&-Solutions#solutions-3)
