@@ -39,6 +39,7 @@ Welcome to the DEC03500Pepsi wiki!
 [Project direction](https://github.com/williamkij/DEC03500Pepsi/wiki/02-Domain-Research#project-direction)
 
 ## Reference
+[reference content](https://github.com/williamkij/DEC03500Pepsi/wiki/02-Domain-Research#reference)
 
 # 03 Persona
 
