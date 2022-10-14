@@ -51,31 +51,31 @@ Welcome to the DEC03500Pepsi wiki!
 
 # 05 Requirements & Refinements
 
-## Week 06 07 - First round of user testing
+## Week 06 07 - Collect data and make sure the problem space
 
 [Refinements](https://github.com/williamkij/DEC03500Pepsi/wiki/05-Requirements-&-Refinements#refinements)
 
 [Requirements](https://github.com/williamkij/DEC03500Pepsi/wiki/05-Requirements-&-Refinements#requirements)
 
-## Week 08 - Core function of user testing
+## Week 08 - Standup
 
 [Refinements](https://github.com/williamkij/DEC03500Pepsi/wiki/05-Requirements-&-Refinements#refinements-1)
 
 [Requirements](https://github.com/williamkij/DEC03500Pepsi/wiki/05-Requirements-&-Refinements#requirements-1)
 
-## Week 09 - Interaction of user testing
+## Week 09 - User testing
 
 [Refinements](https://github.com/williamkij/DEC03500Pepsi/wiki/05-Requirements-&-Refinements#refinements-2)
 
 [Requirements](https://github.com/williamkij/DEC03500Pepsi/wiki/05-Requirements-&-Refinements#requirements-2)
 
-## Week 10 - Deep thinking of 5W principle
+## Week 10 - Standup
 
 [Refinements](https://github.com/williamkij/DEC03500Pepsi/wiki/05-Requirements-&-Refinements#refinements-3)
 
 [Requirements](https://github.com/williamkij/DEC03500Pepsi/wiki/05-Requirements-&-Refinements#requirements-3)
 
-## Week 11 - Improve the details
+## Week 11 - Evaluation
 
 [Refinements](https://github.com/williamkij/DEC03500Pepsi/wiki/05-Requirements-&-Refinements#refinements-4)
 
