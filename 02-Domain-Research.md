@@ -57,7 +57,7 @@ Our team found that it is not common in the market to combine reading stories an
 
 ## Research papers
 
-Davies et al. (2002) claim many old people live far away from their grandchildren, and Conlin（2009）said that more and more jobs will have the task of traveling. As a result, parents are unable to accompany their children. Moreover, Hayes et al. (2011) research show parents and children can effectively increase their reading times by reading together. If they add some animated pictures, children will enjoy participating more. 
+Conlin（2009）said that more and more jobs will have the task of traveling. As a result, parents are unable to accompany their children. Moreover, Hayes et al. (2011) research show parents and children can effectively increase their reading times by reading together. If they add some animated pictures, children will enjoy participating more. 
  
 ## Interview
 
@@ -83,6 +83,8 @@ Through the second research paper research and interview, we can confirm the dir
 
 ## Reference
 
+<img width="761" alt="Screen Shot 2022-10-14 at 23 25 42" src="https://user-images.githubusercontent.com/111294312/195858178-2329d781-9ac7-40d8-97c0-4e47cb62f2a0.png">
+<img width="750" alt="Screen Shot 2022-10-14 at 23 26 16" src="https://user-images.githubusercontent.com/111294312/195858271-f39bceec-305d-43e6-9339-b0ec256470a5.png">
 
 
 
