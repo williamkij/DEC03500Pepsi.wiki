@@ -4,17 +4,6 @@ Welcome to the DEC03500Pepsi wiki!
 
 [Week 6](https://github.com/williamkij/DEC03500Pepsi/wiki/01-Weekly-Work-Plan#week-6)
 
-[Week 7](https://github.com/williamkij/DEC03500Pepsi/wiki/01-Weekly-Work-Plan#week-7)
-
-[Week 8](https://github.com/williamkij/DEC03500Pepsi/wiki/01-Weekly-Work-Plan#week-8)
-
-[Week 9](https://github.com/williamkij/DEC03500Pepsi/wiki/01-Weekly-Work-Plan#week-9)
-
-[Week 10](https://github.com/williamkij/DEC03500Pepsi/wiki/01-Weekly-Work-Plan#week-10)
-
-[Week 11](https://github.com/williamkij/DEC03500Pepsi/wiki/01-Weekly-Work-Plan#week-11)
-
-[Week 12](https://github.com/williamkij/DEC03500Pepsi/wiki/01-Weekly-Work-Plan#week-12)
 
 # 02 Domain Research
 
