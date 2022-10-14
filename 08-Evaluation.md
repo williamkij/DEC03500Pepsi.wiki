@@ -87,7 +87,9 @@ According to the results of the interview, some functions need to be improved. I
 **Tasks for children and parents**
 
 Enter the page and select all the correct animals to participate in the activity
+
 Let all animals cross the bridge
+
 Enter the puzzle game and write C
 
 ### Time Records
