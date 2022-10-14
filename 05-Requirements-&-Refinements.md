@@ -94,6 +94,6 @@ Because games can increase children's interests, parents can also evaluate child
 
 ## Refinements
 
-
+According to the test results, we first use color to distinguish the interface between parents and children, which is more discriminative. Secondly, we have added more tips, including the operation tips in the story and the user's operation tips. Finally, in order to give users a better test experience, we are going to introduce the concept of video call through code.
 
 ## Requirements
