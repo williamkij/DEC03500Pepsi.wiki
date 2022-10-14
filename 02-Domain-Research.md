@@ -45,7 +45,8 @@ Interaction with peers (classmates) is also a good way for children to develop a
 ## Survey
 
 <img width="461" alt="Picture1" src="https://user-images.githubusercontent.com/111294312/195846457-f3600b12-27c0-4810-bba3-903352eb6958.png">
-![Screen Shot 2022-10-14 at 22 26 07](https://user-images.githubusercontent.com/111294312/195846583-cf46f483-4ff1-4877-a931-998cbfaedba8.png)
+<img width="455" alt="Picture2" src="https://user-images.githubusercontent.com/111294312/195846801-0fc29bf4-c5f8-43a1-93dd-d44c2800e3b4.png">
+
 
 
 ## Problem space
