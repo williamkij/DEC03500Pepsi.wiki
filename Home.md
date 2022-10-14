@@ -75,6 +75,12 @@ Welcome to the DEC03500Pepsi wiki!
 
 [Requirements](https://github.com/williamkij/DEC03500Pepsi/wiki/05-Requirements-&-Refinements#requirements-3)
 
+## Week 11 - Improve the details
+
+[Refinements](https://github.com/williamkij/DEC03500Pepsi/wiki/05-Requirements-&-Refinements#refinements-4)
+
+[Requirements](https://github.com/williamkij/DEC03500Pepsi/wiki/05-Requirements-&-Refinements#requirements-4)
+
 # 06 Issues & Solutions
 
 ## Week 06 07 - Reduced functionality
