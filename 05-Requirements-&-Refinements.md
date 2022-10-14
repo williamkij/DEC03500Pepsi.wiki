@@ -97,3 +97,9 @@ Because games can increase children's interests, parents can also evaluate child
 According to the test results, we first use color to distinguish the interface between parents and children, which is more discriminative. Secondly, we have added more tips, including the operation tips in the story and the user's operation tips. Finally, in order to give users a better test experience, we are going to introduce the concept of video call through code.
 
 ## Requirements
+
+**Provide remote interactive reading for children and parents.**
+Because some parents often need to travel on business, they hope to communicate with their children remotely, so that even in other places, they can interact well with their children and participate in their children's reading activities.
+ 
+**Provide immersive stories combining stories and games for children, parents.**
+Because parents feed back that they don't want their children to learn through games all the time, and they worry that children pay too much attention to games and ignore knowledge content. If the two are combined, the story will be stronger and more real. Children will not only learn knowledge, but also be more interested in learning.
