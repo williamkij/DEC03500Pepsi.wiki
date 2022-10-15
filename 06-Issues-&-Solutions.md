@@ -32,7 +32,19 @@ Through standup, tutor gave us very meaningful feedback.
 
 ## Solutions: 
 
-We will give up the auxiliary function and focus on the core function: reading stories and games. In this way, we can create more creative products through the joint efforts of all people.
+For the first part of feedback, we will give up the auxiliary function and focus on the core function: reading stories and games. In this way, we can create more creative products through the joint efforts of all people. 
+
+For the second part of the feedback, we re analyze it according to the 5W principle.
+
+What: improve children reading ability
+
+How:  reading with parents
+
+who： parents and children
+
+Why:  parents' company will increase students' reading interest
+
+Where:remote video
 
 # Week 09
 
