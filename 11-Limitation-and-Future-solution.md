@@ -5,3 +5,11 @@ Because parents are on business trips, they cannot accompany their children clos
 **Future solution 1**
 
 We will introduce XR technology to enable children and parents to stay together in a special environment, such as forests. They will overcome the sense of distance brought by physical distance, so as to enhance the emotional relationship between parents and children.
+
+**Limitation 2**
+
+At present, the form of the game is single. If the number of games is too many, children will no longer have a strong interest.
+
+**Future solution 2**
+
+We will combine more stories with games, and introduce more technologies to bring better reading experience. For example, there will be stories related to Christmas in the theme of Christmas. The game can realize sledding games through VR eyes and handles.
