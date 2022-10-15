@@ -49,17 +49,6 @@ Interaction with peers (classmates) is also a good way for children to develop a
 <img width="461" alt="Picture3" src="https://user-images.githubusercontent.com/111294312/195847808-04e589ea-4afc-4f10-983e-126be586c851.png">
 <img width="458" alt="Picture4" src="https://user-images.githubusercontent.com/111294312/195847481-810ae8ca-cf49-4e1c-8137-b73d1e3cf34a.png">
 
-## Problem space
-
-Our team found that it is not common in the market to combine reading stories and games, and also to enable parents and children to read remotely. Most apps help children learn through single player games or reading, but games can easily make it difficult for children to control their learning time and indulge too much, which ultimately leads to physical damage; It is difficult for children to get interested in reading just by reading. But if the two are combined and accompanied by parents, an immersive app can be created. The combination of stories and games can make children feel like they are in the real world, increase their sense of substitution and generate interest in reading. Parents and children can read together no matter how far away, which not only increases their parent-child relationship, but also effectively prevents children from indulging in electronic products.
-
-## Opportunity
-
-
-## Solution
-
-
-
 # Week 7
 
 ## Research papers
@@ -87,6 +76,16 @@ Conlin（2009）said that more and more jobs will have the task of traveling. As
 ## Project direction
 
 Through the second research paper research and interview, we can confirm the direction of our project. We will build a bridge between parents and children through reading, which can not only improve the relationship between parents and children, but also increase children's interest in reading.
+
+# Problem space
+
+Our team found that it is not common in the market to combine reading stories and games, and also to enable parents and children to read remotely. Most apps help children learn through single player games or reading, but games can easily make it difficult for children to control their learning time and indulge too much, which ultimately leads to physical damage; It is difficult for children to get interested in reading just by reading. But if the two are combined and accompanied by parents, an immersive app can be created. The combination of stories and games can make children feel like they are in the real world, increase their sense of substitution and generate interest in reading. Parents and children can read together no matter how far away, which not only increases their parent-child relationship, but also effectively prevents children from indulging in electronic products.
+
+# Opportunity
+
+
+# Solution
+
 
 # Reference
 
