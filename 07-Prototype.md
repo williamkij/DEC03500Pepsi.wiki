@@ -97,7 +97,7 @@ The step in the following is to transform the sketches into an interactive scree
 
 All-screen pages are implemented on adobe xd, the screenshot of the game is shown below.
 <p align="center">
-<img src="https://user-images.githubusercontent.com/113483483/195965529-1d4ed86d-7f1a-4192-99e0-f76d4b9c31aa.PNG" width="780" height="500">
+<img src="https://user-images.githubusercontent.com/113483483/195965529-1d4ed86d-7f1a-4192-99e0-f76d4b9c31aa.PNG" width="900" height="500">
 </p>
 
 ## Math Racing Game
