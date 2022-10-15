@@ -79,7 +79,21 @@ Through the second research paper research and interview, we can confirm the dir
 
 # Problem space
 
-Our team found that it is not common in the market to combine reading stories and games, and also to enable parents and children to read remotely. Most apps help children learn through single player games or reading, but games can easily make it difficult for children to control their learning time and indulge too much, which ultimately leads to physical damage; It is difficult for children to get interested in reading just by reading. But if the two are combined and accompanied by parents, an immersive app can be created. The combination of stories and games can make children feel like they are in the real world, increase their sense of substitution and generate interest in reading. Parents and children can read together no matter how far away, which not only increases their parent-child relationship, but also effectively prevents children from indulging in electronic products.
+
+
+Parents
+
+Parents can't accompany their children at any time because they often travel on business
+
+
+
+Children
+
+Children don't like to read without their parents.
+
+Children don't like storybooks without interaction.
+
+Children cannot get immediate help when they encounter difficulties in reading.
 
 # Opportunity
 
