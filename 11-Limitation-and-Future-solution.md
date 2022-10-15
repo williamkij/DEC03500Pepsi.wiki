@@ -1,0 +1,7 @@
+**Limitation 1**
+
+Because parents are on business trips, they cannot accompany their children closely. Although we use video calls and emoji to shorten the distance between parents and children as much as possible, we still can't make children really feel that their parents are sitting beside them.
+
+**Future solution 1**
+
+We will introduce XR technology to enable children and parents to stay together in a special environment, such as forests. They will overcome the sense of distance brought by physical distance, so as to enhance the emotional relationship between parents and children.
