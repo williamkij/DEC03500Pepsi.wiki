@@ -1,7 +1,9 @@
 # Overflow and Instruction
 
 ## Overflow
-
+<p align="center">
+<img src="https://github.com/williamkij/DEC03500Pepsi/blob/main/picture/Mind%20Map.jpg" width="700" height="500">
+</p>
 
 ## Instruction
 ### Word Practice Game
