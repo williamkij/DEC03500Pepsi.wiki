@@ -79,10 +79,8 @@ Through the second research paper research and interview, we can confirm the dir
 
 # Problem Space, Opportunity & Solutions
 
-<img width="1000" alt="Picture 1" src="https://user-images.githubusercontent.com/88413209/195993831-4ebe6bee-26cf-4f86-9464-008e3ebbb5be.png">
-
-
-<img width="1000" alt="Picture 2" src="https://user-images.githubusercontent.com/88413209/195993841-0a20ecb8-4425-4b17-a1a2-5ac63e91e212.png">
+<img width="1000" alt="Outcome(education)" src="https://user-images.githubusercontent.com/88413209/195993831-4ebe6bee-26cf-4f86-9464-008e3ebbb5be.png">
+<img width="1000" alt="Outcome(accompany)" src="https://user-images.githubusercontent.com/88413209/195993841-0a20ecb8-4425-4b17-a1a2-5ac63e91e212.png">
 
 # Reference
 
