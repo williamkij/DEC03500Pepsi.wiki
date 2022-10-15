@@ -44,10 +44,9 @@ Interaction with peers (classmates) is also a good way for children to develop a
 
 ## Survey
 
-<img width="461" alt="Picture1" src="https://user-images.githubusercontent.com/111294312/195846457-f3600b12-27c0-4810-bba3-903352eb6958.png">
-<img width="455" alt="Picture2" src="https://user-images.githubusercontent.com/111294312/195846801-0fc29bf4-c5f8-43a1-93dd-d44c2800e3b4.png">
-<img width="461" alt="Picture3" src="https://user-images.githubusercontent.com/111294312/195847808-04e589ea-4afc-4f10-983e-126be586c851.png">
-<img width="458" alt="Picture4" src="https://user-images.githubusercontent.com/111294312/195847481-810ae8ca-cf49-4e1c-8137-b73d1e3cf34a.png">
+In the survey, we collected data from 30 parents to explore whether these findings or problematic phenomena were present in other children and families. The children of the interviewed families are generally 3 to 6 years old. When a child encounters a problem, 66.7% of the children will get some help from their parents. Among the interviewed families, parents observed that 70% of children are good at reading with electronic products, but 20% are not very good at it, and even 10% are not at all. Therefore, the explanation of software operation and the use of teaching need to be focused on in the design. Or it is also feasible for parents to explain all queries. In the case of long-distance living with parents, it is also useful for their children to apply remote interaction. 
+
+Half of the parents read with their children at least 1 to 3 times a week. All parents agree that reading with their children can promote parent-child bonding. Most children read electronically for less than an hour a day. Regarding the content of e-reading materials, 60% believe that story content must be included and 43.3% believe that the proportion of pictures and text should be dominated by pictures. The addition of games is also acceptable, as the number of people who agree here also accounts for one-third. Especially for learning tests, nearly 63.3% of people believe that the combination of games is recommended. Most people consider that children's interests are the most important basis for choosing reading materials. One of the problems that parents worry about when reading on electronic devices for a long time is that Long-term usage might damage the eyes, thus the automatic time limit setting needs to be included in the software. The result is that children's reading ability is enhanced after using electronic products for reading. Consequently, the existing software also includes many useful functions, which can be referenced or learned from. 
 
 # Week 7
 
@@ -72,10 +71,6 @@ Conlin（2009）said that more and more jobs will have the task of traveling. As
 • Participant 2 (2 boy mother) said that she works early every day and leaves late at night. The two children like reading story books with their mother very much, so they often read with their children when they come back in the evening. (Personal communication, September 6, 2022)
 
 • Participant 3 (a girl mother) said that Because of her work, she often needs to travel. However, she very much hopes to accompany her children in some way. If she talks with children via video, the topic is not strong, which leads to her inability to establish good contact with children. (Personal communication, September 6, 2022)
-
-## Project direction
-
-Through the second research paper research and interview, we can confirm the direction of our project. We will build a bridge between parents and children through reading, which can not only improve the relationship between parents and children, but also increase children's interest in reading.
 
 # Problem Space, Opportunity & Solutions
 
