@@ -4,6 +4,9 @@
 
 
 ## Instruction
+### Math Racing Game 
+Parents and kids enter the math racing game by clicking the racing on the orange balloon on the page. As the current version of racing is a children's model, the child needs to choose their character by clicking on the panda, and the interface will jump to the next interface and show both parents and child have chosen characters, clicking the button "Let's go!" to enter the game interface. Children need to answer the question by clicking on the answer box. After clicking on the answer box, it will jump to the next interface and show if they have chosen the correct answer. Then, click the "Next" button to enter the following question interface. Until one user (Parent/Children) win, the interface will show a picture that says, "You Win!" clicking on the image will go back to the story and show what children might learn from this experience.
+
 
 
 # Draft
