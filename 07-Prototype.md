@@ -2,7 +2,7 @@
 
 ## Overflow
 <p align="center">
-<img src="https://github.com/williamkij/DEC03500Pepsi/blob/main/picture/Mind%20Map.jpg" width="700" height="500">
+<img src="https://github.com/williamkij/DEC03500Pepsi/blob/main/picture/1954dfab5a813c86e3cc3362fb1d132.png" width="700" height="500">
 </p>
 
 ## Instruction
