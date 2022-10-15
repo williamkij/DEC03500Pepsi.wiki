@@ -22,7 +22,13 @@ Where:remote video
 
 ## Issues: 
 
-We still have too many functions, leading to the lack of creativity in each function design. In particular, the core functions are not prominent enough to attract users' interests.
+Through standup, tutor gave us very meaningful feedback.
+
+1. Too many functions, leading to insufficient prominence of core functions
+
+2. Clarify the purpose of the app
+
+3. The description of the scenario used is not clear enough
 
 ## Solutions: 
 
