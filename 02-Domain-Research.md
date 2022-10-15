@@ -81,11 +81,12 @@ Through the second research paper research and interview, we can confirm the dir
 
 <img width="1000" alt="Picture 1" src="https://user-images.githubusercontent.com/88413209/195993831-4ebe6bee-26cf-4f86-9464-008e3ebbb5be.png">
 
+
 <img width="1000" alt="Picture 2" src="https://user-images.githubusercontent.com/88413209/195993841-0a20ecb8-4425-4b17-a1a2-5ac63e91e212.png">
 
 # Reference
 
-<img width="761" alt="Screen Shot 2022-10-14 at 23 25 42" src="https://user-images.githubusercontent.com/111294312/195858178-2329d781-9ac7-40d8-97c0-4e47cb62f2a0.png">
+<img width="750" alt="Screen Shot 2022-10-14 at 23 25 42" src="https://user-images.githubusercontent.com/111294312/195858178-2329d781-9ac7-40d8-97c0-4e47cb62f2a0.png">
 <img width="750" alt="Screen Shot 2022-10-14 at 23 26 16" src="https://user-images.githubusercontent.com/111294312/195858271-f39bceec-305d-43e6-9339-b0ec256470a5.png">
 
 
