@@ -91,47 +91,13 @@ Based on the initial low-fidelity prototype design, through the stand-up meeting
 ![](https://github.com/williamkij/DEC03500Pepsi/blob/main/picture/Version1.0-1.jpg)
 ### Collaborative painting & auxiliary functions
 ![](https://github.com/williamkij/DEC03500Pepsi/blob/main/picture/Version1.0-2.jpg)
+
 ## Word Practice Game
 The step in the following is to transform the sketches into an interactive screen. It means that it's time to turn the low prototype into the high prototype. Adding the color and special design that is suitable for the child. For example, Cute letter design, rich colors, simple operation, and so on. My choice is to turn the letters into small animals, which can catch the child's eye. Get them to notice what letters they need to learn next. The clear structure brings more convenience to both parent and child. They still could play with this game because of the simple operational steps, even though they are the first time for it.
-The main screen of this word practice game is displayed below.
-<p align="center">
-<img src="https://user-images.githubusercontent.com/113483483/194897197-63aa5a8a-1d06-486f-b678-44a6ce269441.PNG" width="700" height="500">
-</p>
 
-Taking the example of playing the letter D's game, the process would be step by step and shown below.
-Step 1:
-Parent click on the letter "D", then it will be displayed on the conveyor belt.
+All-screen pages are implemented on adobe xd, the screenshot of the game is shown below.
 <p align="center">
-<img src="https://user-images.githubusercontent.com/113483483/194898642-ed7952c8-5287-474b-a7f0-5b37e935ccee.PNG" width="500" height="350">
-</p>
-
-Step 2:
-The parent clicks on the "Confirm" button, and the letter "D" will be moved to the child's side. At the same time, the teaching steps with a number guide would be shown up. 
-<p align="center">
-<img src="https://user-images.githubusercontent.com/113483483/194898686-9ca9a996-a5e2-4791-b639-38ecc48cbb46.PNG" width="500" height="350">
-</p>
-
-Step 3:
-The background of number 1 will change from white to light green when the child clicks on it.
-<p align="center">
-<img src="https://user-images.githubusercontent.com/113483483/194898707-28cf806c-5ecc-4a49-a8e8-88cf278b4e01.PNG" width="500" height="350">
-</p>
-
-Step 4:
-The background of number 2 will change from white to light green when the child clicks on it. At the same time, the line connecting number 1 and number 2 will show.
-<p align="center">
-<img src="https://user-images.githubusercontent.com/113483483/194898728-70cfd40c-c747-48e1-a1d8-9123eb3941ef.PNG" width="500" height="350">
-</p>
-
-Step 5:
-The background of number 3 will change from white to light green when the child clicks on it. At the same time, the line connecting number 2 and number 3 will show. The game is completed at this stage. If someone wants to play it again with another letter, it is possible to click the "Back" button and the screen will back to the main screen. 
-<p align="center">
-<img src="https://user-images.githubusercontent.com/113483483/194898741-41a9071d-5688-4a6c-aa60-25a09f1a6348.PNG" width="500" height="350">
-</p>
-
-All-screen pages are implemented on adobe xd, the screenshot of this game is shown below.
-<p align="center">
-<img src="https://user-images.githubusercontent.com/113483483/194904264-4427ee74-d35f-4819-b134-66e9eceeee45.PNG" width="700" height="500">
+<img src="https://user-images.githubusercontent.com/113483483/195965529-1d4ed86d-7f1a-4192-99e0-f76d4b9c31aa.PNG" width="780" height="500">
 </p>
 
 ## Math Racing Game
@@ -187,6 +153,8 @@ Reading function 2 is also designed to facilitate parents' reading with their ch
 In reading feature 3, the storyline progresses to the end stage, where the animals enter the amusement park and need to choose a facility to play. These two games are a combination of the Math Racing Game and Word Practice Game from Prototype 2.0, presented in the form of two amusement park facilities, and when the user clicks on any of the facilities, they will enter the game represented by that facility. game session. These two games are played by parents to guide their children to play, and at the same time to introduce their children to the 26 letters of the alphabet and knowledge of mathematics, etc. This is a relaxation session after reading, in which parents and children participate in a game competition together to deepen the relationship between them. The competition stimulates the child's competitive spirit and makes it easier to focus on the knowledge present in the game. The final page is set up as an appendix to the entire story reading and includes all the natural things that appear in the storybook to help the child recall. It also tests the child's comprehension of this piece of reading.
 
 ![](https://github.com/williamkij/DEC03500Pepsi/blob/main/picture/Version2.0-3.jpg)
+
+## Word practice Game
 
 # Final Product
 
