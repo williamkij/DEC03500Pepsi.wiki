@@ -12,7 +12,7 @@ What: improve parent-child relationship
 
 How:  by reading
 
-who： parents and children
+Who： parents and children
 
 Why:  find a bridge to help children build relationships with their parents
 
@@ -40,7 +40,7 @@ What: improve children reading ability
 
 How:  reading with parents
 
-who： parents and children
+Who： parents and children
 
 Why:  parents' company will increase students' reading interest
 
