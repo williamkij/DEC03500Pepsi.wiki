@@ -68,3 +68,17 @@ The outcome we bring to users is not clear enough. Some functions are not clear 
 
 We will integrate the outcome into the story, so as to present our outcome more intuitively. After discussion again, we found that the whiteboard function is not very relevant to our story, so we decided to delete this function. In this way, our functions are mainly interactive games, video calls, and face pinching according to the story.
 
+# Week 11
+
+## Issues: 
+
+It is not obvious to turn the page. In many cases, parents and children do not immediately realize where they can turn the page. It takes time to think. Moreover, the page of the story is not clear enough, and parents and children need to think about it to find the jump button. Finally, the parent and student pages are not very clear, resulting in a poor sense of experience for parents and students.
+
+## Solutions: 
+
+
+
+
+
+
+
