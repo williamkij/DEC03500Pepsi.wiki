@@ -6,6 +6,34 @@
 </p>
 
 ## Instruction
+### Finding animal friends
+The main page is shown below, parents and children can start reading by clicking the start button.
+
+<img width="500" alt="image" src="https://user-images.githubusercontent.com/112535449/195991910-e133d15b-492d-48b7-8d7e-cf24c7e50705.png">
+
+Parents and children can make video calls while reading to increase their interaction.Different theme colors are used to differentiate the parent and child side
+<img width="500" alt="image" src="https://user-images.githubusercontent.com/112535449/195992186-74c16ea7-b9a6-4ee5-b0c0-2d1f66bf144a.png">
+<img width="500" alt="image" src="https://user-images.githubusercontent.com/112535449/195992199-29e06739-4cdf-4499-ad9a-c4bb940dbd8f.png">
+
+In the process of reading, parents and children need to follow the text prompts to drag the corresponding animals to the vacant places
+
+<img width="627" alt="image" src="https://user-images.githubusercontent.com/112535449/195991894-ca65cbaf-ca65-4a58-9382-9883fa3265ea.png">
+
+![image](https://user-images.githubusercontent.com/112535449/195992614-1f6f22e0-3a71-46b6-b589-1ca378909596.png) and 
+![image](https://user-images.githubusercontent.com/112535449/195992621-d3ceff5f-9184-41d2-a245-63ee8374c687.png) will pop up on correct and incorrect selections
+ 
+
+
+### River Crossing Problem
+Parents and children need to help the animals cross the river based on the text as well as the hints in the scene, 
+<img width="500" alt="image" src="https://user-images.githubusercontent.com/112535449/195992691-f5fda2e6-a0af-4e72-8fa6-adf009150eb7.png">  
+they have two options:
+![image](https://user-images.githubusercontent.com/112535449/195992824-7d4062ef-0892-461f-9f64-1654d8eee1d1.png) or
+![image](https://user-images.githubusercontent.com/112535449/195992830-aa8a2467-29ab-40f8-b5ca-0ef8c99ecb3f.png)
+
+
+
+
 ### Word Practice Game
 Once entering the game, the main screen of this word practice game is displayed below.
 <p align="center">
