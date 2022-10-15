@@ -2,11 +2,21 @@
 
 ## Issues: 
 
-There are two function testers who don't think it is meaningful. Users don't understand many functions because the icon is not clear.
+Our group has just started to dispute what problems the project will solve for users. Some want to solve parent-child interaction problems, and some want to improve children's reading ability.
 
 ## Solutions: 
 
-Delete redundant functions, observe the icons of other apps, understand which icons belong to general knowledge, and then replace our icons, but keep creativity.
+Through the 5W principle, we find that these two directions are not in conflict
+
+What: improve parent-child relationship
+
+How:  by reading
+
+who： parents and children
+
+Why:  find a bridge to help children build relationships with their parents
+
+Where:remote video
 
 # Week 08
 
