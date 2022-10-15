@@ -13,3 +13,12 @@ At present, the form of the game is single. If the number of games is too many, 
 **Future solution 2**
 
 We will combine more stories with games, and introduce more technologies to bring better reading experience. For example, there will be stories related to Christmas in the theme of Christmas. The game can realize sledding games through VR eyes and handles.
+
+**Limitation 3**
+
+When children encounter problems, parents may not be able to give a clear explanation. At present, we do not have any help functions to help parents and children solve this problem.
+
+**Future solution 3**
+
+In the future, we will introduce AI technology and a mascot. When parents and children encounter problems that cannot be solved, they can solve them by calling the mascot for voice dialogue.
+
