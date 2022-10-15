@@ -82,8 +82,7 @@ Conlin（2009）said that more and more jobs will have the task of traveling. As
 
 # Reference
 
-<img width="750" alt="Screen Shot 2022-10-14 at 23 25 42" src="https://user-images.githubusercontent.com/111294312/195858178-2329d781-9ac7-40d8-97c0-4e47cb62f2a0.png">
-<img width="770" alt="Screen Shot 2022-10-14 at 23 26 16" src="https://user-images.githubusercontent.com/111294312/195858271-f39bceec-305d-43e6-9339-b0ec256470a5.png">
+[reference content](https://docs.google.com/document/d/1FkZ_8IRXlMv_rDjD9he6HnZifaKN1rSP/edit?usp=sharing&ouid=113712834891059361206&rtpof=true&sd=true)
 
 
 
