@@ -76,7 +76,7 @@ It is not obvious to turn the page. In many cases, parents and children do not i
 
 ## Solutions: 
 
-
+We first adjusted the position of the button, so that parents and children can clearly realize where to turn the page. In addition, we split the pages of parents and children, with obvious color differentiation, and introduced animation effects, so that parents and children can simulate the feeling of operating with each other when operating separately.
 
 
 
