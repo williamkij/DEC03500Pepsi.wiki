@@ -155,6 +155,10 @@ In reading feature 3, the storyline progresses to the end stage, where the anima
 ![](https://github.com/williamkij/DEC03500Pepsi/blob/main/picture/Version2.0-3.jpg)
 
 ## Word practice Game
+To make each function more connected, we unified the colors that represent the parent and child. This allows users to clearly know which party is currently operating. The colour of orange and yellow represent the parent side and child side respectively.
+<p align="center">
+<img src="https://user-images.githubusercontent.com/113483483/195969176-5762d4ca-426a-4d24-b7d2-2d212061b680.PNG" width="700" height="500">
+</p>
 
 # Final Product
 
