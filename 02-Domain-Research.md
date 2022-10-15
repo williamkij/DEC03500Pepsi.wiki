@@ -48,6 +48,8 @@ In the survey, we collected data from 30 parents to explore whether these findin
 
 Half of the parents read with their children at least 1 to 3 times a week. All parents agree that reading with their children can promote parent-child bonding. Most children read electronically for less than an hour a day. Regarding the content of e-reading materials, 60% believe that story content must be included and 43.3% believe that the proportion of pictures and text should be dominated by pictures. The addition of games is also acceptable, as the number of people who agree here also accounts for one-third. Especially for learning tests, nearly 63.3% of people believe that the combination of games is recommended. Most people consider that children's interests are the most important basis for choosing reading materials. One of the problems that parents worry about when reading on electronic devices for a long time is that Long-term usage might damage the eyes, thus the automatic time limit setting needs to be included in the software. The result is that children's reading ability is enhanced after using electronic products for reading. Consequently, the existing software also includes many useful functions, which can be referenced or learned from. 
 
+[Survey record](https://docs.google.com/document/d/1LSh6Wyjo8eezkp2L9QS4sfqf2Ry5X_2Q-4qTutF2TyU/edit?usp=sharing)
+
 # Week 7
 
 ## Research papers
