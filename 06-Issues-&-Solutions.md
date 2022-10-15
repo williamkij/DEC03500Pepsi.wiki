@@ -46,15 +46,17 @@ Why:  parents' company will increase students' reading interest
 
 Where:remote video
 
+For the third part, Parents often go on business trips, but they want to help their children make some progress in their studies, and also increase the time spent with their children. So through our app, we helped him solve the problem.
+
 # Week 09
 
 ## Issues: 
 
-Each task of the tester takes a long time because the tester does not know the meaning of the button.
+The jump between many pages is not very clear, the logic is not very good, and the prompt information is not enough. Some function testers do not know how to use it.
 
 ## Solutions: 
 
-Add prompt information. Through story guidance, the button color is beautiful, highlighting the guidance information. This allows users to clearly understand how to operate.
+Add hints to the story, which is more instructive. Buttons are highlighted with special colors so that users can immediately find the button. Define the function of each function again to determine whether it will be used in the user's scenario.
 
 # Week 10
 
