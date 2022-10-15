@@ -4,6 +4,48 @@
 
 
 ## Instruction
+### Word Practice Game
+Once entering the game, the main screen of this word practice game is displayed below.
+<p align="center">
+<img src="https://user-images.githubusercontent.com/113483483/195963356-a539cb02-13f3-4903-9942-5e0b4b48aced.PNG" width="700" height="500">
+</p>
+Parents need to click on one of the letter on the left hand side in the beginning of the game. Perhaps, if children are not really want to play it, press the 'Back' button <img src="https://user-images.githubusercontent.com/113483483/195963641-242eabba-7a62-42ae-800c-826f470f8c47.PNG" width="30" height="30"> on the right area. Otherwise, if parents want to quit this game,the 'back' button <img src="https://user-images.githubusercontent.com/113483483/195963825-a6ac7d66-e9f4-41f7-9a9a-48a960b23a74.PNG" width="30" height="30"> on left area is available to be clicked on it.
+
+The game begins after the parent chooses a letter to their child.
+Taking the example of playing the letter D's game, the process would be step by step and shown below.
+
+Step 1:
+Parent click on the letter "D", then it will be displayed on the conveyor belt. The screen will look like that.
+<p align="center">
+<img src="https://user-images.githubusercontent.com/113483483/195964301-7822ff88-4d55-4fed-a674-239a86d0e8c8.PNG" width="500" height="300">
+</p>
+Clicking on the 'confirm' button <img src="https://user-images.githubusercontent.com/113483483/195964788-52ad0dbe-f533-422e-9d0c-eb6163c45e42.PNG" width="53" height="30"> and then move to the step 2.
+
+Step 2:
+The letter "D" will be moved to the child's side. At the same time, the teaching steps with a number guide would be shown up. The screen is displayed below.
+<p align="center">
+<img src="https://user-images.githubusercontent.com/113483483/195964451-57cddd2f-994e-4741-89f3-b690d3504d53.PNG" width="500" height="350">
+</p>
+
+Step 3:
+Pressing the button of number 1 <img src="https://user-images.githubusercontent.com/113483483/195964715-49a5820a-3d13-49df-ba78-2cda59ba85b8.PNG" width="30" height="30">, the background of number 1 will change from white to light green when the child clicks on it <img src="https://user-images.githubusercontent.com/113483483/195964717-a9a84969-6c08-4525-82d4-2253e1bbf00b.PNG" width="30" height="30">. The screen looks like that.
+<p align="center">
+<img src="https://user-images.githubusercontent.com/113483483/195964879-ed9cd903-1c40-42f6-9696-b6bb048c5991.PNG" width="500" height="350">
+</p>
+
+Step 4:
+The background of number 2 will change from white to light green when the child clicks on it. <img src="https://user-images.githubusercontent.com/113483483/195965009-9b2e32d1-620b-4e33-bbf7-e650ffc6ebcf.PNG" width="30" height="30"> --> <img src="https://user-images.githubusercontent.com/113483483/195965034-f2e9ca24-2e5b-4d76-8a44-7852445e8834.PNG" width="30" height="30">. At the same time, the line connecting number 1 and number 2 will show.
+<p align="center">
+<img src="https://user-images.githubusercontent.com/113483483/195965022-bc52a27e-85c7-4055-9554-6613eeb45d2c.PNG" width="500" height="350">
+</p>
+
+Step 5:
+The background of number 3 will change from white to light green when the child clicks on it.<img src="https://user-images.githubusercontent.com/113483483/195965085-0671bde9-7d96-462f-9ae1-16cefc93512d.PNG" width="30" height="30"> --> <img src="https://user-images.githubusercontent.com/113483483/195965087-802e9076-f113-4e67-a2de-76d06a50be22.PNG" width="30" height="30">. At the same time, the line connecting number 2 and number 3 will show. The game is completed at this stage. If someone wants to play it again with another letter, it is possible to click the "BackMainPage" button <img src="https://user-images.githubusercontent.com/113483483/195965115-9fe54ce4-9ea3-4934-8ece-4bb95e0da3c7.PNG" width="53" height="30"> and the screen will back to the main screen. 
+<p align="center">
+<img src="https://user-images.githubusercontent.com/113483483/195965147-7e8e7880-8021-4507-b439-efc8ba2a03d9.PNG" width="500" height="350">
+</p>
+
+
 ### Math Racing Game 
 Parents and kids enter the math racing game by clicking the racing on the orange balloon on the page. As the current version of racing is a children's model, the child needs to choose their character by clicking on the panda, and the interface will jump to the next interface and show both parents and child have chosen characters, clicking the button "Let's go!" to enter the game interface. Children need to answer the question by clicking on the answer box. After clicking on the answer box, it will jump to the next interface and show if they have chosen the correct answer. Then, click the "Next" button to enter the following question interface. Until one user (Parent/Children) win, the interface will show a picture that says, "You Win!" clicking on the image will go back to the story and show what children might learn from this experience.
 
