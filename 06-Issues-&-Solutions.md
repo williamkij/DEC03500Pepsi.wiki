@@ -62,8 +62,9 @@ Add hints to the story, which is more instructive. Buttons are highlighted with 
 
 ## Issues: 
 
-The outcome we bring to users is not clear enough.
+The outcome we bring to users is not clear enough. Some functions are not clear enough, such as storyboard. There are still many redundant functions, not enough focus
 
 ## Solutions: 
 
-We passed the 5W principle at the meeting to rethink our products and clarify our goals. The goal of our product is to improve children's reading ability in the company of parents. In this way, we can not only help children with knowledge, but also help children emotionally through reading this parent-child interaction. We will present our outcome through summary.
+We will integrate the outcome into the story, so as to present our outcome more intuitively. After discussion again, we found that the whiteboard function is not very relevant to our story, so we decided to delete this function. In this way, our functions are mainly interactive games, video calls, and face pinching according to the story.
+
