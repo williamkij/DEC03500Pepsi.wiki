@@ -150,18 +150,18 @@ Through the record, I realized that the buttons for turning pages and entering t
 
 **Key information records:**
 
-Participant 1 said that the pages and stories are very creative. My children and I like the way of integrating stories and games. Individual buttons need to be designed more clearly to help improve the sense of operation. (Personal communication, October 11, 2022)
+Participant 1 said that the pages and stories are very creative. My children and I like the way of integrating stories and games. Individual buttons need to be designed more clearly to help improve the sense of operation. It seems that the distinction between parents and children is not very obvious, which leads to some problems in the sense of experience.(Personal communication, October 11, 2022)
 
 Participant 2 said that the page design is very beautiful, and the overall interaction is very good. It would be better if some key prompts could be clearer, such as the two game entry buttons of puzzle and racing. (Personal communication, October 11, 2022)
 
-Participant 3 said that I am very satisfied with the overall model, and the pages and stories are very attractive. (Personal communication, October 11, 2022)
+Participant 3 said that I am very satisfied with the overall model, and the pages and stories are very attractive. Sometimes I don't know who should operate it. There are not enough prompts in this regard (Personal communication, October 11, 2022)
 
 Participant 4 said that the child likes this app very much. I'm also very satisfied with the design of the whole app. It's very logical and storytelling. It's very good. It will be better if the page can be more dynamic in the future. (Personal communication, October 11, 2022)
 
-Participant 5 said that it would be more interesting if there were more interactive ways (Personal communication, October 11, 2022)
+Participant 5 said that it would be more interesting if there were more interactive ways. Besides, I need to be more clearly separated from the children. (Personal communication, October 11, 2022)
 
-Participant 6 said that the combination of stories and games is very creative and immersive, as if they are really in a story. I hope there will be more creative links in the middle, which will be more real.(Personal communication, October 11, 2022)
+Participant 6 said that the combination of stories and games is very creative and immersive, as if they are really in a story. I hope there will be more creative links in the middle, which will be more real. Moreover, the page turning button is not clear enough (Personal communication, October 11, 2022)
 
 ### Conclusion
 
-Every feedback is very important to us. We will adjust the button again, so that users will immediately notice the button. For more dynamic links, we will add more creativity in the future.
+At the beginning, in order to let users feel the interaction between the head end and the child end, we designed a process of one time for parents and one time for students in prototype, but the experience for parents and children is not good. So we decided to completely separate the two and use animation to simulate the interaction process, so that parents and children can better understand our products.
