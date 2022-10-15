@@ -77,29 +77,9 @@ Conlin（2009）said that more and more jobs will have the task of traveling. As
 
 Through the second research paper research and interview, we can confirm the direction of our project. We will build a bridge between parents and children through reading, which can not only improve the relationship between parents and children, but also increase children's interest in reading.
 
-# Problem space
-
-
-
-Parents
-
-Parents can't accompany their children at any time because they often travel on business
-
-
-
-Children
-
-Children don't like to read without their parents.
-
-Children don't like storybooks without interaction.
-
-Children cannot get immediate help when they encounter difficulties in reading.
-
-# Opportunity
-
-
-# Solution
-
+# Problem Space, Opportunity & Solutions
+<img width="1000" alt="Picture 1" src="https://user-images.githubusercontent.com/88413209/195993831-4ebe6bee-26cf-4f86-9464-008e3ebbb5be.png">
+<img width="1000" alt="Picture 2" src="https://user-images.githubusercontent.com/88413209/195993841-0a20ecb8-4425-4b17-a1a2-5ac63e91e212.png">
 
 # Reference
 
