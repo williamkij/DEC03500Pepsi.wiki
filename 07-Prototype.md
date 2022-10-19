@@ -243,6 +243,8 @@ In the previous version, the parent and child images were not symmetrical on the
 
 ## Changes made 2(Based on Version 3.0)
 
+According to the user tests of the third version of the prototype, more users found the forward and back arrow at the top of the reading screen to be not very visible and difficult to distinguish between using it. Based on this user testing we have placed the arrows below the book reading bar, parallel to the text box, and have given guidance text on each step of the arrow. At the same time, the arrows for unnecessary operations have been removed to simplify the user's workload.
+
 <p align="center">
 <img src="https://github.com/williamkij/DEC03500Pepsi/blob/main/picture/c8afdef20c5d267560b5e79f44721a5.png">
 </p>
