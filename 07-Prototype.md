@@ -201,6 +201,7 @@ To make each function more connected, we unified the colors that represent the p
 Based on the description of the basic functionality of the interface in Version 2.0, the next iteration of the release was carried out. This time the changes are more based on functional upgrades, the basic interface framework has not been changed.
 
 ## Changes made 1(Based on Version 2.0)
+By adding the selection of animals from the 'Math Racing Game' to the reading screen. This has been done in such a way that the reading and game functions are more integrated, rather than the Version 2.0 interface, where different animal avatars may appear at different stages. At the same time, we have adopted a more direct representation of the switch between the parent and child side. By automatically switching to the parent side at intervals in the child side interface, this simulates the whole process of how to jump to the parent side for the parent to operate after the task in the child side interface has been completed. This way the experience of cooperation between child and parent is deepened, instead of having to switch the interface manually as before.
 
 <p align="center">
 <img src="https://github.com/williamkij/DEC03500Pepsi/blob/main/picture/85591b5b068782874b1400cf070c9e8.jpg">
