@@ -87,7 +87,7 @@ Parents and kids enter the math racing game by clicking the racing on the orange
 
 
 # Draft
-
+[Draft Prototype Link](https://drive.google.com/drive/folders/18d0oybcOAWnYBaKt4IRCZ2fIfYAFYODe?usp=sharing)
 ## Remote collaborative E-reading
 
 **(The demo images are excerpted from Prototype, the full prototype can be viewed through the link)**
@@ -114,7 +114,7 @@ The game mechanics are designed to be simple, with both parents and children ans
 
 # Version 1.0
 
-[Version 1.0 Link](https://drive.google.com/drive/folders/1Esljpq2VZiPj7FZc1_-YJHSgyUvSdiEM?usp=sharing)
+[Prototype Version 1.0 Link](https://drive.google.com/drive/folders/1Esljpq2VZiPj7FZc1_-YJHSgyUvSdiEM?usp=sharing)
 
 ## Remote collaborative E-reading
 
@@ -166,7 +166,7 @@ Here are all the game interfaces, please check and play on Adobe XD for specific
 
 
 # Version 2.0
-https://drive.google.com/drive/folders/1gdFftIL9cSig6wIJQ6lZaGSg8W2o0cok?usp=sharing
+[Prototype Version 2.0 Link](https://drive.google.com/drive/folders/1gdFftIL9cSig6wIJQ6lZaGSg8W2o0cok?usp=sharing)
 ## Remote collaborative E-reading
 
 **(The demo images are excerpted from Prototype, the full prototype can be viewed through the link)**
@@ -196,7 +196,7 @@ To make each function more connected, we unified the colors that represent the p
 </p>
 
 # Version 3.0
-
+[Prototype Version 3.0 Link](https://drive.google.com/drive/folders/1M4f93wgsmIoYQlGrs8Vb6xVC16VXOrPB?usp=sharing)
 # Final Product
-https://drive.google.com/file/d/1Rmhbbs1Ct-JCCNAnexu1Wu-gzG5pL-VD/view?usp=sharing
+[Final Prototype Link](https://drive.google.com/file/d/1Rmhbbs1Ct-JCCNAnexu1Wu-gzG5pL-VD/view?usp=sharing)
 
