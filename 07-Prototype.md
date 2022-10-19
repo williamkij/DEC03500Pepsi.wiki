@@ -232,5 +232,10 @@ To make it easier to distinguish between the two user interfaces, we have differ
 </p>
 
 ## Changes made 1(Based on Version 3.0)
+
+<p align="center">
+<img src="https://github.com/williamkij/DEC03500Pepsi/blob/main/picture/516c85378fbf6fce3e28fb0fe8d6368.jpg">
+</p>
+
 ## Changes made 2(Based on Version 3.0)
 ## Changes made 3(Based on Version 3.0)
