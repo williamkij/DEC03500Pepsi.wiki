@@ -227,3 +227,6 @@ To make it easier to distinguish between the two user interfaces, we have differ
 # Final Product
 [Final Prototype Link](https://drive.google.com/file/d/1Rmhbbs1Ct-JCCNAnexu1Wu-gzG5pL-VD/view?usp=sharing)
 
+<p align="center">
+<img src="https://github.com/williamkij/DEC03500Pepsi/blob/main/picture/35166f13b55add889589439e23ab1d0.jpg">
+</p>
