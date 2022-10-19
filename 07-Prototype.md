@@ -218,6 +218,8 @@ One of the key goals of our product application is to focus on how to better eng
 
 ## Changes made 3(Based on Version 3.0)
 
+To make it easier to distinguish between the two user interfaces, we have differentiated the parent interface from the child interface. The child interface is yellow and the parent interface is red so that there is no confusion between the two users when working or interacting with each other. The final section summarises all the vocabulary learnt in the reading and is recalled by the lion cub to better capture the child's attention. It changes the boring feeling of the previous version which was just a list of vocabulary.
+
 <p align="center">
 <img src="https://github.com/williamkij/DEC03500Pepsi/blob/main/picture/6daa36d1add08c75b255c4107bb154c.png">
 </p>
