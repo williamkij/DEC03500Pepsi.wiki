@@ -7,11 +7,11 @@
 
 ## Instruction
 ### Finding animal friends
-The main page is shown below, parents and children can start reading by clicking the start button.
+The main page is shown below. Parents and children can start reading by clicking the start button.
 
 <img width="500" alt="image" src="https://user-images.githubusercontent.com/112535449/195991910-e133d15b-492d-48b7-8d7e-cf24c7e50705.png">
 
-Parents and children can make video calls while reading to increase their interaction.Different theme colors are used to differentiate the parent and child side
+Parents and children can make video calls while reading to increase their interaction. Different theme colors are used to differentiate the parent and child sides.
 
 <img width="500" alt="image" src="https://user-images.githubusercontent.com/112535449/195992186-74c16ea7-b9a6-4ee5-b0c0-2d1f66bf144a.png">
 <img width="500" alt="image" src="https://user-images.githubusercontent.com/112535449/195992199-29e06739-4cdf-4499-ad9a-c4bb940dbd8f.png">
