@@ -210,6 +210,8 @@ By adding the selection of animals from the 'Math Racing Game' to the reading sc
 
 ## Changes made 2(Based on Version 2.0)
 
+One of the key goals of our product application is to focus on how to better engage children in reading and to develop reading habits. For this we have added a guiding cartoon girl to the original interface format to help children better engage with the story and the tasks involved. The little girl is close to the child's age, which makes it more relevant to the child's life and brings them into the characters themselves. The set-up also shows different expressions through the different stages, for example she smiles when she gets the answer right. When the user gets the answer wrong, she cries. This makes it easy for many children who are unable to understand the text in the text box to judge what they should do next by using the expressions of the guide characters. We have also changed the arrows that make the jumps to a darker coloured background to highlight the presence of the arrows.
+
 <p align="center">
 <img src="https://github.com/williamkij/DEC03500Pepsi/blob/main/picture/35166f13b55add889589439e23ab1d0.jpg">
 </p>
