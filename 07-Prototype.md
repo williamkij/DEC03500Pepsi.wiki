@@ -227,9 +227,10 @@ To make it easier to distinguish between the two user interfaces, we have differ
 # Final Product
 [Final Prototype Link](https://drive.google.com/file/d/1Rmhbbs1Ct-JCCNAnexu1Wu-gzG5pL-VD/view?usp=sharing)
 
-## Changes made 1(Based on Version 3.0)
-## Changes made 2(Based on Version 3.0)
-## Changes made 3(Based on Version 3.0)
 <p align="center">
 <img src="https://github.com/williamkij/DEC03500Pepsi/blob/main/picture/c47e88628fa16ab8c5783ec6d1a15de.png">
 </p>
+
+## Changes made 1(Based on Version 3.0)
+## Changes made 2(Based on Version 3.0)
+## Changes made 3(Based on Version 3.0)
