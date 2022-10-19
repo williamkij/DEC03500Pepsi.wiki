@@ -25,6 +25,10 @@ Interaction with peers (classmates) is also a good way for children to develop a
 
 In contrast, the Kid in Story Book Maker has fewer story templates. Children may be unable to choose the story templates they like, which may lead to them losing interest in drawing the story, thus rendering the application pointless. Secondly, technical issues are also a disadvantage, as the app requires a lot of internet manipulation, which may make it difficult for young users to understand and get up and running, as it requires uploading their drawings to the app interface for storage and publishing. Even now, in the Internet age, young children's understanding of the Internet cannot be assessed effectively, and it is often difficult for them to respond effectively to technical manipulation.
 
+### Conclusion
+
+Children and parents can read the story together, play different roles in the story through recording, enhance parent-child interaction, and stimulate children's interest. At the same time, children can draw the story they understand on the storyboard to increase their imagination.
+
 ## Interview
 
 **Goal:** Understand the perceptions, concerns, problems encountered, and requirements of children and parents on using mobile devices for reading.
@@ -48,6 +52,11 @@ In contrast, the Kid in Story Book Maker has fewer story templates. Children may
 • Participant 5 (a mother of a boy aged 4) said that her son asked her to read stories every night before going to bed, and her son liked books because of her reading for him. At the same time, she said that some applications were generally a combination of animation and games to increase children's reading interest. However, she was also worried that children would become overly addicted. (Personal communication, August 29, 2022)
 
 • Participant 6 (a father of a boy aged 6) said that after reading, he was not sure how many words or sentences his son had mastered, so he suggested that there could be some ways to help him understand his child's mastery. In addition, he mentioned that his son was very interested in audiobooks, which allowed him to read without hurting his eyes. (Personal communication, August 29, 2022)
+
+### Conclusion
+
+Children prefer to read with their parent's company. On the one hand, they need their parents' company. On the other hand, when they encounter reading problems, parents can help children solve them on time.
+However, some parents often need to travel and cannot read with their children anytime. Therefore, we plan to provide online platforms for parents and children to complete the process of online reading.
 
 ## Survey
 
