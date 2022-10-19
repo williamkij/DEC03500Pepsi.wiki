@@ -86,9 +86,9 @@ Conlin（2009）said that more and more jobs will have the task of traveling. As
 
 • Participant 1 (a boy father) said that he is very busy with his work, often travels on business, and has no time to accompany children at home to read. The child misses him very much at home and hopes his father can accompany him more. (Personal communication, September 6, 2022)
 
-• Participant 2 (2 boy mother) said that she works early every day and leaves late at night. The two children like reading story books with their mother very much, so they often read with their children when they come back in the evening. (Personal communication, September 6, 2022)
+• Participant 2 (2 boy mother) said that he hopes that e-books can have a sharing function so that his children can share the books they read with children of the same age. He believes this method can make children like reading more. (Personal communication, September 6, 2022)
 
-• Participant 3 (a girl mother) said that Because of her work, she often needs to travel. However, she very much hopes to accompany her children in some way. If she talks with children via video, the topic is not strong, which leads to her inability to establish good contact with children. (Personal communication, September 6, 2022)
+• Participant 3 (a girl mother) said that his children don't like reading very much, but they like playing games very much. If children can learn through games, they will be more willing to learn. (Personal communication, September 6, 2022)
 
 # Problem Space, Opportunity & Solutions
 
