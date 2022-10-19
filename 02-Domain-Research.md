@@ -71,6 +71,10 @@ Half of the parents read with their children at least 1 to 3 times a week. All p
 ## Research papers
 
 Conlin（2009）said that more and more jobs will have the task of traveling. As a result, parents are unable to accompany their children. Moreover, Hayes et al. (2011) research show parents and children can effectively increase their reading times by reading together. If they add some animated pictures, children will enjoy participating more. 
+
+### Conclusion
+
+We can provide a remote online synchronous reading platform for parents and children so parents can accompany their children anytime. At the same time, change the static story to a dynamic game form, which can stimulate children's interest and provide reading ability.
  
 ## Interview
 
@@ -89,6 +93,10 @@ Conlin（2009）said that more and more jobs will have the task of traveling. As
 • Participant 2 (2 boy mother) said that he hopes that e-books can have a sharing function so that his children can share the books they read with children of the same age. He believes this method can make children like reading more. (Personal communication, September 6, 2022)
 
 • Participant 3 (a girl mother) said that his children don't like reading very much, but they like playing games very much. If children can learn through games, they will be more willing to learn. (Personal communication, September 6, 2022)
+
+### Conclusion
+
+In the process of interactive games with parents, it will also increase children's concentration. At the same time, children also like to share their favourite stories with peers. Therefore, we add reading games and sharing functions to the application.
 
 # Problem Space, Opportunity & Solutions
 
