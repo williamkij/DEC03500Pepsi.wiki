@@ -200,7 +200,7 @@ To make each function more connected, we unified the colors that represent the p
 ## Changes made 1(based on Version 2.0)
 
 <p align="center">
-<img src="https://github.com/williamkij/DEC03500Pepsi/blob/main/picture/35166f13b55add889589439e23ab1d0.jpg" width="860" height="500">
+<img src="https://github.com/williamkij/DEC03500Pepsi/blob/main/picture/35166f13b55add889589439e23ab1d0.jpg">
 </p>
 # Final Product
 [Final Prototype Link](https://drive.google.com/file/d/1Rmhbbs1Ct-JCCNAnexu1Wu-gzG5pL-VD/view?usp=sharing)
