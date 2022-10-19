@@ -166,7 +166,7 @@ Here are all the game interfaces, please check and play on Adobe XD for specific
 
 
 # Version 2.0
-
+https://drive.google.com/drive/folders/1gdFftIL9cSig6wIJQ6lZaGSg8W2o0cok?usp=sharing
 ## Remote collaborative E-reading
 
 **(The demo images are excerpted from Prototype, the full prototype can be viewed through the link)**
@@ -197,7 +197,6 @@ To make each function more connected, we unified the colors that represent the p
 
 # Version 3.0
 
-# Version 4.0
 # Final Product
 https://drive.google.com/file/d/1Rmhbbs1Ct-JCCNAnexu1Wu-gzG5pL-VD/view?usp=sharing
 
