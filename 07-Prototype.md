@@ -235,6 +235,8 @@ The final product is based on the prototypes of the previous four versions and w
 
 ## Changes made 1(Based on Version 3.0)
 
+In the previous version, the parent and child images were not symmetrical on the avatar selection screen and the reading screen. Only if the images are identical will the subsequent augmented reality head swap technology match more naturally.
+
 <p align="center">
 <img src="https://github.com/williamkij/DEC03500Pepsi/blob/main/picture/516c85378fbf6fce3e28fb0fe8d6368.jpg">
 </p>
