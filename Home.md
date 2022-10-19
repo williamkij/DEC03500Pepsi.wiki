@@ -2,7 +2,7 @@ Welcome to the DEC03500Pepsi wiki!
 
 # 01 Weekly Work Plan
 
-[Week 6](https://github.com/williamkij/DEC03500Pepsi/wiki/01-Weekly-Work-Plan#week-6)
+[Work Plan](https://github.com/williamkij/DEC03500Pepsi/wiki/01-Weekly-Work-Plan#week-6)
 
 
 # 02 Domain Research
