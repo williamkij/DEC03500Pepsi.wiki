@@ -128,9 +128,10 @@ Based on the initial low-fidelity prototype design, through the stand-up meeting
 ![](https://github.com/williamkij/DEC03500Pepsi/blob/main/picture/Version1.0-2.jpg)
 
 ## Word Practice Game
-The step in the following is to transform the sketches into an interactive screen. It means that it's time to turn the low prototype into the high prototype. Adding the color and special design that is suitable for the child. For example, Cute letter design, rich colors, simple operation, and so on. My choice is to turn the letters into small animals, which can catch the child's eye. Get them to notice what letters they need to learn next. The clear structure brings more convenience to both parent and child. They still could play with this game because of the simple operational steps, even though they are the first time for it.
 
-All-screen pages are implemented on adobe xd, the screenshot of the game is shown below.
+The step in the following is to transform the sketches into an interactive screen. It means that it is time to turn the low prototype into the high prototype. It adds color and a unique design suitable for the child—for example, a Cute letter design, rich colors, and simple operation. Our team chooses to turn the letters into small animals, which can catch the child's eye. Get them to notice what letters they need to learn next. The clear structure brings convenience to both parent and child. They still could play with this game because of the simple operational steps, even though they are the first time for it.
+
+All-screen pages are implemented on adobe xd. The screenshot of the game is shown below.
 <p align="center">
 <img src="https://user-images.githubusercontent.com/113483483/195965529-1d4ed86d-7f1a-4192-99e0-f76d4b9c31aa.PNG" width="900" height="500">
 </p>
