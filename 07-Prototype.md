@@ -227,6 +227,8 @@ To make it easier to distinguish between the two user interfaces, we have differ
 # Final Product
 [Final Prototype Link](https://drive.google.com/file/d/1Rmhbbs1Ct-JCCNAnexu1Wu-gzG5pL-VD/view?usp=sharing)
 
+The final product is based on the prototypes of the previous four versions and we have solved the problem that had been plaguing us about how the two user interfaces were separate. This time around, the final product shows a realistic interaction scenario by each user end interacting virtually with itself, to represent the cooperative nature of two of the clients by simulating the state the other is in. At the same time the two user-sides run in a very independent state that can be clearly distinguished from each other on each particular user's interface.
+
 <p align="center">
 <img src="https://github.com/williamkij/DEC03500Pepsi/blob/main/picture/c47e88628fa16ab8c5783ec6d1a15de.png">
 </p>
