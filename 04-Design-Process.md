@@ -314,6 +314,13 @@ Provide interactive competitive games for children, parents, or peers. Because g
 
 [High-Fidelity link](https://xd.adobe.com/view/c34b54f3-f2c7-4188-9190-7b4a06a454d4-9618/)
 
+<img width="568" alt="Screen Shot 2022-10-21 at 02 13 16" src="https://user-images.githubusercontent.com/111294312/197003152-bba95708-656c-4f0e-9614-096965ff2ad7.png">
+
+<img width="412" alt="Screen Shot 2022-10-21 at 02 13 38" src="https://user-images.githubusercontent.com/111294312/197003174-0aced269-3575-495b-8eda-3ccdd4bb753f.png">
+
+<img width="633" alt="Screen Shot 2022-10-21 at 02 14 03" src="https://user-images.githubusercontent.com/111294312/197003198-ee8bdf5e-e1a1-447b-8b16-c65b0d050d9d.png">
+
+
 # Week 11 - Evaluation & Final Prototype
 
 ## Evaluation
@@ -419,6 +426,8 @@ Provide immersive stories combining stories and games for children and parents. 
 [Children version](https://xd.adobe.com/view/23bb4141-75ac-4a06-82cc-235d2291a315-76e8/)
 
 [Parent version](https://xd.adobe.com/view/0bedc1e3-8e13-46ce-8e9e-5122574a9ed1-5ebe/)
+
+
 
 ### Functional Prototype
 
