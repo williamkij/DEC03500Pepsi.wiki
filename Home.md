@@ -11,31 +11,11 @@
 
 [Interactive Prototype](https://github.com/williamkij/DEC03500Pepsi/wiki/02-Prototype-&-Instruction#interactive-prototype)
 
-[Child version](https://github.com/williamkij/DEC03500Pepsi/wiki/02-Prototype-&-Instruction#child-version)
-
-[Parent version](https://github.com/williamkij/DEC03500Pepsi/wiki/02-Prototype-&-Instruction#parent-version)
-
 [Functional Prototype](https://github.com/williamkij/DEC03500Pepsi/wiki/02-Prototype-&-Instruction#functional-prototype)
-
-[Code source](https://github.com/williamkij/DEC03500Pepsi/wiki/02-Prototype-&-Instruction#code-source)
-
-[Screenshot](https://github.com/williamkij/DEC03500Pepsi/wiki/02-Prototype-&-Instruction#screenshot)
 
 [Instruction](https://github.com/williamkij/DEC03500Pepsi/wiki/02-Prototype-&-Instruction#instruction)
 
 [About our Prototype](https://github.com/williamkij/DEC03500Pepsi/wiki/02-Prototype-&-Instruction#about-our-prototype)
-
-[Overflow](https://github.com/williamkij/DEC03500Pepsi/wiki/02-Prototype-&-Instruction#overflow)
-
-[Prototype](https://github.com/williamkij/DEC03500Pepsi/wiki/02-Prototype-&-Instruction#prototype)
-
-[Finding animal friends](https://github.com/williamkij/DEC03500Pepsi/wiki/02-Prototype-&-Instruction#finding-animal-friends)
-
-[River Crossing Problem](https://github.com/williamkij/DEC03500Pepsi/wiki/02-Prototype-&-Instruction#river-crossing-problem)
-
-[Word Practice Game](https://github.com/williamkij/DEC03500Pepsi/wiki/02-Prototype-&-Instruction#word-practice-game)
-
-[Math Racing Game](https://github.com/williamkij/DEC03500Pepsi/wiki/02-Prototype-&-Instruction#math-racing-game)
 
 # 03 Problem & Opportunity space
 
@@ -51,23 +31,9 @@
 
 [Research papers](https://github.com/williamkij/DEC03500Pepsi/wiki/04-Design-Process#research-papers)
 
-[Content](https://github.com/williamkij/DEC03500Pepsi/wiki/04-Design-Process#content)
-
-[Conclusion](https://github.com/williamkij/DEC03500Pepsi/wiki/04-Design-Process#conclusion)
-
 [Existing solutions](https://github.com/williamkij/DEC03500Pepsi/wiki/04-Design-Process#existing-solutions)
 
-[Parent-child interaction](https://github.com/williamkij/DEC03500Pepsi/wiki/04-Design-Process#parent-child-interaction)
-
-[Same age peer interaction](https://github.com/williamkij/DEC03500Pepsi/wiki/04-Design-Process#same-age-peer-interaction)
-
-[Conclusion](https://github.com/williamkij/DEC03500Pepsi/wiki/04-Design-Process#conclusion-1)
-
 [Interview](https://github.com/williamkij/DEC03500Pepsi/wiki/04-Design-Process#interview)
-
-[Record](https://github.com/williamkij/DEC03500Pepsi/wiki/04-Design-Process#record)
-
-[Conclusion](https://github.com/williamkij/DEC03500Pepsi/wiki/04-Design-Process#conclusion-2)
 
 [Survey](https://github.com/williamkij/DEC03500Pepsi/wiki/04-Design-Process#survey)
 
@@ -77,15 +43,7 @@
 
 [Research papers](https://github.com/williamkij/DEC03500Pepsi/wiki/04-Design-Process#research-papers-1)
 
-[Content](https://github.com/williamkij/DEC03500Pepsi/wiki/04-Design-Process#content-1)
-
-[Conclusion](https://github.com/williamkij/DEC03500Pepsi/wiki/04-Design-Process#conclusion-3)
-
 [Interview](https://github.com/williamkij/DEC03500Pepsi/wiki/04-Design-Process#interview-1)
-
-[Record](https://github.com/williamkij/DEC03500Pepsi/wiki/04-Design-Process#record-1)
-
-[Conclusion](https://github.com/williamkij/DEC03500Pepsi/wiki/04-Design-Process#conclusion-4)
 
 [Persona](https://github.com/williamkij/DEC03500Pepsi/wiki/04-Design-Process#persona)
 
@@ -113,12 +71,6 @@
 
 [Evaluation](https://github.com/williamkij/DEC03500Pepsi/wiki/04-Design-Process#evaluation)
 
-[Time on Task](https://github.com/williamkij/DEC03500Pepsi/wiki/04-Design-Process#time-on-task)
-
-[Think Aloud](https://github.com/williamkij/DEC03500Pepsi/wiki/04-Design-Process#think-aloud)
-
-[Interview](https://github.com/williamkij/DEC03500Pepsi/wiki/04-Design-Process#interview-2)
-
 [Refinement](https://github.com/williamkij/DEC03500Pepsi/wiki/04-Design-Process#refinement-1)
 
 [Updated Requirements](https://github.com/williamkij/DEC03500Pepsi/wiki/04-Design-Process#updated-requirements)
@@ -141,21 +93,11 @@
 
 [Evaluation](https://github.com/williamkij/DEC03500Pepsi/wiki/04-Design-Process#evaluation-1)
 
-[Time on Task](https://github.com/williamkij/DEC03500Pepsi/wiki/04-Design-Process#time-on-task-1)
-
-[Think Aloud](https://github.com/williamkij/DEC03500Pepsi/wiki/04-Design-Process#think-aloud-1)
-
-[Interview](https://github.com/williamkij/DEC03500Pepsi/wiki/04-Design-Process#interview-3)
-
 [Refinement](https://github.com/williamkij/DEC03500Pepsi/wiki/04-Design-Process#refinement-3)
 
 [Updated Requirements](https://github.com/williamkij/DEC03500Pepsi/wiki/04-Design-Process#updated-requirements-2)
 
 [Final Prototype](https://github.com/williamkij/DEC03500Pepsi/wiki/04-Design-Process#final-prototype)
-
-[Interactive Prototype](https://github.com/williamkij/DEC03500Pepsi/wiki/04-Design-Process#interactive-prototype)
-
-[Functional Prototype](https://github.com/williamkij/DEC03500Pepsi/wiki/04-Design-Process#functional-prototype)
 
 ## Week 12 - Trade Show & Limitation & Future Solution
 
