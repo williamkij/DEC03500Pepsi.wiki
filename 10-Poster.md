@@ -1,1 +1,0 @@
-[Product Poster Link](https://drive.google.com/drive/folders/1SAOd-Bb1jTwF83G0WRQPICGBrkDlUbXz?usp=sharing)
