@@ -274,7 +274,7 @@ According to the results of the interview, some functions need to be improved. I
 
 We took the first evaluation this week. It is found that many functions are redundant, and the core functions are not highlighted enough: parents and children read and play through remote videos. So we deleted the functions again, leaving four core functions. In addition, the guidance is not very clear, so we will make the icon clearer and add more text prompts. Finally, we will focus on improving interactivity. 
 
-## Requirements
+## Updated Requirements
 
 **Provide children and parents with the function of playing roles and reading stories.**
 Because children like to read with their parents, parents can also exercise their children's pronunciation this way.
@@ -288,5 +288,29 @@ Because games can increase children's interests, parents can also evaluate child
 **Provide children with the function of drawing storyboards.**
 Because this function can evaluate whether children understand the content of the stories and develop their imagination. In addition, children can also share their storyboards with their friends to increase their interest in reading.
 
-# Week 10 - Stand-up
+# Week 10 - Stand-up & High-Fidelity Prototype
+
+## Feedback from teaching team
+
+1. The outcome we bring to users is not clear enough. 
+
+2. Some functions are not clear enough, such as storyboard. 
+
+3. There are still many redundant functions and not enough focus.
+
+## Refinement
+
+According to the tutor's feedback, our whiteboard function is not clear enough to understand its significance. In addition, the most important thing is that it is not clear what we can bring to users or what users can learn from us. According to the final creativity, we decided to delete the whiteboard because it was not involved in the story. In addition, through discussion, we once again clarified the outcome brought by users: improve children's reading ability through reading and provide parents with meaningful parent-child activity. Finally, we combine stories and games to form a story, which can also make our products significantly different from other products.
+
+## Updated Requirements
+
+Provide children and parents with the function of playing roles and reading stories. Because children like to read with their parents, parents can also exercise their children's pronunciation this way.
+
+Provide remote interactive reading for children and parents. Because some parents often need to travel on business, they hope to communicate with their children remotely so that even in other places, they can interact well with their children and participate in their children's reading activities.
+
+Provide interactive competitive games for children, parents, or peers. Because games can increase children's interests, parents can also evaluate children's reading achievements through games. At the same time, interactive games can also enhance parent-child relationships.
+
+## High-Fidelity Prototype
+
+[High-Fidelity link](https://xd.adobe.com/view/c34b54f3-f2c7-4188-9190-7b4a06a454d4-9618/)
 
