@@ -184,7 +184,7 @@ Because parents are worried that reading with electronic products for a long tim
 
 <img width="568" alt="Screen Shot 2022-10-21 at 02 21 34" src="https://user-images.githubusercontent.com/111294312/197004523-b1c41bf4-36b0-444a-a5d5-97008b59e861.png">
 
-<img width="568" alt="Screen Shot 2022-10-21 at 02 21 42" src="https://user-images.githubusercontent.com/111294312/197004547-f96252cd-456c-4d79-9bd6-9e2192012c9d.png">
+<img width="532" alt="Screen Shot 2022-10-21 at 02 26 30" src="https://user-images.githubusercontent.com/111294312/197005672-bfb5fe93-bcfb-4b60-99ef-51533b95e633.png">
 
 # Week 9 - Low-Fidelity Prototype & Evaluation
 
@@ -320,10 +320,9 @@ Provide interactive competitive games for children, parents, or peers. Because g
 
 <img width="568" alt="Screen Shot 2022-10-21 at 02 13 16" src="https://user-images.githubusercontent.com/111294312/197003152-bba95708-656c-4f0e-9614-096965ff2ad7.png">
 
-<img width="412" alt="Screen Shot 2022-10-21 at 02 13 38" src="https://user-images.githubusercontent.com/111294312/197003174-0aced269-3575-495b-8eda-3ccdd4bb753f.png">
+<img width="568" alt="Screen Shot 2022-10-21 at 02 13 38" src="https://user-images.githubusercontent.com/111294312/197003174-0aced269-3575-495b-8eda-3ccdd4bb753f.png">
 
-<img width="633" alt="Screen Shot 2022-10-21 at 02 14 03" src="https://user-images.githubusercontent.com/111294312/197003198-ee8bdf5e-e1a1-447b-8b16-c65b0d050d9d.png">
-
+<img width="568" alt="Screen Shot 2022-10-21 at 02 14 03" src="https://user-images.githubusercontent.com/111294312/197003198-ee8bdf5e-e1a1-447b-8b16-c65b0d050d9d.png">
 
 # Week 11 - Evaluation & Final Prototype
 
