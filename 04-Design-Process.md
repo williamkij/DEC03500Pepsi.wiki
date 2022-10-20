@@ -194,6 +194,12 @@ According to the feedback last week, we updated Draft Prototype to Low Fidelity 
 
 [Low-Fidelity Prototype link](https://xd.adobe.com/view/5fd0b360-6aaf-4435-9cfd-a03f2c5e0db5-0a83/)
 
+<img width="361" alt="Screen Shot 2022-10-21 at 02 32 26" src="https://user-images.githubusercontent.com/111294312/197006851-cec3b1ab-2175-426c-99f2-e38c633ced23.png">
+
+<img width="568" alt="Screen Shot 2022-10-21 at 02 32 53" src="https://user-images.githubusercontent.com/111294312/197006876-c5dc9fb2-c718-4429-8aa7-8d60f07d8a05.png">
+
+<img width="568" alt="Screen Shot 2022-10-21 at 02 33 03" src="https://user-images.githubusercontent.com/111294312/197006892-b941b3c9-f622-4354-bce3-d091662a2c94.png">
+
 ## Evaluation
 
 ### Time on Task
