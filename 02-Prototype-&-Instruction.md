@@ -14,7 +14,7 @@
 
 Download "TrackingFace.zip" file in Code
 
-## Instruction
+# Instruction
 
 For interactive prototypes, we use Xd, you can click the link to review them directly.
 
