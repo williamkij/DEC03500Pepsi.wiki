@@ -213,12 +213,6 @@ The game mechanics are designed to be simple, with parents and children answerin
 
 Based on the initial low-fidelity prototype design, through the stand-up meeting and user feedback, we analyzed that most of the functions in the prototype were realistic and lacked some innovation. In response, we improved the prototype with high fidelity and used AR to make children chat with their parents during reading in a cartoon atmosphere that they like, thus promoting their interest in learning to read. There are many features in the parent interface to help children read, and the parent can use the orange "Collaborate" button to control the child's learning progress or to view the child's interface. During this period, the child cannot do anything extra with his or her interface, which strengthens the parent's ability to check the quality of the child's learning. For the child's interface, the orange "Writing Pad" button can be clicked to collaborate with the parent using a writing pad, which can be used to facilitate understanding of the story on this page. When both parents and children have finished drawing a storyline, they can download the drawing. By clicking the download button in the upper left corner of the tablet, the parent-child relationship is fostered by keeping a record of the parent-child collaboration. The same blue "search" button provides small prompts for children to help them understand the book's plot, tasks, and main idea.
 
-<img width="361" alt="Screen Shot 2022-10-21 at 02 32 26" src="https://user-images.githubusercontent.com/111294312/197006851-cec3b1ab-2175-426c-99f2-e38c633ced23.png">
-
-<img width="568" alt="Screen Shot 2022-10-21 at 02 32 53" src="https://user-images.githubusercontent.com/111294312/197006876-c5dc9fb2-c718-4429-8aa7-8d60f07d8a05.png">
-
-<img width="568" alt="Screen Shot 2022-10-21 at 02 33 03" src="https://user-images.githubusercontent.com/111294312/197006892-b941b3c9-f622-4354-bce3-d091662a2c94.png">
-
 **AR Face Swap Newsletter Reading**
 
 ![](https://github.com/williamkij/DEC03500Pepsi/blob/main/picture/Version1.0-1.jpg)
