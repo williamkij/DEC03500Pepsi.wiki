@@ -88,7 +88,7 @@ they have two options:
 ### Word Practice Game
 Once entering the game, the main screen of this word practice game is displayed below.
 <p align="center">
-<img src="https://user-images.githubusercontent.com/113483483/195963356-a539cb02-13f3-4903-9942-5e0b4b48aced.PNG" width="500" height="500">
+<img src="https://user-images.githubusercontent.com/113483483/195963356-a539cb02-13f3-4903-9942-5e0b4b48aced.PNG" width="500" height="350">
 </p>
 Parents need to click on one of the letter on the left hand side in the beginning of the game. Perhaps, if children are not really want to play it, press the 'Back' button <img src="https://user-images.githubusercontent.com/113483483/195963641-242eabba-7a62-42ae-800c-826f470f8c47.PNG" width="30" height="30"> on the right area. Otherwise, if parents want to quit this game,the 'back' button <img src="https://user-images.githubusercontent.com/113483483/195963825-a6ac7d66-e9f4-41f7-9a9a-48a960b23a74.PNG" width="30" height="30"> on left area is available to be clicked on it.
 
@@ -98,7 +98,7 @@ Taking the example of playing the letter D's game, the process would be step by 
 Step 1:
 Parent click on the letter "D", then it will be displayed on the conveyor belt. The screen will look like that.
 <p align="center">
-<img src="https://user-images.githubusercontent.com/113483483/195964301-7822ff88-4d55-4fed-a674-239a86d0e8c8.PNG" width="500" height="300">
+<img src="https://user-images.githubusercontent.com/113483483/195964301-7822ff88-4d55-4fed-a674-239a86d0e8c8.PNG" width="500" height="350">
 </p>
 Clicking on the 'confirm' button <img src="https://user-images.githubusercontent.com/113483483/195964788-52ad0dbe-f533-422e-9d0c-eb6163c45e42.PNG" width="53" height="30"> and then move to the step 2.
 
