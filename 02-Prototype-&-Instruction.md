@@ -14,6 +14,11 @@
 
 Download "TrackingFace.zip" file in Code
 
+## Screenshot
+
+![FunctionalPrototype-lion](https://user-images.githubusercontent.com/88413209/197009995-7c53a263-e0b8-43e9-85e4-996b2a8b0fa1.PNG)
+![FunctionalPrototype-panda](https://user-images.githubusercontent.com/88413209/197010014-3a549b01-7f45-4c63-b8d6-3bc59abe6305.PNG)
+
 # Instruction
 
 For interactive prototypes, we use Xd, you can click the link to review them directly.
@@ -48,10 +53,5 @@ Step 14: Click the “Run” button in the upper left corner again.
 
 **Note**
 Click the lion face, then it will be changed to panda face.
-
-## Screenshot
-
-![FunctionalPrototype-lion](https://user-images.githubusercontent.com/88413209/197009995-7c53a263-e0b8-43e9-85e4-996b2a8b0fa1.PNG)
-![FunctionalPrototype-panda](https://user-images.githubusercontent.com/88413209/197010014-3a549b01-7f45-4c63-b8d6-3bc59abe6305.PNG)
 
 # Instruction
