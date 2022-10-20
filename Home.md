@@ -19,9 +19,9 @@
 
 [03 Problem & Opportunity space](https://github.com/williamkij/DEC03500Pepsi/wiki/03-Problem-&-Opportunity-space)
 
-# 04 Process
+# 04 Design Process
 
-[04 Process](https://github.com/williamkij/DEC03500Pepsi/wiki/04-Process)
+[04 Design Process](https://github.com/williamkij/DEC03500Pepsi/wiki/04-Process)
 
 [Week 6 - Domain research](https://github.com/williamkij/DEC03500Pepsi/wiki/04-Design-Process#week-6---domain-research)
 
