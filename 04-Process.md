@@ -270,5 +270,23 @@ Through observation on parents, the page design is beautiful on the whole, howev
 
 According to the results of the interview, some functions need to be improved. In the reading interface, parents and children hoped to have a more immersive experience, turn pictures into videos, and control the characters in the story; In addition, the choice of icons should be more clear, for example, the help button has brought confusion to the interviewees; Finally, the entry of the game interface is not clear, and more tips need to be added in the design.
 
+## Refinement
+
+We took the first evaluation this week. It is found that many functions are redundant, and the core functions are not highlighted enough: parents and children read and play through remote videos. So we deleted the functions again, leaving four core functions. In addition, the guidance is not very clear, so we will make the icon clearer and add more text prompts. Finally, we will focus on improving interactivity. 
+
+## Requirements
+
+**Provide children and parents with the function of playing roles and reading stories.**
+Because children like to read with their parents, parents can also exercise their children's pronunciation this way.
+ 
+**Provide remote interactive reading for children and parents.**
+Because some parents often need to travel on business, they hope to communicate with their children remotely so that even in other places, they can interact well with their children and participate in their children's reading activities.
+ 
+**Provide interactive competitive games for children, parents, or peers.**
+Because games can increase children's interests, parents can also evaluate children's reading achievements through games. At the same time, interactive games can also enhance parent-child relationships.
+
+**Provide children with the function of drawing storyboards.**
+Because this function can evaluate whether children understand the content of the stories and develop their imagination. In addition, children can also share their storyboards with their friends to increase their interest in reading.
+
 # Week 10 - Stand-up
 
