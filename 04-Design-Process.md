@@ -182,15 +182,32 @@ Because parents are worried that reading with electronic products for a long tim
 
 [Draft Prototype link](https://xd.adobe.com/view/94ab4c4b-6ddf-4ba8-971a-38249d523eed-c1f8/)
 
+**Remote collaborative E-reading**
+
+The original concept was for parents to accompany their children to read remotely. The overall framework of the prototype is divided into two versions, a parent interface version and a child interface version, with the interaction between the two versions. The difference is that the parent interface has more content and layout that the child port does not have. The design was kept simple for the child interface, considering that the audience group is children aged 3-6. The parent interface has more educational features to guide children, and the parent reading frame can be used to guide children to read and understand by clicking on the writing board icon to bring up the writing board for drawing. We also have a side-by-side live video call to help parents and children connect better and promote the relationship between parents and children. The Writing Board button in the child interface brings up another feature: the ability for two children to read through a book together online, draw the content, and then share it to gain more insight.
+
 <img width="568" alt="Screen Shot 2022-10-21 at 02 21 34" src="https://user-images.githubusercontent.com/111294312/197004523-b1c41bf4-36b0-444a-a5d5-97008b59e861.png">
 
 <img width="568" alt="Screen Shot 2022-10-21 at 02 26 30" src="https://user-images.githubusercontent.com/111294312/197005672-bfb5fe93-bcfb-4b60-99ef-51533b95e633.png">
+
+**Word Practice game**
+
+In order to provide a platform for parents and children to spend more time together and teach children more knowledge at the same time, even with the long distance, we designed a game that is a way to make kids more interested. The name of the game is the word practice game. The basic operation process of this game is that parents would pick one letter on their side to the conveyor belt first and send it out the next. Children would receive the letter sent out by their parents, and the screen will automatically show them how to write with some numbers guide. Children only need to follow the numbers starting from 1 to complete the learning of letters. The interaction between the child and the parent makes the child feel accompanied. Some sketches are shown below to turn ideas into visual patterns.
+
+<img src="https://user-images.githubusercontent.com/113483483/194893167-a289ec71-8490-4e58-b950-cd98bf37d30b.jpg" width="568">
+
+**Math Racing Game**
+
+In the original idea, we designed a simple competition game, allowing parents to participate in their children's learning through games to achieve the purpose of companionship. In addition, the draft shown in the image below is the parent's perspective. The "mobile" setting in the project is for a parent traveling and using a tablet in the hotel. Therefore, the top right corner shows a live video of their child playing a game with their parents. Our project aims to make parents and children feel like they are in the same space, even in different places, so that the parents can achieve the purpose of companionship.
+The game mechanics are designed to be simple, with parents and children answering simple math problems simultaneously, finally helping their characters win the game.
+
+<img src="https://user-images.githubusercontent.com/90772163/194924956-e53382a8-6ba2-40a0-8fb9-5120571105ad.jpg" width="568">
 
 # Week 9 - Low-Fidelity Prototype & Evaluation
 
 ## Low-Fidelity Prototype
 
-According to the feedback last week, we updated Draft Prototype to Low Fidelity Prototype.
+According to the feedback last week, we updated the Draft Prototype to Low Fidelity Prototype.
 
 [Low-Fidelity Prototype link](https://xd.adobe.com/view/5fd0b360-6aaf-4435-9cfd-a03f2c5e0db5-0a83/)
 
