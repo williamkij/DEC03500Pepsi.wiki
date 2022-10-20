@@ -527,6 +527,10 @@ Provide immersive stories combining stories and games for children and parents. 
 
 [Parent version](https://xd.adobe.com/view/0bedc1e3-8e13-46ce-8e9e-5122574a9ed1-5ebe/)
 
+The final product is based on the prototypes of the previous versions and we have solved the problem that had been plaguing us about how the two user interfaces were separate. This time around, the final product shows a realistic interaction scenario by each user end interacting virtually with itself, to represent the cooperative nature of two of the clients by simulating the state the other is in. At the same time, the two user sides run in a very independent state that can be clearly distinguished from each other on each particular user's interface.
+
+<img src="https://github.com/williamkij/DEC03500Pepsi/blob/main/picture/c47e88628fa16ab8c5783ec6d1a15de.png" width="568">
+
 <img width="568" alt="Screen Shot 2022-10-21 at 02 43 56" src="https://user-images.githubusercontent.com/111294312/197009347-0a296ab8-6597-46db-ae9d-e17117962926.png">
 
 <img width="568" alt="Screen Shot 2022-10-21 at 02 44 10" src="https://user-images.githubusercontent.com/111294312/197009361-55e53565-f30c-474d-9d21-17f112e61f0c.png">
@@ -536,12 +540,6 @@ Provide immersive stories combining stories and games for children and parents. 
 <img width="568" alt="Screen Shot 2022-10-21 at 02 44 39" src="https://user-images.githubusercontent.com/111294312/197009462-7e04fe6e-b28b-400a-a8f7-e1ee52ebe237.png">
 
 <img width="568" alt="Screen Shot 2022-10-21 at 02 44 48" src="https://user-images.githubusercontent.com/111294312/197009435-40789709-369e-4285-b458-dc7a583502f9.png">
-
-<img width="568" alt="Screen Shot 2022-10-21 at 02 44 58" src="https://user-images.githubusercontent.com/111294312/197009450-81ea108b-f8fa-4bf0-b90d-b985b37bb07b.png">
-
-The final product is based on the prototypes of the previous versions and we have solved the problem that had been plaguing us about how the two user interfaces were separate. This time around, the final product shows a realistic interaction scenario by each user end interacting virtually with itself, to represent the cooperative nature of two of the clients by simulating the state the other is in. At the same time, the two user sides run in a very independent state that can be clearly distinguished from each other on each particular user's interface.
-
-<img src="https://github.com/williamkij/DEC03500Pepsi/blob/main/picture/c47e88628fa16ab8c5783ec6d1a15de.png" width="568">
 
 **Changes made 1**
 
