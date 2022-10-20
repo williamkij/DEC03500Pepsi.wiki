@@ -11,9 +11,31 @@
 
 [Interactive Prototype](https://github.com/williamkij/DEC03500Pepsi/wiki/02-Prototype-&-Instruction#interactive-prototype)
 
+[Child version](https://github.com/williamkij/DEC03500Pepsi/wiki/02-Prototype-&-Instruction#child-version)
+
+[Parent version](https://github.com/williamkij/DEC03500Pepsi/wiki/02-Prototype-&-Instruction#parent-version)
+
 [Functional Prototype](https://github.com/williamkij/DEC03500Pepsi/wiki/02-Prototype-&-Instruction#functional-prototype)
 
+[Code source](https://github.com/williamkij/DEC03500Pepsi/wiki/02-Prototype-&-Instruction#code-source)
+
+[Screenshot](https://github.com/williamkij/DEC03500Pepsi/wiki/02-Prototype-&-Instruction#screenshot)
+
 [Instruction](https://github.com/williamkij/DEC03500Pepsi/wiki/02-Prototype-&-Instruction#instruction)
+
+[About our Prototype](https://github.com/williamkij/DEC03500Pepsi/wiki/02-Prototype-&-Instruction#about-our-prototype)
+
+[Overflow](https://github.com/williamkij/DEC03500Pepsi/wiki/02-Prototype-&-Instruction#overflow)
+
+[Prototype](https://github.com/williamkij/DEC03500Pepsi/wiki/02-Prototype-&-Instruction#prototype)
+
+[Finding animal friends](https://github.com/williamkij/DEC03500Pepsi/wiki/02-Prototype-&-Instruction#finding-animal-friends)
+
+[River Crossing Problem](https://github.com/williamkij/DEC03500Pepsi/wiki/02-Prototype-&-Instruction#river-crossing-problem)
+
+[Word Practice Game](https://github.com/williamkij/DEC03500Pepsi/wiki/02-Prototype-&-Instruction#word-practice-game)
+
+[Math Racing Game](https://github.com/williamkij/DEC03500Pepsi/wiki/02-Prototype-&-Instruction#math-racing-game)
 
 # 03 Problem & Opportunity space
 
