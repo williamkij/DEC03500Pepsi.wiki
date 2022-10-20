@@ -12,7 +12,7 @@
 
 ## Code source
 
-Download "TrackingFace.zip" file
+Download "TrackingFace.zip" file in Code
 
 ## Screenshot
 
