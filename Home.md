@@ -1,9 +1,9 @@
 # 01 Conference poster & Promotional Material
 [01 Conference poster & Promotional Material](https://github.com/williamkij/DEC03500Pepsi/wiki/01-Conference-poster-&-Promotional-Material)
 
-[Poster](https://github.com/williamkij/DEC03500Pepsi/wiki/01-Conference-poster-&-Promotional-Material#poster)
-
 [Video](https://github.com/williamkij/DEC03500Pepsi/wiki/01-Conference-poster-&-Promotional-Material#video)
+
+[Poster](https://github.com/williamkij/DEC03500Pepsi/wiki/01-Conference-poster-&-Promotional-Material#poster)
 
 # 02 Prototype & Instruction
 
