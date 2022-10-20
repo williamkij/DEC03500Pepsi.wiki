@@ -207,15 +207,56 @@ The game mechanics are designed to be simple, with parents and children answerin
 
 ## Low-Fidelity Prototype
 
-According to the feedback last week, we updated the Draft Prototype to Low Fidelity Prototype.
-
 [Low-Fidelity Prototype link](https://xd.adobe.com/view/5fd0b360-6aaf-4435-9cfd-a03f2c5e0db5-0a83/)
+
+**Remote collaborative E-reading**
+
+Based on the initial low-fidelity prototype design, through the stand-up meeting and user feedback, we analyzed that most of the functions in the prototype were realistic and lacked some innovation. In response, we improved the prototype with high fidelity and used AR to make children chat with their parents during reading in a cartoon atmosphere that they like, thus promoting their interest in learning to read. There are many features in the parent interface to help children read, and the parent can use the orange "Collaborate" button to control the child's learning progress or to view the child's interface. During this period, the child cannot do anything extra with his or her interface, which strengthens the parent's ability to check the quality of the child's learning. For the child's interface, the orange "Writing Pad" button can be clicked to collaborate with the parent using a writing pad, which can be used to facilitate understanding of the story on this page. When both parents and children have finished drawing a storyline, they can download the drawing. By clicking the download button in the upper left corner of the tablet, the parent-child relationship is fostered by keeping a record of the parent-child collaboration. The same blue "search" button provides small prompts for children to help them understand the book's plot, tasks, and main idea.
 
 <img width="361" alt="Screen Shot 2022-10-21 at 02 32 26" src="https://user-images.githubusercontent.com/111294312/197006851-cec3b1ab-2175-426c-99f2-e38c633ced23.png">
 
 <img width="568" alt="Screen Shot 2022-10-21 at 02 32 53" src="https://user-images.githubusercontent.com/111294312/197006876-c5dc9fb2-c718-4429-8aa7-8d60f07d8a05.png">
 
 <img width="568" alt="Screen Shot 2022-10-21 at 02 33 03" src="https://user-images.githubusercontent.com/111294312/197006892-b941b3c9-f622-4354-bce3-d091662a2c94.png">
+
+**AR Face Swap Newsletter Reading**
+
+![](https://github.com/williamkij/DEC03500Pepsi/blob/main/picture/Version1.0-1.jpg)
+
+**Collaborative painting & auxiliary functions**
+
+![](https://github.com/williamkij/DEC03500Pepsi/blob/main/picture/Version1.0-2.jpg)
+
+**Word Practice Game**
+
+The step in the following is to transform the sketches into an interactive screen. It means that it is time to turn the low prototype into the high prototype. It adds color and a unique design suitable for the child—for example, a Cute letter design, rich colors, and simple operation. Our team chooses to turn the letters into small animals, which can catch the child's eye. Get them to notice what letters they need to learn next. The clear structure brings convenience to both parent and child. They still could play with this game because of the simple operational steps, even though they are the first time for it.
+
+All-screen pages are implemented on adobe xd. The screenshot of the game is shown below.
+
+<img src="https://user-images.githubusercontent.com/113483483/195965529-1d4ed86d-7f1a-4192-99e0-f76d4b9c31aa.PNG" width="568">
+
+**Math Racing Game**
+
+In the implementation of high-fidelity prototypes, we chose to use animal figures to represent the roles of parents and children in the game. The main reason for this is to attract the child's attention and thus achieve the goal of learning in the game. Parents and children can choose their animal characters on the interface before the game starts. Besides, considering that young children may have limitations on words. In the game interface, we try to use short words or pictures instead of instructions. 
+The following is a brief description of the game interface.
+
+First, as just mentioned, this is the interface where parents and children choose their roles. Depending on the role chosen by the parent and the child, the roles that enter the game are different. Here, the mother chooses the lion and the child chooses the panda.
+
+<img width="568" alt="image" src="https://user-images.githubusercontent.com/90772163/194929335-f5dc72e4-ff24-4f38-abd8-77b326738625.png">
+
+Basically, it has two types of games. One is to count the number of animals and the other is the addition to 10. In addition, it intends to teach children some simple words such as egg, penguin, lion, etc.  
+
+The figure below shows a counting problem. If the mother's answer is correct, the mother will move forward on behalf of the character "lion", otherwise, the child “panda” will move forward.  they win the race.
+
+<img width="568" alt="image" src="https://user-images.githubusercontent.com/90772163/195055379-169bdc8f-51b2-464d-9707-dcb02a2c33b6.png">
+
+Furthermore, the following picture shows the types of addition problems. Once mom or the kids catch up to Tweety, they win the race.
+
+<img width="568" alt="image" src="https://user-images.githubusercontent.com/90772163/195064094-fc262f92-9c42-4eb5-9993-36f3fd971365.png">
+
+Here are all the game interfaces, please check and play on Adobe XD for specific interactions between interfaces.
+
+<img src="https://user-images.githubusercontent.com/90772163/195067556-d940c867-3e08-48cd-9613-624f32edfe71.png" width="568">
 
 ## Evaluation
 
