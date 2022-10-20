@@ -168,16 +168,15 @@ Because parents are worried that reading with electronic products for a long tim
 
 What: improve children reading ability
 
-How:  reading with parents
+How: reading with parents
 
-Who： parents and children
+Who: parents and children
 
-Why:  parents' company will increase students' reading interest
+Why: parents' company will increase students' reading interest
 
-Where:remote video
+Where: remote video
 
 3. Parents often go on business trips, but they want to help their children progress in their studies and increase the time spent with them. So through our app, we helped him solve the problem.
-
 
 ## Draft Prototype
 
