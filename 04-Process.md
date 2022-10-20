@@ -121,7 +121,7 @@ In the process of interactive games with parents, it will also increase children
 
 ![Data Analysis](https://user-images.githubusercontent.com/111294312/196974356-7dfe4e20-daaf-41bd-8d37-aef58e45783d.png)
 
-Requirement
+## Requirement
 
 **Provide children and parents with the function of playing roles and reading stories.**
 Because children like to read with their parents, and parents also can exercise their children's pronunciation through this way.
@@ -150,4 +150,44 @@ Because an audio book is another form of reading, which increases children’s i
 **Provide parents and children with the function of reading time limit.**
 Because parents are worried that reading with electronic products for a long time will hurt their children's eyes, they hope to control the reading time through program settings.
 
+# Week 8 - Stand-up & Draft Prototype
+
+## Feedback from teaching team
+
+1. Too many functions, leading to insufficient prominence of core functions
+
+2. Clarify the purpose of the app
+
+3. The description of the scenario used is not clear enough
+
+## Refinement
+
+1. We will give up the auxiliary function and focus on the core function: reading stories and games. In this way, we can create more innovative products through the joint efforts of all people. 
+
+2. We analyze it according to the 5W principle.
+
+What: improve children reading ability
+
+How:  reading with parents
+
+Who： parents and children
+
+Why:  parents' company will increase students' reading interest
+
+Where:remote video
+
+3. Parents often go on business trips, but they want to help their children progress in their studies and increase the time spent with them. So through our app, we helped him solve the problem.
+
+
+## Draft Prototype
+
+
+
+
+
+
+# Week 9 - Stand-up
+
+
+# Week 10 - Stand-up
 
