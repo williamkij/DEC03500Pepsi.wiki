@@ -251,6 +251,8 @@ According to the user tests of the third version of the prototype, more users fo
 
 ## Changes made 3(Based on Version 3.0)
 
+This iteration has changed the final vocabulary list feature in version 3.0 to make it more visual for children to review the names of things they see in reading by incorporating the environment into the things.
+
 <p align="center">
 <img src="https://github.com/williamkij/DEC03500Pepsi/blob/main/picture/771273b0c7cb59bade43b913ced4f6e.png">
 </p>
