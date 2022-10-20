@@ -166,15 +166,15 @@ Because parents are worried that reading with electronic products for a long tim
 
 2. We analyze it according to the 5W principle.
 
-What: improve children reading ability
+* What: improve children reading ability
 
-How: reading with parents
+* How: reading with parents
 
-Who: parents and children
+* Who: parents and children
 
-Why: parents' company will increase students' reading interest
+* Why: parents' company will increase students' reading interest
 
-Where: remote video
+* Where: remote video
 
 3. Parents often go on business trips, but they want to help their children progress in their studies and increase the time spent with them. So through our app, we helped him solve the problem.
 
@@ -182,11 +182,93 @@ Where: remote video
 
 [Draft Prototype link](https://xd.adobe.com/view/94ab4c4b-6ddf-4ba8-971a-38249d523eed-c1f8/)
 
+# Week 9 - Low-Fidelity Prototype & Evaluation
 
+## Low-Fidelity Prototype
 
+According to the feedback last week, we updated Draft Prototype to Low Fidelity Prototype.
 
-# Week 9 - Stand-up
+[Low-Fidelity Prototype link](https://xd.adobe.com/view/33033bf6-48ef-4451-8f95-3354b6ac2c53-6650/)
 
+## Evaluation
+
+### Time on Task
+
+**Tasks**
+
+Tasks for children
+Enter reading interface and start recording
+Ask your parent for help
+Start one game with your parent
+
+Tasks for parents
+Enter reading interface and start recording
+Answer a question for your child
+Start one game with your child
+
+**Time Records**
+
+<img width="613" alt="Screen Shot 2022-10-11 at 01 43 32" src="https://user-images.githubusercontent.com/111294312/194905127-4dafdecd-993d-4c5e-b5f1-0640488ddbd5.png">
+
+<img width="611" alt="Screen Shot 2022-10-11 at 01 43 43" src="https://user-images.githubusercontent.com/111294312/194905164-b6eb032c-8f7b-41a9-bd95-dd71e6413613.png">
+
+<img width="612" alt="Screen Shot 2022-10-11 at 01 43 55" src="https://user-images.githubusercontent.com/111294312/194905179-98674a84-c730-42a0-bf02-76822577c6e2.png">
+
+**Conclusion**
+
+According to the test results, for Task1 (Enter the reading interface and start recording), both parents and children could easily operate correctly. However, the icon of the recording is not clear enough. For Task 2 (Children ask parents for help, and parents give help), children can basically find the help button smoothly. Then, the parent side is not clear about the interaction of this operation and has some doubts, so it is necessary to optimize the design of this part of the content. For Task 3 (entering the game interface), most of the operations of parents and children are not very smooth, and they do not know which step will lead to the game.
+
+On the whole, the design of the reading interface is relatively smooth, but the recording icon needs to be improved. The operation of asking for help and answering needs to be modified, especially the interaction between children and parents and the selection of help buttons. In addition, the operation of entering the game should give more hints to parents and children.
+
+### Think Aloud
+
+**Records**
+
+* (Participant 1, personal communication, September 24, 2022)
+
+“The page is beautiful. I can find the parent mode, enter the main page, and determine the recording function according to the style of the button; There are too many buttons at the bottom, and I am not sure which one can help my child, I have to choose wrong ones many times; I can’t find the way to enter the game. I returned to the main page.”
+
+* (Participant 3, personal communication, September 24, 2022)
+
+“I can find the location of recording, but I don't know which button can help my child, the design is not clear; Not sure how to enter the game interface.”
+
+* (Participant 5, personal communication, September 25, 2022)
+
+“The selection of buttons is clear, I can find the location of the recording, and the page design is beautiful; It is not clear which button can help my child solve the problem. After three attempts, still wrong, and finally I inadvertently chose the right one; For the game interface, I think it should be accessible on the home page, but I can't find it. I can only access the game after reading the whole story.”
+
+**Conclusion**
+
+Through observation on parents, the page design is beautiful on the whole, however, some interactive operations need to be improved. For example, the choice of icon is not clear, the link between the child side and the parent side should be more logical, and the home page should contain the game interface.
+
+### Interview
+
+**Records**
+
+1. Goal: Test the prototype to understand users' views on prototype design and operation design.
+
+2. Participants: Children aged 3-6 and their parents.
+
+3. Type: Personal communication.
+
+4. Method: Online chats.
+
+5. Key information records:
+
+* Participant 1 said that it was interesting to change face when reading the story, but it would be more attractive if he could control the characters in the story at the same time. (Personal communication, September 24, 2022)
+
+* Participant 2 said that he hoped to enter the game on the main page without having to finish reading. In addition, the meaning of some buttons was not very clear. (Personal communication, September 24, 2022)
+
+* Participant 3 said that the meaning of the button is not very clear, for example, it is difficult to find the button that provides help for children; It's hard to find the game function. I didn't expect to enter the game only after finishing reading. (Personal communication, September 24, 2022)
+
+* Participant 4 said that she wanted more stories to choose from, including dinosaurs. (Personal communication, September 24, 2022)
+
+* Participant 5 said that he hoped to have more immersive experience and interaction with his child, such as turning static story pictures into videos, and the characters in the story can make corresponding interactions according to the actions of him and his child. (Personal communication, September 25, 2022)
+
+* Participant 6 said that the game interface was not easy to find. In addition, he hoped that he could have more interaction with his friends. (Personal communication, September 25, 2022)
+
+**Conclusion**
+
+According to the results of the interview, some functions need to be improved. In the reading interface, parents and children hoped to have a more immersive experience, turn pictures into videos, and control the characters in the story; In addition, the choice of icons should be more clear, for example, the help button has brought confusion to the interviewees; Finally, the entry of the game interface is not clear, and more tips need to be added in the design.
 
 # Week 10 - Stand-up
 
