@@ -451,6 +451,15 @@ Provide immersive stories combining stories and games for children and parents. 
 
 ### Functional Prototype
 
+**Code source**
+
+Download "TrackingFace.zip" file in Code
+
+**Screenshot**
+
+![FunctionalPrototype-lion](https://user-images.githubusercontent.com/88413209/197009995-7c53a263-e0b8-43e9-85e4-996b2a8b0fa1.PNG)
+![FunctionalPrototype-panda](https://user-images.githubusercontent.com/88413209/197010014-3a549b01-7f45-4c63-b8d6-3bc59abe6305.PNG)
+
 # Week 12 - Trade Show & Limitation & Future Solution
 
 ## Trade Show
