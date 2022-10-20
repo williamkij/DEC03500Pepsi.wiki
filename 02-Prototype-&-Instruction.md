@@ -68,7 +68,14 @@ Step 14: Click the “Run” button in the upper left corner again.
 
 Click the lion face, then it will be changed to the panda face.
 
-# Instruction
+# About our Prototype
+
+## Overflow
+<p align="center">
+<img src="https://github.com/williamkij/DEC03500Pepsi/blob/main/picture/1954dfab5a813c86e3cc3362fb1d132.png" width="700" height="500">
+</p>
+
+## Prototype
 
 ### Finding animal friends
 The main page is shown below. Parents and children can start reading by clicking the start button.
