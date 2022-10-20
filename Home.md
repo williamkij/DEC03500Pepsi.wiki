@@ -1,8 +1,11 @@
+# 01 Conference poster & Promotional Material
 [01 Conference poster & Promotional Material](https://github.com/williamkij/DEC03500Pepsi/wiki/01-Conference-poster-&-Promotional-Material)
 
 [Poster](https://github.com/williamkij/DEC03500Pepsi/wiki/01-Conference-poster-&-Promotional-Material#poster)
 
 [Video](https://github.com/williamkij/DEC03500Pepsi/wiki/01-Conference-poster-&-Promotional-Material#video)
+
+# 02 Prototype & Instruction
 
 [02 Prototype & Instruction](https://github.com/williamkij/DEC03500Pepsi/wiki/02-Prototype-&-Instruction)
 
@@ -12,7 +15,11 @@
 
 [Instruction](https://github.com/williamkij/DEC03500Pepsi/wiki/02-Prototype-&-Instruction#instruction)
 
+# 03 Problem & Opportunity space
+
 [03 Problem & Opportunity space](https://github.com/williamkij/DEC03500Pepsi/wiki/03-Problem-&-Opportunity-space)
+
+# 04 Process
 
 [04 Process](https://github.com/williamkij/DEC03500Pepsi/wiki/04-Process)
 
@@ -122,6 +129,10 @@
 
 [Limitation & Future Solution](https://github.com/williamkij/DEC03500Pepsi/wiki/04-Design-Process#limitation--future-solution)
 
+# 05 Weekly Work Plan
+
 [05 Weekly Work Plan](https://github.com/williamkij/DEC03500Pepsi/wiki/05-Weekly-Work-Plan)
+
+# 06 Reference
 
 [06 Reference](https://github.com/williamkij/DEC03500Pepsi/wiki/06-Reference)
