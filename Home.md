@@ -23,6 +23,8 @@
 
 [04 Design Process](https://github.com/williamkij/DEC03500Pepsi/wiki/04-Process)
 
+## Week 6 - Domain research
+
 [Week 6 - Domain research](https://github.com/williamkij/DEC03500Pepsi/wiki/04-Design-Process#week-6---domain-research)
 
 [Research papers](https://github.com/williamkij/DEC03500Pepsi/wiki/04-Design-Process#research-papers)
@@ -47,6 +49,8 @@
 
 [Survey](https://github.com/williamkij/DEC03500Pepsi/wiki/04-Design-Process#survey)
 
+## Week 7 - Proposal
+
 [Week 7 - Proposal](https://github.com/williamkij/DEC03500Pepsi/wiki/04-Design-Process#week-7---proposal)
 
 [Research papers](https://github.com/williamkij/DEC03500Pepsi/wiki/04-Design-Process#research-papers-1)
@@ -69,6 +73,8 @@
 
 [Requirement](https://github.com/williamkij/DEC03500Pepsi/wiki/04-Design-Process#requirement)
 
+## Week 8 - Stand-up & Draft Prototype
+
 [Week 8 - Stand-up & Draft Prototype](https://github.com/williamkij/DEC03500Pepsi/wiki/04-Design-Process#week-8---stand-up--draft-prototype)
 
 [Feedback from teaching team](https://github.com/williamkij/DEC03500Pepsi/wiki/04-Design-Process#feedback-from-teaching-team)
@@ -76,6 +82,8 @@
 [Refinement](https://github.com/williamkij/DEC03500Pepsi/wiki/04-Design-Process#refinement)
 
 [Draft Prototype](https://github.com/williamkij/DEC03500Pepsi/wiki/04-Design-Process#draft-prototype)
+
+## Week 9 - Low-Fidelity Prototype & Evaluation
 
 [Week 9 - Low-Fidelity Prototype & Evaluation](https://github.com/williamkij/DEC03500Pepsi/wiki/04-Design-Process#week-9---low-fidelity-prototype--evaluation)
 
@@ -93,6 +101,8 @@
 
 [Updated Requirements](https://github.com/williamkij/DEC03500Pepsi/wiki/04-Design-Process#updated-requirements)
 
+## Week 10 - Stand-up & High-Fidelity Prototype
+
 [Week 10 - Stand-up & High-Fidelity Prototype](https://github.com/williamkij/DEC03500Pepsi/wiki/04-Design-Process#week-10---stand-up--high-fidelity-prototype)
 
 [Feedback from teaching team](https://github.com/williamkij/DEC03500Pepsi/wiki/04-Design-Process#feedback-from-teaching-team-1)
@@ -102,6 +112,8 @@
 [Updated Requirements](https://github.com/williamkij/DEC03500Pepsi/wiki/04-Design-Process#updated-requirements-1)
 
 [High-Fidelity Prototype](https://github.com/williamkij/DEC03500Pepsi/wiki/04-Design-Process#high-fidelity-prototype)
+
+## Week 11 - Evaluation & Final Prototype
 
 [Week 11 - Evaluation & Final Prototype](https://github.com/williamkij/DEC03500Pepsi/wiki/04-Design-Process#week-11---evaluation--final-prototype)
 
@@ -123,15 +135,17 @@
 
 [Functional Prototype](https://github.com/williamkij/DEC03500Pepsi/wiki/04-Design-Process#functional-prototype)
 
+## Week 12 - Trade Show & Limitation & Future Solution
+
 [Week 12 - Trade Show & Limitation & Future Solution](https://github.com/williamkij/DEC03500Pepsi/wiki/04-Design-Process#week-12---trade-show--limitation--future-solution)
 
 [Trade Show](https://github.com/williamkij/DEC03500Pepsi/wiki/04-Design-Process#trade-show)
 
 [Limitation & Future Solution](https://github.com/williamkij/DEC03500Pepsi/wiki/04-Design-Process#limitation--future-solution)
 
-# 05 Weekly Work Plan
+# 05 Weekly Work Plan & Contribution
 
-[05 Weekly Work Plan](https://github.com/williamkij/DEC03500Pepsi/wiki/05-Weekly-Work-Plan)
+[05 Weekly Work Plan & Contribution](https://github.com/williamkij/DEC03500Pepsi/wiki/05-Weekly-Work-Plan)
 
 # 06 Reference
 
