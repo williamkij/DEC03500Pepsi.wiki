@@ -21,7 +21,7 @@
 
 # 04 Design Process
 
-[04 Design Process](https://github.com/williamkij/DEC03500Pepsi/wiki/04-Process)
+[04 Design Process](https://github.com/williamkij/DEC03500Pepsi/wiki/04-Design-Process)
 
 ## Week 6 - Domain research
 
