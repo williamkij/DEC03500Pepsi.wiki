@@ -167,7 +167,7 @@
 
 # 05 Weekly Work Plan & Contribution
 
-[05 Weekly Work Plan & Contribution](https://github.com/williamkij/DEC03500Pepsi/wiki/05-Weekly-Work-Plan)
+[05 Weekly Work Plan & Contribution](https://github.com/williamkij/DEC03500Pepsi/wiki/05-Weekly-Work-Plan-&-Contribution)
 
 # 06 Reference
 
