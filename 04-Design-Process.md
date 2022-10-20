@@ -436,6 +436,17 @@ Provide immersive stories combining stories and games for children and parents. 
 
 [Parent version](https://xd.adobe.com/view/0bedc1e3-8e13-46ce-8e9e-5122574a9ed1-5ebe/)
 
+<img width="479" alt="Screen Shot 2022-10-21 at 02 43 56" src="https://user-images.githubusercontent.com/111294312/197009347-0a296ab8-6597-46db-ae9d-e17117962926.png">
+
+<img width="480" alt="Screen Shot 2022-10-21 at 02 44 10" src="https://user-images.githubusercontent.com/111294312/197009361-55e53565-f30c-474d-9d21-17f112e61f0c.png">
+
+<img width="334" alt="Screen Shot 2022-10-21 at 02 44 28" src="https://user-images.githubusercontent.com/111294312/197009384-0b9b8ac9-b63e-4b0f-8c71-cc1a68e7a296.png">
+
+<img width="411" alt="Screen Shot 2022-10-21 at 02 44 39" src="https://user-images.githubusercontent.com/111294312/197009462-7e04fe6e-b28b-400a-a8f7-e1ee52ebe237.png">
+
+<img width="410" alt="Screen Shot 2022-10-21 at 02 44 48" src="https://user-images.githubusercontent.com/111294312/197009435-40789709-369e-4285-b458-dc7a583502f9.png">
+
+<img width="412" alt="Screen Shot 2022-10-21 at 02 44 58" src="https://user-images.githubusercontent.com/111294312/197009450-81ea108b-f8fa-4bf0-b90d-b985b37bb07b.png">
 
 
 ### Functional Prototype
