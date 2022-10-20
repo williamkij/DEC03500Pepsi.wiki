@@ -211,7 +211,7 @@ The game mechanics are designed to be simple, with parents and children answerin
 
 **Remote collaborative E-reading**
 
-Based on the initial prototype design, through the stand-up meeting and user feedback, we analyzed that most of the functions in the prototype were realistic and lacked some innovation. In response, we improved the prototype with high fidelity and used AR to make children chat with their parents during reading in a cartoon atmosphere that they like, thus promoting their interest in learning to read. There are many features in the parent interface to help children read, and the parent can use the orange "Collaborate" button to control the child's learning progress or to view the child's interface. During this period, the child cannot do anything extra with his or her interface, which strengthens the parent's ability to check the quality of the child's learning. For the child's interface, the orange "Writing Pad" button can be clicked to collaborate with the parent using a writing pad, which can be used to facilitate understanding of the story on this page. When both parents and children have finished drawing a storyline, they can download the drawing. By clicking the download button in the upper left corner of the tablet, the parent-child relationship is fostered by keeping a record of the parent-child collaboration. The same blue "search" button provides small prompts for children to help them understand the book's plot, tasks, and main idea.
+Based on the initial prototype design, through the stand-up meeting and user feedback, we analyzed that most of the functions in the prototype were realistic and lacked some innovation. In response, we used AR to make children chat with their parents during reading in a cartoon atmosphere that they like, thus promoting their interest in learning to read. There are many features in the parent interface to help children read, and the parent can use the orange "Collaborate" button to control the child's learning progress or to view the child's interface. During this period, the child cannot do anything extra with his or her interface, which strengthens the parent's ability to check the quality of the child's learning. For the child's interface, the orange "Writing Pad" button can be clicked to collaborate with the parent using a writing pad, which can be used to facilitate understanding of the story on this page. When both parents and children have finished drawing a storyline, they can download the drawing. By clicking the download button in the upper left corner of the tablet, the parent-child relationship is fostered by keeping a record of the parent-child collaboration. The same blue "search" button provides small prompts for children to help them understand the book's plot, tasks, and main idea.
 
 **AR Face Swap Newsletter Reading**
 
@@ -223,7 +223,7 @@ Based on the initial prototype design, through the stand-up meeting and user fee
 
 **Word Practice Game**
 
-The step in the following is to transform the sketches into an interactive screen. It means that it is time to turn the low prototype into the high prototype. It adds color and a unique design suitable for the child—for example, a Cute letter design, rich colors, and simple operation. Our team chooses to turn the letters into small animals, which can catch the child's eye. Get them to notice what letters they need to learn next. The clear structure brings convenience to both parent and child. They still could play with this game because of the simple operational steps, even though they are the first time for it.
+The step in the following is to transform the sketches into an interactive screen. It adds color and a unique design suitable for the child—for example, a Cute letter design, rich colors, and simple operation. Our team chooses to turn the letters into small animals, which can catch the child's eye. Get them to notice what letters they need to learn next. The clear structure brings convenience to both parent and child. They still could play with this game because of the simple operational steps, even though they are the first time for it.
 
 All-screen pages are implemented on adobe xd. The screenshot of the game is shown below.
 
@@ -231,7 +231,7 @@ All-screen pages are implemented on adobe xd. The screenshot of the game is show
 
 **Math Racing Game**
 
-In the implementation of high-fidelity prototypes, we chose to use animal figures to represent the roles of parents and children in the game. The main reason for this is to attract the child's attention and thus achieve the goal of learning in the game. Parents and children can choose their animal characters on the interface before the game starts. Besides, considering that young children may have limitations on words. In the game interface, we try to use short words or pictures instead of instructions. 
+We chose to use animal figures to represent the roles of parents and children in the game. The main reason for this is to attract the child's attention and thus achieve the goal of learning in the game. Parents and children can choose their animal characters on the interface before the game starts. Besides, considering that young children may have limitations on words. In the game interface, we try to use short words or pictures instead of instructions. 
 The following is a brief description of the game interface.
 
 First, as just mentioned, this is the interface where parents and children choose their roles. Depending on the role chosen by the parent and the child, the roles that enter the game are different. Here, the mother chooses the lion and the child chooses the panda.
@@ -258,14 +258,20 @@ Here are all the game interfaces, please check and play on Adobe XD for specific
 
 **Tasks**
 
-Tasks for children
-Enter reading interface and start recording
+For children:
+
+Enter the reading interface and start recording
+
 Ask your parent for help
+
 Start one game with your parent
 
-Tasks for parents
-Enter reading interface and start recording
+For parents:
+
+Enter the reading interface and start recording
+
 Answer a question for your child
+
 Start one game with your child
 
 **Time Records**
@@ -292,7 +298,7 @@ On the whole, the design of the reading interface is relatively smooth, but the 
 
 * (Participant 3, personal communication, September 24, 2022)
 
-“I can find the location of recording, but I don't know which button can help my child, the design is not clear; Not sure how to enter the game interface.”
+“I can find the location of the recording, but I don't know which button can help my child, the design is not clear; Not sure how to enter the game interface.”
 
 * (Participant 5, personal communication, September 25, 2022)
 
@@ -300,7 +306,7 @@ On the whole, the design of the reading interface is relatively smooth, but the 
 
 **Conclusion**
 
-Through observation on parents, the page design is beautiful on the whole, however, some interactive operations need to be improved. For example, the choice of icon is not clear, the link between the child side and the parent side should be more logical, and the home page should contain the game interface.
+Through observation of parents, the page design is beautiful on the whole, however, some interactive operations need to be improved. For example, the choice of icon is not clear, the link between the child side and the parent side should be more logical, and the home page should contain the game interface.
 
 ### Interview
 
@@ -324,7 +330,7 @@ Through observation on parents, the page design is beautiful on the whole, howev
 
 * Participant 4 said that she wanted more stories to choose from, including dinosaurs. (Personal communication, September 24, 2022)
 
-* Participant 5 said that he hoped to have more immersive experience and interaction with his child, such as turning static story pictures into videos, and the characters in the story can make corresponding interactions according to the actions of him and his child. (Personal communication, September 25, 2022)
+* Participant 5 said that he hoped to have more immersive experiences and interactions with his child, such as turning static story pictures into videos, and the characters in the story can make corresponding interactions according to the actions of him and his child. (Personal communication, September 25, 2022)
 
 * Participant 6 said that the game interface was not easy to find. In addition, he hoped that he could have more interaction with his friends. (Personal communication, September 25, 2022)
 
@@ -376,7 +382,7 @@ Provide interactive competitive games for children, parents, or peers. Because g
 
 [High-Fidelity link](https://xd.adobe.com/view/c34b54f3-f2c7-4188-9190-7b4a06a454d4-9618/)
 
-Based on the user feedback from the second prototype and the results of the second stand-up discussion. We have made a lot of changes to the prototype and discarded some unimportant functional elements in the interface. For example, in the previous prototype, the writing pad was a little too abrupt, and it was likely that the user did not know what to do, which did not show well the concept of parental support and education for children. We kept the function of the AR head swap call and adapted the call box of both parties based on their respective interfaces, which is closer to the real-life video call usage mode. We enlarged the content of the reading book and reduced the video call box. This is more in consideration of the fact that the core concept is mainly focused on reading, and the Moscow method is used to rank the importance of each function. In the new prototype, the dual-version entry mode was removed and the switch function built into the interface was adopted to ensure effective interaction between parents and children. Finally, the game function was combined with the main reading function in its entirety, and this time the prototype is more like a natural transition to the whole.
+Based on the user feedback from the previous prototype and the results of the second stand-up discussion. We have made a lot of changes to the prototype and discarded some unimportant functional elements in the interface. For example, in the previous prototype, the writing pad was a little too abrupt, and it was likely that the user did not know what to do, which did not show well the concept of parental support and education for children. We kept the function of the AR head swap call and adapted the call box of both parties based on their respective interfaces, which is closer to the real-life video call usage mode. We enlarged the content of the reading book and reduced the video call box. This is more in consideration of the fact that the core concept is mainly focused on reading, and the Moscow method is used to rank the importance of each function. In the new prototype, the dual-version entry mode was removed and the switch function built into the interface was adopted to ensure effective interaction between parents and children. Finally, the game function was combined with the main reading function in its entirety, and this time the prototype is more like a natural transition to the whole.
 
 **Video Call Companion E-Reading---Reading Function 1**
 
@@ -445,7 +451,7 @@ To make it easier to distinguish between the two user interfaces, we have differ
 
 **Conclusion**
 
-According to the feedback from the first task, the children and parents did not realize that they needed to click the arrow to turn the page, so it would delay a certain amount of time. According to the feedback of the second task, both parents and children can quickly complete the task after exploring the previous link. According to the feedback of the third task, the page for entering the game link is too complex and the game is not prominent enough, which makes it impossible to click the corresponding game quickly.
+According to the feedback from the first task, the children and parents did not realize that they needed to click the arrow to turn the page, so it would delay a certain amount of time. According to the feedback on the second task, both parents and children can quickly complete the task after exploring the previous link. According to the feedback of the third task, the page for entering the game link is too complex and the game is not prominent enough, which makes it impossible to click the corresponding game quickly.
 
 ### Think Aloud
 
@@ -453,7 +459,7 @@ According to the feedback from the first task, the children and parents did not 
 
 * (Participant 1, personal communication, October 11, 2022)
 
-“The page is very beautiful. I can enter the main page according to the instructions. After reading the story on the main page, I don't know what I should do. I now understand that I need to turn the page. After understanding the page turning button, everything went smoothly”
+“The page is very beautiful. I can enter the main page according to the instructions. After reading the story on the main page, I don't know what I should do. I now understand that I need to turn the page. After understanding the page-turning button, everything went smoothly”
 
 * (Participant 2, personal communication, October 11, 2022)
 
@@ -477,7 +483,7 @@ According to the feedback from the first task, the children and parents did not 
 
 **Conclusion**
 
-Through the record, I realized that the buttons for turning pages and entering the game were not prominent enough. The solution is to make three-dimensional buttons, so that users can immediately notice these buttons.
+Through the record, I realized that the buttons for turning pages and entering the game were not prominent enough. The solution is to make three-dimensional buttons so that users can immediately notice these buttons.
 
 ### Interview
 
