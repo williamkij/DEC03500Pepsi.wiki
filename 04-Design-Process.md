@@ -382,6 +382,51 @@ Provide interactive competitive games for children, parents, or peers. Because g
 
 <img width="568" alt="Screen Shot 2022-10-21 at 02 14 03" src="https://user-images.githubusercontent.com/111294312/197003198-ee8bdf5e-e1a1-447b-8b16-c65b0d050d9d.png">
 
+Based on the user feedback from the second prototype and the results of the second stand up discussion. We have made a lot of changes to the prototype and discarded some unimportant functional elements in the interface. For example, in the previous prototype, the writing pad was a little too abrupt, and it was likely that the user did not know what to do, which did not show well the concept of parental support and education for children. We kept the function of AR head swap call and adapted the call box of both parties based on their respective interfaces, which is closer to the real-life video call usage mode. We enlarged the content of the reading book and reduced the video call box. This is more in consideration of the fact that the core concept is mainly focused on reading, and the Moscow method is used to rank the importance of each function. In the new prototype, the dual-version entry mode was removed and the switch function built into the interface was adopted to ensure effective interaction between parents and children. Finally, the game function was combined with the main reading function in its entirety, and this time the prototype is more like a natural transition to the whole.
+
+**Video Call Companion E-Reading---Reading Function 1**
+
+Function 1 shows the first scenario of the prototype and how the parent and child can interact with each other. The main idea of this story scene and the parts that need to be operated by parents and children is to let children know more animals. The function is for the child and parent to make a scene selection, where the user needs to select the animal that matches the one mentioned in the text description from the row of animals at the bottom of the reading box. Users who choose correctly will move on to the next part of identifying animals, and those who choose incorrectly will be prompted to try again. This is a competitive approach that encourages children to experience this tense atmosphere. At the same time, in the whole process of recognizing animals, children will have a deeper impression of each animal they choose, and this mode has a better effect on reading education.
+
+![](https://github.com/williamkij/DEC03500Pepsi/blob/main/picture/Version2.0-1.jpg)
+
+**Video Call Companion E-Reading---Reading Function 2**
+
+Reading function 2 is also designed to facilitate parents' reading with their children and to encourage children to absorb the knowledge in the book more quickly by matching the reading book with some educational activities. The main function of this part is to help the remaining two animals to cross the bridge, the user needs to select the best transportation through the current storybook page to help the target animal to cross the bridge, successful matching transportation will send the target animal to the other side. Failure to select a vehicle will result in a try again error warning, making the user try again. This feature phase takes the same pattern as the previous one, and the parent and child versions can be switched between the two circular icons in the bottom left corner. This time the scene is labeled for all the things on the picture side of the reading book, promoting the child to remember the names of these everyday things while completing the tasks given in the written text. Parents compete with their children through the toggle button to see who will send their respective animals to the other side of the river first, increasing the relationship between parent and child.
+
+![](https://github.com/williamkij/DEC03500Pepsi/blob/main/picture/Version2.0-2.jpg)
+
+**Video Call Companion E-Reading---Reading Function 2 & Gaming function**
+
+In reading feature 3, the storyline progresses to the end stage, where the animals enter the amusement park and need to choose a facility to play. These two games are a combination of the Math Racing Game and Word Practice Game from Prototype 2.0, presented in the form of two amusement park facilities, and when the user clicks on any of the facilities, they will enter the game represented by that facility. game session. These two games are played by parents to guide their children to play, and at the same time to introduce their children to the 26 letters of the alphabet and knowledge of mathematics, etc. This is a relaxation session after reading, in which parents and children participate in a game competition together to deepen the relationship between them. The competition stimulates the child's competitive spirit and makes it easier to focus on the knowledge present in the game. The final page is set up as an appendix to the entire story reading and includes all the natural things that appear in the storybook to help the child recall. It also tests the child's comprehension of this piece of reading.
+
+![](https://github.com/williamkij/DEC03500Pepsi/blob/main/picture/Version2.0-3.jpg)
+
+**Word Practice Game**
+To make each function more connected, we unified the colors that represent the parent and child. This allows users to clearly know which party is currently operating. The color orange and yellow represents the parent side and the child side respectively.
+
+<img src="https://user-images.githubusercontent.com/113483483/195969176-5762d4ca-426a-4d24-b7d2-2d212061b680.PNG" width="568">
+
+Based on the description of the basic functionality of the interface, the next iteration of the release was carried out. This time the changes are more based on functional upgrades, the basic interface framework has not been changed.
+
+**Changes made 1**
+
+By adding the selection of animals from the 'Math Racing Game' to the reading screen. This has been done in such a way that the reading and game functions are more integrated, rather than the Version 2.0 interface, where different animal avatars may appear at different stages. At the same time, we have adopted a more direct representation of the switch between the parent and child side. By automatically switching to the parent side at intervals in the child side interface, this simulates the whole process of how to jump to the parent side for the parent to operate after the task in the child side interface has been completed. This way the experience of cooperation between child and parent is deepened, instead of having to switch the interface manually as before.
+
+<img src="https://github.com/williamkij/DEC03500Pepsi/blob/main/picture/85591b5b068782874b1400cf070c9e8.jpg" width="568">
+
+**Changes made 2**
+
+One of the key goals of our product application is to focus on how to better engage children in reading and to develop reading habits. For this, we have added a guiding cartoon girl to the original interface format to help children better engage with the story and the tasks involved. The little girl is close to the child's age, which makes it more relevant to the child's life and brings them into the characters themselves. The set-up also shows different expressions through the different stages, for example, she smiles when she gets the answer right. When the user gets the answer wrong, she cries. This makes it easy for many children who are unable to understand the text in the text box to judge what they should do next by using the expressions of the guide characters. We have also changed the arrows that make the jumps to a darker-colored background to highlight the presence of the arrows.
+
+<img src="https://github.com/williamkij/DEC03500Pepsi/blob/main/picture/35166f13b55add889589439e23ab1d0.jpg" width="568">
+
+**Changes made 3**
+
+To make it easier to distinguish between the two user interfaces, we have differentiated the parent interface from the child interface. The child interface is yellow and the parent interface is red so that there is no confusion between the two users when working or interacting with each other. The final section summarises all the vocabulary learned in the reading and is recalled by the lion cub to better capture the child's attention. It changes the boring feeling of the previous version which was just a list of vocabulary.
+
+<img src="https://github.com/williamkij/DEC03500Pepsi/blob/main/picture/6daa36d1add08c75b255c4107bb154c.png" width="568">
+
 # Week 11 - Evaluation & Final Prototype
 
 ## Evaluation
