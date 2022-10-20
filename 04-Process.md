@@ -402,4 +402,13 @@ Through the record, I realized that the buttons for turning pages and entering t
 
 At the beginning, in order to let users feel the interaction between the head end and the child end, we designed a process of one time for parents and one time for students in prototype, but the experience for parents and children is not good. So we decided to completely separate the two and use animation to simulate the interaction process, so that parents and children can better understand our products.
 
+## Refinement
+
+According to the test results, we first use colour to distinguish the interface between parents and children, which is more discriminative. Secondly, we have added more tips, including the operation tips in the story and the user's operation tips. Finally, to give users a better test experience, we will introduce the concept of video calls through code.
+
+## Updated Requirements
+
+Provide remote interactive reading for children and parents. Because some parents often need to travel on business, they hope to communicate with their children remotely so that even in other places, they can interact well with their children and participate in their children's reading activities.
+
+Provide immersive stories combining stories and games for children and parents. Because parents feedback that they do not want their children to learn through games all the time, they worry that children pay too much attention to games and ignore knowledge content. The story will be more substantial and more accurate if the two are combined. Children will not only learn knowledge but also be more interested in learning.
 
