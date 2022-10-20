@@ -116,3 +116,8 @@ In the process of interactive games with parents, it will also increase children
 ## Scenario
 
 ![Scenario](https://user-images.githubusercontent.com/111294312/194844315-b0005bab-4af0-488f-942f-2293548097c8.png)
+
+## Data Analysis
+
+![Data Analysis](https://user-images.githubusercontent.com/111294312/196974356-7dfe4e20-daaf-41bd-8d37-aef58e45783d.png)
+
