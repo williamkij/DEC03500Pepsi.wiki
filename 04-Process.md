@@ -188,7 +188,7 @@ Because parents are worried that reading with electronic products for a long tim
 
 According to the feedback last week, we updated Draft Prototype to Low Fidelity Prototype.
 
-[Low-Fidelity Prototype link](https://xd.adobe.com/view/33033bf6-48ef-4451-8f95-3354b6ac2c53-6650/)
+[Low-Fidelity Prototype link](https://xd.adobe.com/view/5fd0b360-6aaf-4435-9cfd-a03f2c5e0db5-0a83/)
 
 ## Evaluation
 
