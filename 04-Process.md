@@ -314,3 +314,92 @@ Provide interactive competitive games for children, parents, or peers. Because g
 
 [High-Fidelity link](https://xd.adobe.com/view/c34b54f3-f2c7-4188-9190-7b4a06a454d4-9618/)
 
+# Week 11 - Evaluation & Final Prototype
+
+## Evaluation
+
+### Time on Task
+
+**Tasks**
+
+1. Enter the page and select all the correct animals to participate in the activity
+
+2. Let all animals cross the bridge
+
+3. Enter the puzzle game and write C
+
+**Time Records**
+
+<img width="611" alt="Screen Shot 2022-10-11 at 02 25 00" src="https://user-images.githubusercontent.com/111294312/194912934-c58fbf7b-1b9b-468f-9281-7099a234b18b.png">
+
+<img width="610" alt="Screen Shot 2022-10-11 at 02 25 13" src="https://user-images.githubusercontent.com/111294312/194912965-5fa9eee4-9c5c-42b6-990f-090aa769f6d7.png">
+
+<img width="610" alt="Screen Shot 2022-10-11 at 02 25 21" src="https://user-images.githubusercontent.com/111294312/194912980-61641461-658e-48c4-a45c-065536e09898.png">
+
+**Conclusion**
+
+According to the feedback from the first task, the children and parents did not realize that they needed to click the arrow to turn the page, so it would delay a certain amount of time. According to the feedback of the second task, both parents and children can quickly complete the task after exploring the previous link. According to the feedback of the third task, the page for entering the game link is too complex and the game is not prominent enough, which makes it impossible to click the corresponding game quickly.
+
+### Think Aloud
+
+**Records**
+
+* (Participant 1, personal communication, October 11, 2022)
+
+“The page is very beautiful. I can enter the main page according to the instructions. After reading the story on the main page, I don't know what I should do. I now understand that I need to turn the page. After understanding the page turning button, everything went smoothly”
+
+* (Participant 2, personal communication, October 11, 2022)
+
+“The page is very good. I can realize how to complete the task according to the prompts. The prompt is very clear, and the operation is very simple. At the beginning of the game page, I didn't expect to click the balloon to enter the game interface.”
+
+* (Participant 3, personal communication, October 11, 2022)
+
+“The page is very nice. I can follow the prompts for all tasks”
+
+* (Participant 4, personal communication, October 11, 2022)
+
+“Realize that turning pages takes time. The instructions were still clear, and it was easy to complete the task. It is also easy to enter the game page and operate.”
+
+* (Participant 5, personal communication, October 11, 2022)
+
+“The task information prompt is very clear, and it takes a certain time to find the button. The second task was well completed. The third task is fun and easy to operate.”
+
+* (Participant 6, personal communication, October 11, 2022)
+
+“The page is good and the story is good. The link is very creative and easy to complete. The game is well integrated with the story, and it is easy to understand the game operation.”
+
+**Conclusion**
+
+Through the record, I realized that the buttons for turning pages and entering the game were not prominent enough. The solution is to make three-dimensional buttons, so that users can immediately notice these buttons.
+
+### Interview
+
+**Records**
+
+1. Goal: Test whether the new story design is creative and the operation is smooth
+
+2. Participants: Children aged 3-6 and their parents.
+
+3. Type: Personal communication.
+
+4. Method: Online chats.
+
+5. Key information records:
+
+* Participant 1 said that the pages and stories are very creative. My children and I like the way of integrating stories and games. Individual buttons need to be designed more clearly to help improve the sense of operation. It seems that the distinction between parents and children is not very obvious, which leads to some problems in the sense of experience.(Personal communication, October 11, 2022)
+
+* Participant 2 said that the page design is very beautiful, and the overall interaction is very good. It would be better if some key prompts could be clearer, such as the two game entry buttons of puzzle and racing. (Personal communication, October 11, 2022)
+
+* Participant 3 said that I am very satisfied with the overall model, and the pages and stories are very attractive. Sometimes I don't know who should operate it. There are not enough prompts in this regard (Personal communication, October 11, 2022)
+
+* Participant 4 said that the child likes this app very much. I'm also very satisfied with the design of the whole app. It's very logical and storytelling. It's very good. It will be better if the page can be more dynamic in the future. (Personal communication, October 11, 2022)
+
+* Participant 5 said that it would be more interesting if there were more interactive ways. Besides, I need to be more clearly separated from the children. (Personal communication, October 11, 2022)
+
+* Participant 6 said that the combination of stories and games is very creative and immersive, as if they are really in a story. I hope there will be more creative links in the middle, which will be more real. Moreover, the page turning button is not clear enough (Personal communication, October 11, 2022)
+
+**Conclusion**
+
+At the beginning, in order to let users feel the interaction between the head end and the child end, we designed a process of one time for parents and one time for students in prototype, but the experience for parents and children is not good. So we decided to completely separate the two and use animation to simulate the interaction process, so that parents and children can better understand our products.
+
+
