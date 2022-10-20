@@ -184,7 +184,7 @@ Because parents are worried that reading with electronic products for a long tim
 
 <img width="568" alt="Screen Shot 2022-10-21 at 02 21 34" src="https://user-images.githubusercontent.com/111294312/197004523-b1c41bf4-36b0-444a-a5d5-97008b59e861.png">
 
-<img width="532" alt="Screen Shot 2022-10-21 at 02 26 30" src="https://user-images.githubusercontent.com/111294312/197005672-bfb5fe93-bcfb-4b60-99ef-51533b95e633.png">
+<img width="568" alt="Screen Shot 2022-10-21 at 02 26 30" src="https://user-images.githubusercontent.com/111294312/197005672-bfb5fe93-bcfb-4b60-99ef-51533b95e633.png">
 
 # Week 9 - Low-Fidelity Prototype & Evaluation
 
