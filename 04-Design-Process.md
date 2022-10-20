@@ -376,13 +376,7 @@ Provide interactive competitive games for children, parents, or peers. Because g
 
 [High-Fidelity link](https://xd.adobe.com/view/c34b54f3-f2c7-4188-9190-7b4a06a454d4-9618/)
 
-<img width="568" alt="Screen Shot 2022-10-21 at 02 13 16" src="https://user-images.githubusercontent.com/111294312/197003152-bba95708-656c-4f0e-9614-096965ff2ad7.png">
-
-<img width="568" alt="Screen Shot 2022-10-21 at 02 13 38" src="https://user-images.githubusercontent.com/111294312/197003174-0aced269-3575-495b-8eda-3ccdd4bb753f.png">
-
-<img width="568" alt="Screen Shot 2022-10-21 at 02 14 03" src="https://user-images.githubusercontent.com/111294312/197003198-ee8bdf5e-e1a1-447b-8b16-c65b0d050d9d.png">
-
-Based on the user feedback from the second prototype and the results of the second stand up discussion. We have made a lot of changes to the prototype and discarded some unimportant functional elements in the interface. For example, in the previous prototype, the writing pad was a little too abrupt, and it was likely that the user did not know what to do, which did not show well the concept of parental support and education for children. We kept the function of AR head swap call and adapted the call box of both parties based on their respective interfaces, which is closer to the real-life video call usage mode. We enlarged the content of the reading book and reduced the video call box. This is more in consideration of the fact that the core concept is mainly focused on reading, and the Moscow method is used to rank the importance of each function. In the new prototype, the dual-version entry mode was removed and the switch function built into the interface was adopted to ensure effective interaction between parents and children. Finally, the game function was combined with the main reading function in its entirety, and this time the prototype is more like a natural transition to the whole.
+Based on the user feedback from the second prototype and the results of the second stand-up discussion. We have made a lot of changes to the prototype and discarded some unimportant functional elements in the interface. For example, in the previous prototype, the writing pad was a little too abrupt, and it was likely that the user did not know what to do, which did not show well the concept of parental support and education for children. We kept the function of the AR head swap call and adapted the call box of both parties based on their respective interfaces, which is closer to the real-life video call usage mode. We enlarged the content of the reading book and reduced the video call box. This is more in consideration of the fact that the core concept is mainly focused on reading, and the Moscow method is used to rank the importance of each function. In the new prototype, the dual-version entry mode was removed and the switch function built into the interface was adopted to ensure effective interaction between parents and children. Finally, the game function was combined with the main reading function in its entirety, and this time the prototype is more like a natural transition to the whole.
 
 **Video Call Companion E-Reading---Reading Function 1**
 
@@ -499,9 +493,9 @@ Through the record, I realized that the buttons for turning pages and entering t
 
 5. Key information records:
 
-* Participant 1 said that the pages and stories are very creative. My children and I like the way of integrating stories and games. Individual buttons need to be designed more clearly to help improve the sense of operation. It seems that the distinction between parents and children is not very obvious, which leads to some problems in the sense of experience.(Personal communication, October 11, 2022)
+* Participant 1 said that the pages and stories are very creative. My children and I like the way of integrating stories and games. Individual buttons need to be designed more clearly to help improve the sense of operation. It seems that the distinction between parents and children is not very obvious, which leads to some problems in the sense of experience. (Personal communication, October 11, 2022)
 
-* Participant 2 said that the page design is very beautiful, and the overall interaction is very good. It would be better if some key prompts could be clearer, such as the two game entry buttons of puzzle and racing. (Personal communication, October 11, 2022)
+* Participant 2 said that the page design is very beautiful, and the overall interaction is very good. It would be better if some key prompts could be clearer, such as the two-game entry buttons of puzzle and racing. (Personal communication, October 11, 2022)
 
 * Participant 3 said that I am very satisfied with the overall model, and the pages and stories are very attractive. Sometimes I don't know who should operate it. There are not enough prompts in this regard (Personal communication, October 11, 2022)
 
@@ -509,15 +503,15 @@ Through the record, I realized that the buttons for turning pages and entering t
 
 * Participant 5 said that it would be more interesting if there were more interactive ways. Besides, I need to be more clearly separated from the children. (Personal communication, October 11, 2022)
 
-* Participant 6 said that the combination of stories and games is very creative and immersive, as if they are really in a story. I hope there will be more creative links in the middle, which will be more real. Moreover, the page turning button is not clear enough (Personal communication, October 11, 2022)
+* Participant 6 said that the combination of stories and games is very creative and immersive as if they are really in a story. I hope there will be more creative links in the middle, which will be more real. Moreover, the page-turning button is not clear enough (Personal communication, October 11, 2022)
 
 **Conclusion**
 
-At the beginning, in order to let users feel the interaction between the head end and the child end, we designed a process of one time for parents and one time for students in prototype, but the experience for parents and children is not good. So we decided to completely separate the two and use animation to simulate the interaction process, so that parents and children can better understand our products.
+In the beginning, in order to let users feel the interaction between the head end and the child end, we designed a process of one time for parents and one time for students in the prototype, but the experience for parents and children is not good. So we decided to completely separate the two and use animation to simulate the interaction process so that parents and children can better understand our products.
 
 ## Refinement
 
-According to the test results, we first use colour to distinguish the interface between parents and children, which is more discriminative. Secondly, we have added more tips, including the operation tips in the story and the user's operation tips. Finally, to give users a better test experience, we will introduce the concept of video calls through code.
+According to the test results, we first use color to distinguish the interface between parents and children, which is more discriminative. Secondly, we have added more tips, including the operation tips in the story and the user's operation tips. Finally, to give users a better test experience, we will introduce the concept of video calls through code.
 
 ## Updated Requirements
 
@@ -545,6 +539,27 @@ Provide immersive stories combining stories and games for children and parents. 
 
 <img width="568" alt="Screen Shot 2022-10-21 at 02 44 58" src="https://user-images.githubusercontent.com/111294312/197009450-81ea108b-f8fa-4bf0-b90d-b985b37bb07b.png">
 
+The final product is based on the prototypes of the previous versions and we have solved the problem that had been plaguing us about how the two user interfaces were separate. This time around, the final product shows a realistic interaction scenario by each user end interacting virtually with itself, to represent the cooperative nature of two of the clients by simulating the state the other is in. At the same time, the two user sides run in a very independent state that can be clearly distinguished from each other on each particular user's interface.
+
+<img src="https://github.com/williamkij/DEC03500Pepsi/blob/main/picture/c47e88628fa16ab8c5783ec6d1a15de.png" width="568">
+
+**Changes made 1**
+
+In the previous version, the parent and child images were not symmetrical on the avatar selection screen and the reading screen. Only if the images are identical will the subsequent augmented reality head swap technology match more naturally.
+
+<img src="https://github.com/williamkij/DEC03500Pepsi/blob/main/picture/516c85378fbf6fce3e28fb0fe8d6368.jpg" width="568">
+
+**Changes made 2**
+
+According to the user tests of the third version of the prototype, more users found the forward and back arrows at the top of the reading screen to be not very visible and difficult to distinguish between using it. Based on this user testing we have placed the arrows below the book reading bar, parallel to the text box, and have given guidance text on each step of the arrow. At the same time, the arrows for unnecessary operations have been removed to simplify the user's workload.
+
+<img src="https://github.com/williamkij/DEC03500Pepsi/blob/main/picture/c8afdef20c5d267560b5e79f44721a5.png" width="568">
+
+**Changes made 3**
+
+This iteration has changed the final vocabulary list feature to make it more visual for children to review the names of things they see in reading by incorporating the environment into the things.
+
+<img src="https://github.com/williamkij/DEC03500Pepsi/blob/main/picture/771273b0c7cb59bade43b913ced4f6e.png" width="568">
 
 ### Functional Prototype
 
